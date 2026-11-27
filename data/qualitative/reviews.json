@@ -1621,5 +1621,174 @@
       "https://adexchanger.com/platforms/why-wall-street-turned-against-the-trade-desk",
       "https://www.zacks.com/stock/news/3027815/trade-desk-s-736m-q3-revenues-is-a-growth-recovery-taking-shape"
     ]
+  },
+  {
+    "ticker": "BKNG",
+    "company": "Booking Holdings Inc.",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 5,
+      "disruption": 3,
+      "industry": 4,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Largest two-sided lodging marketplace: 345M room nights and $54.5B gross bookings in Q3 2026 at a ~47% adjusted EBITDA margin, a scale and network advantage few can match.",
+      "disruption": "Agentic AI is a live threat: shares sold off in Feb 2026 when Marriott and Wyndham unveiled LLM booking plans, and the worry is that independent hotels follow; chains are only a low-double-digit share of room nights, so the threat is slow.",
+      "industry": "Global OTA market is concentrated (Booking, Expedia, Airbnb pushing into connected trips), but Google and hotel direct channels limit pricing power.",
+      "demand": "Q3 room nights +7%, but Q4 guide of +1-3% is the slowest since early 2021, with international travel softening and Middle East disruption plus higher airfares weighing; travel demand is cyclical.",
+      "management": "Strong record of high margins and steady returns ($2.1B bought back in Q3, $12.4B authorization left, $0.42 quarterly dividend), marred by FTC allegations over Priceline fee and billing practices.",
+      "tail_risk": "~$20.1B debt vs $15.8B cash, a $(10.4)B equity deficit, a $900M revenue reduction plus $100M accrual for the FTC matter with possible exposure above $1B, and an EU probe into fake listings and phishing.",
+      "catalyst": "Resolving the FTC/Priceline matter would clear an overhang, but no settlement is agreed and timing is unclear; Q4 results and the 2027 outlook arrive in February."
+    },
+    "bull_case": "Booking compounds at high margins on a dominant marketplace, gets past the FTC hit, and uses AI to cut costs (customer-service savings) while staying the default supply aggregator that AI agents have to route through.",
+    "bear_case": "Travel demand slows into 2027 as Q4 guidance implies, regulators keep stacking penalties, and LLM assistants help hotels bypass the OTA, eroding take rates.",
+    "key_risk": "FTC restitution and penalties over Priceline could exceed the $1B already booked and invite copycat claims in other jurisdictions.",
+    "catalyst_note": "FTC settlement or complaint (undated) and Feb 2027 Q4 report with 2027 guide.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001075531/000107553126000044/q3-26bkngearningsrelease.htm",
+      "https://stocktitan.net/articles/booking-holdings-q3-2026-earnings-ftc-900-million-revenue-cut",
+      "https://skift.com/?p=846888",
+      "https://newsletters.skift.com/p/booking-pressure-cooker"
+    ]
+  },
+  {
+    "ticker": "TDC",
+    "company": "Teradata Corporation",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 2,
+      "disruption": 2,
+      "industry": 2,
+      "demand": 2,
+      "management": 3,
+      "tail_risk": 4,
+      "catalyst": 2
+    },
+    "reasons": {
+      "moat": "Switching costs on its large enterprise data warehouses are real, but they are eroding: total ARR grew only 1% (2% cc) to $1.512B in Q3 2026, and Snowflake now sells a tool aimed squarely at Teradata exits.",
+      "disruption": "Snowflake's Datometry (public preview Apr 2026) runs Teradata SQL unchanged on Snowflake, promising exits in weeks; public cloud ARR growth slowed to 11% ($700M).",
+      "industry": "Cloud data platforms are fiercely contested by Snowflake, Databricks and the hyperscalers; Teradata's only comparison on the call was an internal benchmark against Snowflake Cortex.",
+      "demand": "Data/AI spending is growing, yet Teradata's Q3 revenue fell 4%, consulting fell 21%, and FY26 guidance is total revenue -1% to 0% with recurring revenue up just 1-2%.",
+      "management": "Disciplined on costs and capital: all $456M of term debt repaid in 2026, ~50% of adjusted FCF returned via buybacks, margins up ~200bps; a Feb 2026 deal with activist Lynrock Lake refreshed the board, but top-line growth has not come back.",
+      "tail_risk": "Zero long-term debt, $432M cash, ~90% recurring revenue and FY26 adjusted FCF guided to $330-350M; the main risk is a gradual fall in ARR rather than a sudden blow.",
+      "catalyst": "Q4 is the biggest renewal and expansion quarter, and its results in Feb 2027 are the next test, but no clear rerating event is in view; the activist settlement has already played out."
+    },
+    "bull_case": "A cheap, cash-generative, debt-free installed base holds steady while agentic AI products (Tera, AI Studio, sovereign/Dell Factory deployments) re-accelerate cloud ARR and buybacks shrink the share count.",
+    "bear_case": "Lift-and-shift tools like Datometry make leaving Teradata cheap, and renewals turn into slow churn to Snowflake and Databricks, so ARR flattens and then declines.",
+    "key_risk": "Competitors' migration tooling destroys the switching-cost moat that underpins Teradata's renewal base.",
+    "catalyst_note": "Q4 2026 renewals and the 2027 ARR guide (early Feb 2027) are the next read; nothing transformative is scheduled.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000816761/000162828026071034/tdc09302026exhibit991.htm",
+      "https://s206.q4cdn.com/560882062/files/content_files/CORRECTED-TRANSCRIPT-TDC-Q3-2026-Earnings-Call-5-November-2026.pdf",
+      "https://www.snowflake.com/en/blog/datometry-for-snowflake-teradata-migration/",
+      "https://ts2.tech/en/teradata-tdc-stock-jumps-29-after-hours-as-board-pact-upbeat-2026-outlook-lift-shares/"
+    ]
+  },
+  {
+    "ticker": "CNX",
+    "company": "CNX Resources Corporation",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 2,
+      "disruption": 4,
+      "industry": 2,
+      "demand": 4,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Commodity gas producer with no pricing power; its edges are a low-cost Marcellus/Utica position (~$1.63/Mcfe production cost), integrated midstream and 9.7 Tcfe of proved reserves.",
+      "disruption": "Natural gas is not being displaced near term; demand from power, data centers and LNG is the main story in Appalachia, and the energy transition is a slow, distant threat.",
+      "industry": "Price-taker in a basin with chronic takeaway constraints; CNX widened its 2026 gas differential guidance to ($0.71)/MMBtu from ($0.59), and Q3 realized $2.22/Mcfe unhedged against a $2.95 NYMEX.",
+      "demand": "Multi-year tailwinds from data-center power campuses (e.g., Homer City, PA) and LNG exports could narrow Appalachian discounts, though CNX output is flat in maintenance mode (Q3 1,699 MMcfe/d vs 1,753).",
+      "management": "Owner-like capital return: ~111M shares retired since 2020 (-36%) at an average ~$21, 27 straight FCF quarters, and FY26 FCF guidance raised to ~$550M.",
+      "tail_risk": "Net debt of ~$2.3B is manageable against ~$1.3B of adjusted EBITDAX, and heavy hedging (82% of 2026 gas at $3.53; 409 Bcf of 2027 at $4.16) cushions prices, but the business remains exposed to commodity swings and Pennsylvania regulation.",
+      "catalyst": "Treasury's final Section 45Z rule, expected around year-end 2026, should unlock ~$40M a year of credit sales from 2027; it helps but is small next to ~$550M of FCF."
+    },
+    "bull_case": "Local demand from data centers and power plants narrows Appalachian basis, while 2027 hedges at $4.16 and relentless buybacks drive strong FCF-per-share growth.",
+    "bear_case": "Takeaway limits and weak in-basin pricing persist, so realized prices stay well below Henry Hub, and once hedges roll off, FCF shrinks with the gas strip.",
+    "key_risk": "A prolonged slump in natural gas prices or wider Appalachian basis once the hedge book expires after 2027.",
+    "catalyst_note": "Final 45Z rule (expected by or shortly after year-end 2026) and the 2027 guidance in late January.",
+    "sources": [
+      "https://www.securities.io/cnx-q3-net-income-falls-to-165-2-million-as-2026-fcf-guidance-rises/",
+      "https://finviz.com/news/411202/cnx-reports-third-quarter-results",
+      "https://www.aogr.com/magazine/cover-story/appalachia-oil-gas-producers-look-to-growing-gas-demand-to-spark-next-growth-cycle"
+    ]
+  },
+  {
+    "ticker": "LRN",
+    "company": "Stride Inc.",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 3,
+      "industry": 3,
+      "demand": 3,
+      "management": 2,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "With Pearson, it is one of the two operators enrolling a large share of US virtual-school students (K12 has over 240K students), but losing the Lone Star program (~3,000 students) shows school contracts can walk.",
+      "disruption": "Online schooling is growing, but changes in Google search and AI tools cut Stride's marketing effectiveness this fall, and some districts now run their own virtual options.",
+      "industry": "Effectively a two-player market, but funded by state money and shaped by charter rules; reporting in Indiana and Colorado on inflated enrollment counts keeps the sector under scrutiny.",
+      "demand": "Fully virtual enrollment has roughly doubled from pre-pandemic levels to ~600K, but Stride's Q1 FY27 average enrollment fell 2.5% to 241.4K; Career Learning is +2%, and General Education revenue is down 1.8%.",
+      "management": "The Launchpad platform rollout failed again at school launch, the CEO changed (Bob Knowling since late Jul 2026), and a securities suit alleges ghost students and a hidden customer-experience problem; the new CEO has started a reset with a capital allocation committee.",
+      "tail_risk": "Q1 cash and securities of $884M against $418M of debt now classified as current; open exposures are the EDVA securities class action, the Gallup-McKinley 'ghost students' complaint and dependence on state per-pupil funding.",
+      "catalyst": "The new CEO's strategic reassessment, a $311M buyback authorization through Oct 2027, and whether in-year enrollment gains hold are possible catalysts, but their timing is unclear."
+    },
+    "bull_case": "Knowling fixes the platform and marketing funnel, enrollments turn positive in FY27 as guidance assumes, Career Learning keeps growing, and net cash funds buybacks toward the reaffirmed FY28 targets.",
+    "bear_case": "Execution problems and reputational damage from the ghost-student allegations keep enrollment falling, while schools or states move programs elsewhere and litigation drags on.",
+    "key_risk": "Further enrollment losses or regulatory/funding action tied to the alleged enrollment inflation and service failures.",
+    "catalyst_note": "Q2 FY27 results (Jan 2027) will show whether the reset and in-year enrollment growth are working.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001157408/000117184326006722/exh_991.htm",
+      "https://finviz.com/news/405158/stride-beats-on-revenue-misses-the-whisper-as-enrollment-declines-and-a-new-ceo-starts-a-reset",
+      "https://www.bfalaw.com/cases/stride-inc-class-action-lawsuit",
+      "https://www.chalkbeat.org/2026/08/27/virtual-school-enrollment-has-surged-since-pandemic-new-federal-data-shows/"
+    ]
+  },
+  {
+    "ticker": "PAYS",
+    "company": "Paysign Inc.",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 3,
+      "industry": 2,
+      "demand": 4,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Copay-assistance rules software (credited with shielding clients from ~$82.5M of accumulator costs in Q3) gives it an edge in pharma, but losing 113 plasma centers to a bank-affiliated processor shows switching costs in plasma are low.",
+      "disruption": "Changes in payer copay-accumulator practices or bank-partner consolidation could undercut the business, though neither threat is making the product obsolete now.",
+      "industry": "Prepaid card processing is a crowded field of larger, better-funded rivals (the 10-K says so without naming them), and plasma clients can move processing to their banking partners.",
+      "demand": "Pharma affordability revenue +110% to $16.6M in Q3 2026 with 167 programs (+62 net in 12 months) and 190-195 expected by year-end; plasma is flat to shrinking (562 centers falling to 445-450).",
+      "management": "Raised profit guidance for a third straight time (FY26 adj. EBITDA $38.5-40M, gross margin up 840bps to 64.7%) with no bank debt, but the Apherion regulatory timeline slipped and is no longer given.",
+      "tail_risk": "No bank debt and $34.5M unrestricted cash, but the company relies on sponsor banks to issue its cards, plasma clients can leave (the lost centers produced $11.3M of trailing revenue, ~10% of the FY26 guide), and it is a small company in a heavily regulated payments niche.",
+      "catalyst": "Year-end affordability program count and 2027 guidance (around March) should show whether pharma growth outruns the plasma drag; Apherion approval has no set timing."
+    },
+    "bull_case": "Patient affordability, now over half of revenue, keeps doubling at higher margins, driving rapid operating leverage, while new plasma clients backfill the lost centers.",
+    "bear_case": "Plasma keeps leaking to bank-affiliated processors, pharma growth slows as programs mature or competitors copy the accumulator tools, and the small revenue base leaves little room for error.",
+    "key_risk": "Further plasma client defections or a disruption in sponsor-bank relationships.",
+    "catalyst_note": "Q4 2026 results and 2027 outlook (expected ~March 2027), the first full-year view of the plasma loss.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001496443/000168316826008440/paysign_ex9901.htm",
+      "https://finviz.com/news/419685/paysign-beats-and-raises-profit-guidance-as-pharma-surges-but-a-113-center-plasma-defection-caps-the-revenue-outlook",
+      "https://www.mitrade.com/insights/news/live-news/article-8-2254892-20261115",
+      "https://www.stocktitan.net/sec-filings/PAYS/10-k-paysign-inc-files-annual-report-3376b58fa9c8.html"
+    ]
   }
 ]
