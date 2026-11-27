@@ -1118,5 +1118,172 @@
       "https://uk.investing.com/news/-4694485",
       "https://kalkinemedia.com/ca/news/announcements/kaplan-fox-launches-securities-probe-into-godaddy-inc-after-q4-2025-earnings-reveal-impact-of-dotcom-domain-promotion"
     ]
+  },
+  {
+    "ticker": "EAT",
+    "company": "Brinker International Inc.",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 4,
+      "industry": 2,
+      "demand": 2,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 2
+    },
+    "reasons": {
+      "moat": "Chili's brand plus scale buying and advertising support an everyday-value price point rivals struggle to match, but casual-dining advantages are contestable and Maggiano's (comps -3.4%) shows brand strength is not portfolio-wide.",
+      "disruption": "A sit-down meal is hard to substitute digitally; the main threats (delivery, fast-food value wars) are slow-moving, and Chili's is currently taking share from fast food with items like the Big Crispy sandwich.",
+      "industry": "Casual dining is fragmented and promotional, with Darden/Olive Garden, Texas Roadhouse, Applebee's and QSR chains all competing on value offers and limited-time deals.",
+      "demand": "Category demand is roughly flat to declining; Chili's 10.1% comps on top of 21% and 14% (52% three-year stack) look like a share-gain/cyclical peak that will be hard to repeat against a pressured consumer.",
+      "management": "CEO Kevin Hochman's turnaround delivered 22 straight quarters of Chili's comp growth, restaurant margin up to 17.7%, a raised FY27 EPS guide to $13.30-$13.90, and steady buybacks (diluted shares 43.0M vs 45.8M).",
+      "tail_risk": "Long-term debt and finance leases of about $451M against only $30.7M cash, with 8.25% notes refinanced on the revolver; leverage is manageable but a traffic reversal would hit a high fixed-cost base quickly.",
+      "catalyst": "No dated event beyond routine quarterly reports; the FY27 53rd week (about $0.70 EPS) is already in guidance and comps get tougher."
+    },
+    "bull_case": "Chili's keeps compounding traffic gains (6.4% in Q1 FY27) through value positioning and operational fixes, while a Maggiano's turnaround and buybacks drive EPS above the raised guide.",
+    "bear_case": "After a 52% three-year comp stack, Chili's laps impossible comparisons as competitors match its value messaging, and margin deleverage hits a thinly capitalized balance sheet.",
+    "key_risk": "Mean reversion in Chili's traffic against peak comparisons in a pressured consumer environment.",
+    "catalyst_note": "Next quarterly report (fiscal Q2 FY27, around late January 2027) is the only visible checkpoint; no transformative event identified.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000703351/000070335126000036/fy27q1ex991-earningsrelease.htm",
+      "https://www.nrn.com/casual-dining/brinker-s-2027-off-to-a-strong-start-as-chili-s-compounds-year-over-year-sales-growth",
+      "https://www.nasdaq.com/articles/eats-traffic-growth-structural-or-fueled-promotional-timing"
+    ]
+  },
+  {
+    "ticker": "ANF",
+    "company": "Abercrombie & Fitch Company",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 2,
+      "disruption": 3,
+      "industry": 2,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 4,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Revived Abercrombie and Hollister brands command fuller prices today (higher AUR, fewer promotions), but fashion-brand heat is fickle and the flagship brand fell 1% in FY25 before rebounding.",
+      "disruption": "Fast fashion (Zara, H&M) and low-cost online players move faster on trends; ANF's omnichannel model copes, but the threat to mall-based specialty apparel is real and ongoing.",
+      "industry": "Specialty apparel is fragmented and promotional, with American Eagle, Gap, Urban Outfitters and global fast-fashion chains fighting for the same teen and young-adult wallet.",
+      "demand": "Apparel is a GDP-like category; Q3 FY26 sales grew 11% (comps +6%) and FY26 is guided to about 6%, but results are flattered by roughly $120M of IEEPA tariff refunds this year.",
+      "management": "Fran Horowitz has delivered 16 straight quarters of growth, kept the balance sheet debt-free, and cut the share count about 9% YTD with $382M of buybacks.",
+      "tail_risk": "About $724M cash, no reported borrowings and roughly $1.2B liquidity; main exposures are fashion misses, tariffs (10-12.5% assumed effective rate) and EMEA/geopolitical volatility.",
+      "catalyst": "Holiday sales read in early 2027 and possible options for the China business (partner or stake sale) are possible catalysts, but timing and outcome are unclear."
+    },
+    "bull_case": "Both brands keep growing with disciplined inventory, APAC (+24%) and store expansion add growth, and a cash-rich balance sheet funds at least $500M a year of buybacks.",
+    "bear_case": "Once tariff refunds roll off, underlying margins look thinner, and a fashion cycle turn or brand fatigue could reverse comps quickly in a promotional sector.",
+    "key_risk": "Fashion relevance: a miss on trends at Hollister or Abercrombie would hit comps and margins, as seen in FY25's margin decline.",
+    "catalyst_note": "Q4 FY26 results (about March 2027) and any holiday update; possible China business transaction, timing unknown.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001018840/000101884026000052/q32026pressrelease.htm",
+      "https://247wallst.com/companies/anf/earnings/2026/Q3",
+      "https://www.nasdaq.com/articles/abercrombies-comeback-work-progress"
+    ]
+  },
+  {
+    "ticker": "TNET",
+    "company": "TriNet Group Inc.",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 3,
+      "industry": 3,
+      "demand": 2,
+      "management": 3,
+      "tail_risk": 3,
+      "catalyst": 2
+    },
+    "reasons": {
+      "moat": "PEO scale lets TriNet pool small-business health plans and offer vertical HR bundles, creating moderate switching costs, but long-run retention of only about 80% shows the advantage is contestable.",
+      "disruption": "HR/payroll software platforms (e.g., Rippling, Justworks) and AI-driven HR tools pressure traditional PEO service bundles; TriNet is responding with AI that resolves nearly 60% of worksite-employee chats.",
+      "industry": "The PEO market has a handful of scaled players (ADP TotalSource, Insperity, Paychex, TriNet) but competes on benefits pricing; peer Insperity's average WSEs also fell 2% in Q3.",
+      "demand": "Q3 2026 revenue fell 5% and worksite employees fell 11% to about 295K after health-plan repricing; management says the timing of a return to WSE growth is uncertain.",
+      "management": "CEO Mike Simonds completed repricing and improved the insurance cost ratio to 89%, with retention and new sales ACV improving, but the strategy has shrunk the customer base; capital returns via buybacks and a $0.29 dividend.",
+      "tail_risk": "About $896M of debt against $328M cash; high-single-digit healthcare cost trend is the core risk because insurance service revenue (about $1.0B of $1.18B) carries pass-through claims exposure.",
+      "catalyst": "No dated event; 2027 guidance in early 2027 will show whether WSE growth resumes, but management has not committed to a date."
+    },
+    "bull_case": "Repricing is done, the insurance cost ratio is stabilizing, retention and new sales are turning up, and margin recovery plus buybacks lift earnings even before WSE growth returns.",
+    "bear_case": "Health-cost inflation outpaces pricing again while software-led HR rivals take small-business clients, leaving TriNet with a shrinking base and thin 7-9% EBITDA margins.",
+    "key_risk": "Healthcare claims inflation exceeding priced-in assumptions, compressing the insurance margin.",
+    "catalyst_note": "FY2026 results and 2027 outlook (around February 2027) are the next checkpoint; return to WSE growth has no firm timing.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000937098/000093709826000061/tnet-093026xexhibit991.htm",
+      "https://www.marketbeat.com/instant-alerts/transcript-trinet-group-q3-earnings-call-highlights-2026-10-30/",
+      "https://www.quiverquant.com/news/Insperity+Q3+Revenue+Reaches+%241.651+Billion+as+Net+Loss+Narrows"
+    ]
+  },
+  {
+    "ticker": "INTU",
+    "company": "Intuit Inc.",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 5,
+      "disruption": 3,
+      "industry": 4,
+      "demand": 4,
+      "management": 3,
+      "tail_risk": 4,
+      "catalyst": 4
+    },
+    "reasons": {
+      "moat": "QuickBooks is the default small-business ledger, tied to accountants, payroll and payments; Online Ecosystem revenue grew 20% in Q1 FY27 with QBO Accounting up 19% on price, mix and customers.",
+      "disruption": "AI tools and low-cost tax filers are a real threat: the CEO said price is now the top reason customers leave TurboTax, and the stock is down about 53% YTD on AI fears, though Intuit is embedding AI agents across products.",
+      "industry": "Intuit dominates SMB accounting and DIY tax, but low-end tax pricing is now contested enough that Intuit is cutting DIY prices in FY27.",
+      "demand": "SMB digitization drives mid-teens growth in Global Business Solutions (+15%), offset by slow Consumer (+2-4% FY27 guide) and Credit Karma (+3-7%); total FY27 revenue guided to +8-9%.",
+      "management": "Strong long-run record and aggressive buybacks ($1.5B in Q1, 15% dividend hike), but FY27 revenue guidance was cut twice and selling Mailchimp for about $3.7B reflects poor M&A returns.",
+      "tail_risk": "About $6.9B debt against $5.3B cash is modest net leverage for roughly $8B of non-GAAP operating income; customers are highly diversified, with tax-policy/free-filing as the main regulatory overhang.",
+      "catalyst": "Mailchimp sale to Bending Spoons should close in early calendar 2027 with about $3.3B cash earmarked for buybacks, and the January-April 2027 tax season will test the DIY pricing reset."
+    },
+    "bull_case": "QuickBooks and money/payroll services keep compounding near 20%, the TurboTax price reset wins back DIY share, and Mailchimp proceeds fund large buybacks at a depressed valuation.",
+    "bear_case": "AI-native assistants and low-cost filers commoditize tax prep and basic bookkeeping, forcing further price cuts while Credit Karma stays volatile and guidance keeps slipping.",
+    "key_risk": "AI-enabled and low-cost competitors eroding TurboTax pricing power and, over time, QuickBooks' low end.",
+    "catalyst_note": "Mailchimp sale close (early 2027) plus about $3.3B buyback, and tax-season 2027 TurboTax unit results reported around May 2027.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000896878/000089687826000043/fy27q1earningspressrelease.htm",
+      "https://www.cfodive.com/news/intuit-expects-2027-revenue-decelerate-cfo-AI/828869/",
+      "https://primexbt.com/news/intuit-shares-fall-more-than-10-after-hours-as-company-cuts-fiscal-2027-outlook/",
+      "https://stocktwits.com/news-articles/markets/equity/intuit-ceo-admits-pricing-is-driving-turbo-tax-customers-away-says-low-cost-fix-coming-as-stock-extends-tumble-overnight/cZYNiVQRJoq?.tsrc=rss"
+    ]
+  },
+  {
+    "ticker": "DXC",
+    "company": "DXC Technology Company",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 2,
+      "disruption": 2,
+      "industry": 2,
+      "demand": 1,
+      "management": 2,
+      "tail_risk": 2,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Running mission-critical legacy systems creates some switching friction, but persistent organic declines (-4% in Q2 FY27) show customers do leave or shrink scope; Insurance software is the only differentiated piece.",
+      "disruption": "Labor-based IT services and legacy infrastructure outsourcing are directly exposed to AI automation and cloud migration; GIS revenue fell 10% organically with margin down to 4.6%.",
+      "industry": "IT services is crowded (Accenture, Kyndryl, Cognizant, Indian IT firms) with price competition, and the whole sector de-rated in 2026 on AI substitution fears.",
+      "demand": "Structural decline: FY27 organic revenue guided to -5.0% to -5.5%, Q2 bookings fell 10% with book-to-bill of 0.80x, and Q3 is guided to about -6%.",
+      "management": "CEO Raul Fernandez has paid down debt ($400M in H1) and bought back stock, but just cut FY27 revenue, margin, EPS and FCF guidance, and the core recovery he promised keeps slipping.",
+      "tail_risk": "About $3.06B debt (including $935M current) vs $1.6B cash, shrinking revenue and a guided FCF cut to about $600M; manageable now but the trend erodes coverage.",
+      "catalyst": "DXC confirmed talks to sell its insurance business, reported at around $2.4B, which could fund debt reduction and buybacks, but timing and terms are unconfirmed."
+    },
+    "bull_case": "An insurance-unit sale near $2.4B crystallizes value against a depressed market cap and funds deleveraging and buybacks, while AI work and cost cuts stabilize the core.",
+    "bear_case": "Selling the highest-margin segment leaves a shrinking, low-margin infrastructure and consulting business losing share to AI automation and cheaper rivals.",
+    "key_risk": "Continued organic revenue decline with falling bookings (0.80x book-to-bill) and margins, worsened if the profitable insurance unit is sold.",
+    "catalyst_note": "Possible insurance business sale announcement (talks confirmed, reported about $2.4B); Q3 FY27 results around late January 2027.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001688568/000168856826000089/dxcfy27q2pressrelease.htm",
+      "https://finsee.ai/earnings/dxc/2027/q2/en/",
+      "https://www.newsquawk.com/headlines/dxc-dxc-insurance-software-unit-sale-could-fetch-around-usd-24bln-according-to-reports",
+      "https://www.fool.com/investing/2026/06/21/wall-street-just-sold-off-these-it-services-stocks/"
+    ]
   }
 ]
