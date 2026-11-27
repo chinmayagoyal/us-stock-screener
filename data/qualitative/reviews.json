@@ -1452,5 +1452,174 @@
       "https://rbnenergy.com/daily-posts/analyst-insight/q3-2026-earnings-calls-eog-lifts-2026-oil-guidance-doubles-janus-plant",
       "https://www.businesstoday.com.my/2026/11/16/brent-crude-could-fall-to-us67-by-end-2027-as-global-oil-market-swings-to-surplus/"
     ]
+  },
+  {
+    "ticker": "GTX",
+    "company": "Garrett Motion Inc.",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 2,
+      "industry": 3,
+      "demand": 2,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Calls itself a global leader in the roughly $10B OEM turbo industry, holds about 1,350 patents and has won over 50% of turbo awards for years, but OEMs have strong pricing leverage and contracts carry built-in price step-downs.",
+      "disruption": "The core turbo product depends on combustion and hybrid engines, and the 10-K flags faster BEV adoption as a key risk; zero-emission e-powertrain and e-cooling products only reach production in 2027.",
+      "industry": "A few global turbo suppliers (BorgWarner among the named peers) face concentrated OEM buyers. Supply is rational, but customers set the price.",
+      "demand": "Q3 sales rose 3%, but gasoline turbos fell 5% on soft China demand and the company expects 2026 light-vehicle production to drop 2-4%; commercial vehicle and industrial (+23%) is the bright spot.",
+      "management": "Adjusted EBIT margin expanded to 16.3% from 14.7% and the 2026 outlook midpoint was reaffirmed. Management bought back $57M of stock in Q3, repaid $50M of term loan early and announced a new $250M buyback for 2027.",
+      "tail_risk": "Debt is about $1.38B against $211M cash, roughly 1.7x estimated EBITDA. The top 10 customers are about 62% of sales (Stellantis 12%, BMW 11%, Ford 11%), and manufacturing in China and Mexico creates tariff exposure.",
+      "catalyst": "The $250M buyback starts Jan 1, 2027 and e-powertrain/e-cooling production is due in 2027, but no single event is likely to change the story."
+    },
+    "bull_case": "A cash-generative niche leader keeps taking share in a flat or shrinking ICE market, gains from hybrids and commercial/industrial turbos, and returns most of its free cash flow ($410-450M guided for 2026) through buybacks.",
+    "bear_case": "Light-vehicle volumes and the ICE share both shrink while OEM price-downs continue, and zero-emission products fail to scale fast enough to replace the turbo profit pool.",
+    "key_risk": "Faster BEV adoption, especially in China and Europe, eroding demand for light-vehicle turbochargers.",
+    "catalyst_note": "New $250M repurchase program from Jan 2027; first E-Powertrain/E-Cooling production in 2027; Q4 results around February 2027.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001735707/000173570726000033/exhibit99_1-2026q3.htm",
+      "https://www.sec.gov/Archives/edgar/data/1735707/000173570726000009/gtx-20251231.htm",
+      "https://www.metatrader.com/es/news/1353321-can-garrett-motion-sustain-its-turbocharger-momentum-in-2026"
+    ]
+  },
+  {
+    "ticker": "BGC",
+    "company": "BGC Group Inc.",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 3,
+      "industry": 3,
+      "demand": 4,
+      "management": 2,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "A large interdealer broker with liquidity network effects: FMX holds a 42% share of the US Treasury central limit order book (up from 37%) and is backed by a bank consortium (BofA, Barclays, Citadel, Citi and others). Voice broking still depends on retaining brokers.",
+      "disruption": "Management itself says AI and electronification will compress broker pay and pricing over time; BGC is leading that shift through Fenics (+13.3%) and its first fully AI-brokered trade, but the voice franchise is exposed.",
+      "industry": "Interdealer broking is an oligopoly, but FMX futures is attacking an entrenched CME in rates futures, and credit was the only line to shrink in Q3 (-2.5%).",
+      "demand": "Q3 revenue was a record $832.6M (+13%), with energy/commodities/shipping +18.8%, equities +28% and FMX revenue +35%; Q4 revenue is guided to $805-865M. Activity depends partly on volatility.",
+      "management": "Cantor holds about 72% of the votes against about 22% of the economics, the charter waives Cantor's corporate-opportunity duties, Lutnick-family conflicts are disclosed, and the co-CEO structure changes again at year-end (JP Aubin stepping aside).",
+      "tail_risk": "Liquidity is $917M and ratings were upgraded (Kroll BBB+), but the company carries meaningful senior-note debt, earnings remain exposed to trading volumes, and controlled-company governance limits minority protection.",
+      "catalyst": "Possible catalysts are FMX futures ramping (over 80k contracts a day, 112k in September) and the Q4 print, but no dated event like a spin or IPO of FMX was confirmed."
+    },
+    "bull_case": "FMX keeps taking Treasury cash and futures share with bank backing, and the mix shifts toward higher-margin electronic, data and exchange revenue while ECS grows strongly.",
+    "bear_case": "CME defends futures, AI compresses voice-broking economics, and Cantor-controlled governance keeps minority holders from capturing the value created.",
+    "key_risk": "Conflicts and governance under Cantor's majority voting control, combined with fee compression from electronification.",
+    "catalyst_note": "Q4 2026 results (early Feb 2027) against the $805-865M revenue guide; FMX futures volume and share data each month.",
+    "sources": [
+      "https://www.financemagnates.com/institutional-forex/bgc-groups-quarterly-profit-more-than-doubles-on-record-revenue-and-fanatics-sale/",
+      "https://finviz.com/news/417390/bgcs-in-line-eps-undersells-a-reaccelerating-quarter-as-fmx-gains-traction-but-investor-sentiment-sours",
+      "https://www.tipranks.com/stocks/bgc/risk-factors",
+      "https://www.risk.net/markets/interest-rate-markets/7959324/consortium-backs-bgcs-effort-to-challenge-cme",
+      "https://stockstory.org/us/stocks/nasdaq/bgc/news/earnings-call/bgc-q3-2026-deep-dive-ai-progress-and-segment-growth-offset-by-leadership-changes"
+    ]
+  },
+  {
+    "ticker": "EDU",
+    "company": "New Oriental Education & Technology Group Inc. Sponsored ADR representing 10 Ordinary Share (Cayman Islands)",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 3,
+      "industry": 3,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 2,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "China's best-known private education brand, now operating among a small set of compliant survivors after the double-reduction rules, with $2.1B of deferred revenue showing prepaid customer loyalty.",
+      "disruption": "AI tutoring is a real substitution threat. Management calls AI its core priority, and the intelligent learning devices business is still small.",
+      "industry": "Consolidated since the 2021 cleanup, but TAL, Gaotu and others compete hard in non-academic tutoring and learning devices.",
+      "demand": "Q1 FY27 revenue grew 23.1% and FY27 is guided +14-18%, but overseas test prep and consulting, the historical cash cow, grew only about 4-8%, and China's school-age population is shrinking.",
+      "management": "Founder-led and shareholder-friendly. FY26 operating margin rose to 11.4% from 8.7%, the $300M FY26 buyback is complete, and FY27 brings a $200M buyback plus a $300M dividend.",
+      "tail_risk": "Holds roughly $5.6B of cash, term deposits and short-term investments, but Chinese education policy can wipe out business lines overnight (2021 precedent), along with VIE-structure and ADR delisting risk.",
+      "catalyst": "Q2 FY27 results come in late January and the second dividend installment follows, but neither is likely to re-rate the stock."
+    },
+    "bull_case": "Revenue grows double digits from adult and domestic test prep and non-academic tutoring with steady margin expansion, while a large net cash pile funds rising dividends and buybacks.",
+    "bear_case": "Overseas study demand keeps fading, demographics shrink the student base, and Beijing tightens education or platform rules again.",
+    "key_risk": "Chinese regulatory intervention in private education, with a 2021-style shock that could impair the equity regardless of the cash balance.",
+    "catalyst_note": "FY27 Q2 results around late January 2027; first $1.00/ADS dividend installment paid around Dec 4, 2026; $200M buyback not yet started as of Oct 27.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001372920/000119312526435034/d70385dex991.htm",
+      "https://finviz.com/news/373844/new-oriental-announces-results-for-the-fourth-fiscal-quarter-and-the-fiscal-year-ended-may-31-2026",
+      "https://eu.36kr.com/en/p/4034127948420736"
+    ]
+  },
+  {
+    "ticker": "ENS",
+    "company": "EnerSys",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 3,
+      "industry": 3,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 4,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Usually No. 1 or No. 2 in its niches, with about 55% of the US data-center lead-acid market, a service network and ties to UPS makers (Vertiv, Schneider, Eaton), but lead-acid batteries are largely a commodity.",
+      "disruption": "Lithium is taking over greenfield AI data-center and forklift builds. EnerSys is launching lithium products (DataSafe Noir, 2nd-gen motive), but data-center lithium sales are not expected until FY28.",
+      "industry": "Moderately concentrated niches, but it competes with large Asian lithium cell makers and other lead-acid incumbents.",
+      "demand": "Q2 FY27 sales were flat (-0.1%). Data-center demand grew double digits within NIS (+3.3%) and defense-driven PPS rose 21%, while material-handling-heavy IMS fell 7.8%; a mixed but improving picture.",
+      "management": "The 'Energize' reset lifted adjusted operating margin to 16.0% from 14.1%, $180M of stock has been repurchased year to date, and the defense-focused Ultralife deal paid a 166% premium (about $320M EV).",
+      "tail_risk": "Net leverage is 0.8x ($555M net debt) and customers are diversified, but 45X manufacturing credits ($44M in the quarter) are about 37% of adjusted EPS ($3.22 vs $2.02 without them), which creates policy dependence.",
+      "catalyst": "Ultralife closing is expected in Q1 calendar 2027 and Q3 is guided to $3.05-3.15 adjusted EPS, with lithium data-center traction a longer-dated catalyst."
+    },
+    "bull_case": "AI data-center backup power and defense batteries (boosted by Ultralife) become a growing share of the mix, lifting margins while buybacks shrink the share count.",
+    "bear_case": "Lithium competitors capture the data-center transition before EnerSys scales, material handling stays weak, and any rollback of 45X credits removes about a third of adjusted earnings.",
+    "key_risk": "Heavy reliance on IRC 45X credits for reported profits, plus the lead-acid-to-lithium substitution.",
+    "catalyst_note": "Ultralife tender offer expected to close Q1 CY2027; Q3 FY27 results early February 2027.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001289308/000162828026073041/ex991_earningsx2qfy27.htm",
+      "https://www.sec.gov/Archives/edgar/data/0001289308/000119312526434415/d143472dex991.htm",
+      "https://finance.yahoo.com/sectors/energy/articles/enersys-touts-data-center-growth-210600617.html"
+    ]
+  },
+  {
+    "ticker": "TTD",
+    "company": "The Trade Desk Inc.",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 2,
+      "industry": 2,
+      "demand": 2,
+      "management": 3,
+      "tail_risk": 4,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "The largest independent DSP, with customer retention above 95% for a decade and deep CTV integrations (Netflix data targeting via Kokai), but its fee-based middleman position is being contested.",
+      "disruption": "Amazon's DSP undercuts it on fees and roughly doubled its share of tracked programmatic spend to just under 20% in about 15 months. Google's Buyer Direct and agentic tools that shift budgets across DSPs threaten disintermediation, and Safari began blocking its ad domain in September.",
+      "industry": "Walled gardens (Google, Meta, Amazon) are taking share from the open web, challenger CTV DSPs (Viant and others) are winning business, and agencies are buying direct from sellers.",
+      "demand": "Q3 revenue fell 0.5% (first decline since the 2016 IPO), or roughly 8% excluding political and a one-off partner deal; Q4 is guided at no less than $755M versus $846.8M a year ago, about 11% lower.",
+      "management": "Green's $150M open-market purchase and a 15% headcount cut (about 575 roles, over $100M in expected savings) show urgency, but he keeps super-majority control and growth fell from 12% to negative within 2026.",
+      "tail_risk": "No funded debt, $1.23B cash plus $420M short-term investments and $804M of 9-month operating cash flow; the risk is gradual competitive erosion, not solvency.",
+      "catalyst": "The open measurement product launches this quarter and the buyback was expanded to $1B, but Q1 2027 faces a tough post-election seasonal drop, so a recovery has no clear date."
+    },
+    "bull_case": "As the neutral buyer-side platform, TTD wins CTV and retail-media budgets that advertisers won't hand to walled gardens, and AI products (Kokai/Zuma) plus a leaner cost base restore growth and margins.",
+    "bear_case": "Amazon's lower fees and Google's direct-buying tools steadily take share, forcing take-rate cuts while open-web spend shrinks, so revenue keeps declining.",
+    "key_risk": "Share loss and take-rate compression as Amazon DSP and other walled gardens bypass independent DSPs.",
+    "catalyst_note": "Open measurement launch in Q4 2026; Q4 results around February 2027 against the at-least-$755M guide; $1B buyback authorization.",
+    "sources": [
+      "https://www.thetradedesk.com/press-room/the-trade-desk-reports-third-quarter-2026-financial-results",
+      "https://ppc.land/trade-desk-revenue-drops-0-5-its-first-decline-since-its-2016-ipo/",
+      "https://ppc.land/trade-desks-flat-q3-included-3-points-from-a-partner-deal-that-wont-recur/",
+      "https://adexchanger.com/platforms/why-wall-street-turned-against-the-trade-desk",
+      "https://www.zacks.com/stock/news/3027815/trade-desk-s-736m-q3-revenues-is-a-growth-recovery-taking-shape"
+    ]
   }
 ]
