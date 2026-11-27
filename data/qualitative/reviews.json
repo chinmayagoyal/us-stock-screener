@@ -1285,5 +1285,172 @@
       "https://www.newsquawk.com/headlines/dxc-dxc-insurance-software-unit-sale-could-fetch-around-usd-24bln-according-to-reports",
       "https://www.fool.com/investing/2026/06/21/wall-street-just-sold-off-these-it-services-stocks/"
     ]
+  },
+  {
+    "ticker": "PEGA",
+    "company": "Pegasystems Inc.",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 3,
+      "industry": 3,
+      "demand": 3,
+      "management": 3,
+      "tail_risk": 2,
+      "catalyst": 4
+    },
+    "reasons": {
+      "moat": "Workflow and decisioning platform built into core processes at large banks, insurers and government; backlog of about $2.0B (+15%) and cloud at 59% of ACV point to sticky, high-switching-cost relationships.",
+      "disruption": "Agentic AI cuts both ways: Pega pitches Blueprint and Infinity Studio as AI-native app building, but management concedes buyers are distracted by AI offerings from many vendors and by in-house builds.",
+      "industry": "Contested market: the CFO names Salesforce, Microsoft and Adobe plus internal IT as competitors, alongside low-code rivals such as Appian; analyst leader rankings (Forrester, Gartner) help but do not set prices.",
+      "demand": "Total ACV growth slowed to 7% in constant currency in Q3 2026 (from 14% in FY2025); Pega Cloud ACV still grew 20%, but maintenance ACV fell 12% and Q3 revenue rose only 3%.",
+      "management": "Founder-led and buyback-heavy (diluted shares down about 8% year on year), but it dropped its 15% ACV target, will miss its FCF target, and is redoing go-to-market with job cuts to about 5,000 staff; the CEO admitted execution fell short.",
+      "tail_risk": "Appian trade-secret retrial starts January 11, 2027 (the original verdict was about $2.04B before it was reversed), plus Lanham Act claims and opt-out securities suits; no debt, but cash and investments fell to about $310M.",
+      "catalyst": "Dated binary events: the Appian retrial in January 2027 and Q4 results (management cites its strongest-ever Q4 pipeline) will show whether the sales reset is working."
+    },
+    "bull_case": "Q3 net-new ACV recovered to about $32M, the sales reset turns cloud growth back toward double-digit total ACV, and a favourable or settled Appian retrial removes the overhang, supporting the $700M+ 2028 FCF target.",
+    "bear_case": "The ACV slowdown proves structural as AI-native rivals and hyperscaler platforms win new workloads, while an adverse retrial verdict creates a liability that is large relative to Pega's thin cash balance.",
+    "key_risk": "An adverse outcome in the Appian trade-secret retrial (prior verdict about $2B) against roughly $310M of cash and investments.",
+    "catalyst_note": "Appian retrial begins January 11, 2027; Q4 2026 results and 2027 ACV framing in early 2027.",
+    "sources": [
+      "https://www.financialcontent.com/article/bizwire-2026-10-20-pega-cloud-acv-grows-20-in-q3-2026",
+      "https://www.sec.gov/Archives/edgar/data/0001013857/000101385726000050/pega-20260630.htm",
+      "https://finviz.com/news/405548/pegasystems-misses-badly-and-abandons-its-15-acv-target-as-best-bookings-quarter-of-2026-arrives-too-late",
+      "https://www.nasdaq.com/articles/pegasystems-highlights-ai-push-sales-reset-after-soft-acv-growth"
+    ]
+  },
+  {
+    "ticker": "CSTM",
+    "company": "Constellium SE",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 4,
+      "industry": 3,
+      "demand": 3,
+      "management": 3,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Qualified aerospace plate and Airware alloys plus automotive body sheet give some customer lock-in (A&T EBITDA a record $102M in Q3), but can sheet and industrial products are close to commodity.",
+      "disruption": "Aluminium lightweighting, recyclability and defense and semiconductor plate demand favour the product; no technology is replacing rolled aluminium in its core uses.",
+      "industry": "North American flat-rolled is concentrated (Novelis, Arconic, Kaiser, Constellium), but can sheet faces an import overhang (about 350kt of US imports through August), and the recent tightness came from a competitor outage at Oswego.",
+      "demand": "2026 is flattered by a $222M year-to-date metal price lag gain, record scrap spreads and the Oswego-driven auto sheet shortage; shipments fell 1% and management expects less favourable scrap spreads in 2027, so this looks like a cyclical high offset by multi-year aerospace repricing.",
+      "management": "New CEO Ingrid Joerg has raised guidance three times in 2026, paid down debt (redeemed $100M of 2028 notes, extended the ABL to 2031) and bought back $78M of stock year to date; it is a solid but short record.",
+      "tail_risk": "Net debt of about $1.66B at 1.6x leverage is manageable, but earnings are exposed to metal and scrap normalisation, Section 232 tariffs on Canadian aluminium hitting AS&I, and weak auto structures (AS&I EBITDA down 36%).",
+      "catalyst": "Capacity start-ups (third Issoire Airware casthouse early 2027, Muscle Shoals casting centre mid-2027) and 2027 aerospace contract repricing are visible, but a softer implied Q4 and normalising spreads blur the timing."
+    },
+    "bull_case": "With aerospace destocking over, 2027 contract repricing, tight plate capacity and new casthouses lift A&T, while recycling investment structurally lowers metal costs and keeps leverage at the low end of target.",
+    "bear_case": "The 2026 windfall from metal lag, scrap spreads and a competitor's outage reverses in 2027 just as can sheet imports and weak European auto demand hit volumes, so earnings fall back from a peak.",
+    "key_risk": "Normalisation of 2026's unusually favourable scrap spreads and metal price lag, which drove much of this year's 90% year-to-date EBITDA growth.",
+    "catalyst_note": "FY2026 results and 2027 guidance in February 2027; Airware casthouse shipments early 2027; Muscle Shoals casting centre mid-2027.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001563411/000156341126000198/a2026-q3xearningspressre.htm",
+      "https://finviz.com/news/410241/constellium-beats-consensus-but-misses-the-whisper-as-a-third-guidance-raise-meets-a-softer-q4-setup",
+      "https://www.alcircle.com/news/constellium-raises-2026-guidance-as-q3-adjusted-ebitda-hits-276m-revenue-jumps-22-121751"
+    ]
+  },
+  {
+    "ticker": "TXT",
+    "company": "Textron Inc.",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 4,
+      "industry": 4,
+      "demand": 4,
+      "management": 4,
+      "tail_risk": 4,
+      "catalyst": 4
+    },
+    "reasons": {
+      "moat": "Cessna and Beechcraft brands, a large installed fleet feeding aftermarket revenue, and Bell's MV-75 program-of-record are real advantages, but segment margins are only moderate (Aviation profit $179M on $1.68B revenue), so returns are not exceptional.",
+      "disruption": "Light jets, turboprops and military rotorcraft are hard to substitute; eAviation has been folded back into other segments, and electric aircraft are not a near-term threat.",
+      "industry": "Oligopolies with high certification barriers: in business aviation, Embraer, Pilatus and Gulfstream/Bombardier at the large end; in helicopters, Airbus, Leonardo and Sikorsky; defense prime awards lock in for decades.",
+      "demand": "Honeywell's 2026 outlook sees about 14,000 business aircraft deliveries over 2026-2035, with midsize jets the fastest-growing segment; Aviation backlog is $8.0B and Bell's is $7.6B, though bizjet demand stays cyclical.",
+      "management": "Consistent buybacks ($616M year to date), a portfolio clean-up (powersports sold in 2025, Industrial sale agreed) and guidance raised in Q3; CEO Lisa Atherton is pushing a pure aerospace and defense focus.",
+      "tail_risk": "About $3.47B of debt against $1.61B of cash is modest; the main exposures are execution and funding on the MV-75 development program (Bell revenue -9% in Q3 on lower MV-75 volume) and the bizjet cycle.",
+      "catalyst": "Sale of the Industrial segment to Kingswood Capital for $1.2B (about $1.1B net) is expected to close in H1 2027, with proceeds earmarked for more buybacks under a new 35M-share authorization."
+    },
+    "bull_case": "As a pure aerospace and defense company with roughly $19B of backlog, Textron can grow on Cessna jet deliveries (51 in Q3 vs 42) and MV-75 production ramp, while about $1.1B of sale proceeds shrinks the share count.",
+    "bear_case": "MV-75 slips or gets squeezed by Army budget changes, and a bizjet downturn hits Cessna just as the more diversified Industrial cash flows leave the portfolio.",
+    "key_risk": "MV-75 Cheyenne development execution and funding at Bell, which is now the main long-term growth engine.",
+    "catalyst_note": "2027 guidance in late January 2027; the Industrial sale is expected to close in H1 2027, followed by buybacks funded with the proceeds.",
+    "sources": [
+      "https://finviz.com/news/411187/textron-reports-third-quarter-2026-results-raises-full-year-adjusted-eps-and-cash-flow-outlook",
+      "https://www.airdatanews.com/textron-to-sell-industrial-business-for-us-1-2-billion-leaving-aerospace-and-defense-as-its-core-operations/",
+      "https://runwaygirlnetwork.com/2026/10/honeywell-aerospace-forecasts-continued-bizav-growth/"
+    ]
+  },
+  {
+    "ticker": "AGX",
+    "company": "Argan Inc.",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 4,
+      "industry": 4,
+      "demand": 4,
+      "management": 4,
+      "tail_risk": 4,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Gemma's long record executing gas-fired combined-cycle EPC projects earns repeat customers and strong margins (19.3% gross margin in fiscal Q2 2027), but this is project-by-project work with no lock-in.",
+      "disruption": "Gas generation is benefiting from data-centre load growth, and Argan also builds solar and battery projects; the threat would be a policy or technology shift away from gas, which looks slow-moving.",
+      "industry": "Few contractors can deliver large gas plants (Kiewit, Zachry, Bechtel and the like), and craft labour and turbine slots are scarce; however, owners are splitting scopes and taking on equipment risk, which limits pricing gains.",
+      "demand": "Revenue rose 62% to $384M in fiscal Q2 2027 on a US gas-power build-out tied to data centres, but backlog fell from $2.93B to $2.52B as awards lagged project burn.",
+      "management": "Disciplined bidding, no debt, a growing dividend ($0.50 a quarter, up from $0.375) and steady buybacks; Industrial segment project execution slipped (7.3% gross margin) and is being wound down.",
+      "tail_risk": "No debt and $1.03B of cash and investments, but revenue rests on a handful of large fixed-price EPC contracts, so a single cost overrun or cancellation can hit earnings hard.",
+      "catalyst": "Management expects several new project awards over the next 7-15 months, but award timing is uncertain; fiscal Q3 2027 results are due around early December."
+    },
+    "bull_case": "Gas-plant demand from data-centre and utility load growth converts into new multi-GW EPC awards, refilling backlog while the cash pile funds dividends and buybacks.",
+    "bear_case": "Backlog keeps falling as turbine shortages and owner-led procurement delay notices to proceed, leaving a revenue gap after current Texas projects pass their peak.",
+    "key_risk": "Backlog replenishment: revenue depends on landing a few large awards, and their timing is lumpy.",
+    "catalyst_note": "Fiscal Q3 2027 results (early December 2026) and any new full notice to proceed on a gas EPC project in the coming 7-15 months.",
+    "sources": [
+      "https://www.financialcontent.com/article/bizwire-2026-9-2-argan-inc-reports-second-quarter-fiscal-2027-results",
+      "https://zacks.com/stock/news/3024484/can-argan-keep-its-earnings-streak-alive-as-backlog-slips-further",
+      "https://www.powermag.com/is-the-power-project-crunch-upending-the-owner-epc-model/"
+    ]
+  },
+  {
+    "ticker": "EOG",
+    "company": "EOG Resources Inc.",
+    "review_date": "2026-11-27",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 3,
+      "industry": 2,
+      "demand": 2,
+      "management": 5,
+      "tail_risk": 3,
+      "catalyst": 2
+    },
+    "reasons": {
+      "moat": "Low-cost premium inventory (cash operating costs of $10.49/Boe, Delaware returns expected to hold for about 10 years) and completion know-how are a cost edge, but EOG remains a price-taker in oil and gas.",
+      "disruption": "The energy transition is a real but slow threat to oil demand; JKM-linked LNG feedgas deals (over 1 Bcf/d by 2030) diversify EOG toward gas.",
+      "industry": "OPEC+ is fragmenting (the UAE left in May 2026 and is ramping output), and BMI sees about 7.7M bpd of 2027 supply growth, with market-share competition a plausible scenario.",
+      "demand": "Q3 2026 earnings were lifted by WTI of about $86 amid the Middle East conflict and Hormuz disruption; BMI forecasts Brent falling to about $67 by Q4 2027 as a surplus builds, making this look like a cyclical earnings peak.",
+      "management": "A 28-year regular dividend record (just raised 8% to $1.10 a quarter), capex held at $6.5B, a 70% minimum cash return framework and low leverage make for a strong capital allocation record.",
+      "tail_risk": "The balance sheet is strong (net debt $2.2B, 6.2% of capitalisation; $5.7B of cash), but cash flow is highly exposed to a forecast 2027 price drop, with cost inflation also building in drilling and completions, steel and diesel.",
+      "catalyst": "The dated events in view (a possible Hormuz reopening in Q1 2027, 2027 guidance with low single-digit oil growth and rising costs) skew negative for prices; no clear positive catalyst."
+    },
+    "bull_case": "EOG's low cost structure and fortress balance sheet let it keep buying back stock through a downturn, while Utica, Dorado and LNG-linked gas sales add a second growth leg.",
+    "bear_case": "Gulf supply returns, oil swings into a 2027 surplus, and EOG's record 2026 free cash flow (about $9.7B at the strip) falls sharply while service costs rise.",
+    "key_risk": "An oil price reversal from conflict-elevated levels as Gulf exports recover and OPEC+ cohesion weakens.",
+    "catalyst_note": "Q4 2026 results and 2027 capital plan (around February 2027); Strait of Hormuz reopening timing; CFO transition on January 1, 2027.",
+    "sources": [
+      "https://finviz.com/news/417814/eog-resources-reports-third-quarter-2026-results-and-raises-regular-dividend-8",
+      "https://finviz.com/news/418518/eog-resources-beats-handily-but-sequential-cooling-and-creeping-costs-temper-a-record-volume-quarter",
+      "https://rbnenergy.com/daily-posts/analyst-insight/q3-2026-earnings-calls-eog-lifts-2026-oil-guidance-doubles-janus-plant",
+      "https://www.businesstoday.com.my/2026/11/16/brent-crude-could-fall-to-us67-by-end-2027-as-global-oil-market-swings-to-surplus/"
+    ]
   }
 ]
