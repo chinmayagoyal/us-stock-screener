@@ -1,57 +1,38 @@
 ticker,company,list,reason,priority_score
-EAT,Brinker International Inc.,Both,never reviewed,193.93564356435644
-ANF,Abercrombie & Fitch Company,Both,never reviewed,190.84158415841586
-TNET,TriNet Group Inc.,Both,never reviewed,190.47029702970298
-INTU,Intuit Inc.,Long-term value,never reviewed,99.13366336633663
-DXC,DXC Technology Company,Long-term value,never reviewed,97.52475247524752
-PEGA,Pegasystems Inc.,Long-term value,never reviewed,97.4009900990099
-CSTM,Constellium SE,Long-term value,never reviewed,97.02970297029702
-TXT,Textron Inc.,Long-term value,never reviewed,96.78217821782178
-AGX,Argan Inc.,Compounder,never reviewed,96.61016949152543
-EOG,EOG Resources Inc.,Long-term value,never reviewed,96.59653465346535
-GTX,Garrett Motion Inc.,Long-term value,never reviewed,96.59653465346535
-BGC,BGC Group Inc.,Long-term value,never reviewed,96.4108910891089
-EDU,New Oriental Education & Technology Group Inc. Sponsored ADR representing 10 Ordinary Share (Cayman Islands),Long-term value,never reviewed,96.03960396039604
-ENS,EnerSys,Long-term value,never reviewed,95.79207920792079
-TTD,The Trade Desk Inc.,Long-term value,never reviewed,95.54455445544554
-BKNG,Booking Holdings Inc.,Long-term value,never reviewed,95.42079207920791
-TDC,Teradata Corporation,Long-term value,never reviewed,95.29702970297029
-CNX,CNX Resources Corporation,Long-term value,never reviewed,95.17326732673267
-LRN,Stride Inc.,Long-term value,never reviewed,94.92574257425743
-PAYS,Paysign Inc.,Compounder,never reviewed,94.91525423728814
-SNEX,StoneX Group Inc.,Long-term value,never reviewed,94.80198019801979
-YETI,YETI Holdings Inc.,Long-term value,never reviewed,94.55445544554455
-LOGI,Logitech International S.A.,Long-term value,never reviewed,94.43069306930693
-GNTX,Gentex Corporation,Long-term value,never reviewed,94.3069306930693
-MTCH,Match Group Inc.,Long-term value,never reviewed,94.05940594059405
-AYI,Acuity Inc.,Long-term value,never reviewed,93.8118811881188
-CRUS,Cirrus Logic Inc.,Long-term value,never reviewed,93.56435643564357
-QNST,QuinStreet Inc.,Compounder,never reviewed,93.22033898305084
-KTB,Kontoor Brands Inc.,Long-term value,never reviewed,93.1930693069307
-JLL,Jones Lang LaSalle Incorporated,Long-term value,never reviewed,93.06930693069307
-BRC,Brady Corporation,Long-term value,never reviewed,92.94554455445545
-DVA,DaVita Inc.,Long-term value,never reviewed,92.82178217821783
-COKE,Coca-Cola Consolidated Inc.,Long-term value,never reviewed,92.69801980198021
-BKE,Buckle Inc. (The),Long-term value,never reviewed,92.45049504950495
-GMED,Globus Medical Inc.,Long-term value,never reviewed,91.70792079207921
-HRMY,Harmony Biosciences Holdings Inc.,Compounder,never reviewed,91.52542372881356
-MTH,Meritage Homes Corporation,Long-term value,never reviewed,90.34653465346535
-GRND,Grindr Inc.,Compounder,never reviewed,89.83050847457628
-ANET,Arista Networks Inc.,Compounder,never reviewed,88.13559322033898
-IESC,IES Holdings Inc.,Compounder,never reviewed,86.4406779661017
-CLS,Celestica Inc.,Compounder,never reviewed,84.7457627118644
-TOST,Toast Inc.,Compounder,never reviewed,83.05084745762711
-BLBD,Blue Bird Corporation,Compounder,never reviewed,81.35593220338984
-PTRN,Pattern Group Inc. Series A,Compounder,never reviewed,78.8135593220339
-NBIX,Neurocrine Biosciences Inc.,Compounder,never reviewed,78.8135593220339
-PAY,Paymentus Holdings Inc.,Compounder,never reviewed,76.27118644067797
-VRT,Vertiv Holdings LLC,Compounder,never reviewed,74.57627118644068
-PODD,Insulet Corporation,Compounder,never reviewed,72.88135593220339
-SN,SharkNinja Inc.,Compounder,never reviewed,71.1864406779661
-CLMB,Climb Global Solutions Inc.,Compounder,never reviewed,69.49152542372882
-MTSI,MACOM Technology Solutions Holdings Inc.,Compounder,never reviewed,67.79661016949152
-MEDP,Medpace Holdings Inc.,Compounder,never reviewed,66.10169491525424
-BE,Bloom Energy Corporation,Compounder,never reviewed,64.40677966101694
-HEI,Heico Corporation,Compounder,never reviewed,62.71186440677966
-LMAT,LeMaitre Vascular Inc.,Compounder,never reviewed,61.016949152542374
-PR,Permian Resources Corporation,Compounder,never reviewed,59.32203389830508
+MATX,Matson Inc.,Both,never reviewed,191.9753086419753
+SNDK,Sandisk Corporation,Long-term value,never reviewed,94.44444444444444
+YETI,YETI Holdings Inc.,Long-term value,never reviewed,94.32098765432099
+GNTX,Gentex Corporation,Long-term value,never reviewed,94.19753086419753
+LOGI,Logitech International S.A.,Long-term value,never reviewed,94.07407407407408
+AYI,Acuity Inc.,Long-term value,never reviewed,93.82716049382715
+BRC,Brady Corporation,Long-term value,never reviewed,93.58024691358024
+MTCH,Match Group Inc.,Long-term value,never reviewed,93.45679012345678
+TPR,Tapestry Inc.,Long-term value,never reviewed,93.33333333333333
+QNST,QuinStreet Inc.,Compounder,never reviewed,93.33333333333333
+BKE,Buckle Inc. (The),Long-term value,never reviewed,93.08641975308643
+KTB,Kontoor Brands Inc.,Long-term value,never reviewed,92.96296296296296
+CRUS,Cirrus Logic Inc.,Long-term value,never reviewed,92.8395061728395
+DVA,DaVita Inc.,Long-term value,never reviewed,92.34567901234568
+HRMY,Harmony Biosciences Holdings Inc.,Compounder,never reviewed,91.66666666666666
+URBN,Urban Outfitters Inc.,Long-term value,never reviewed,91.60493827160494
+JLL,Jones Lang LaSalle Incorporated,Long-term value,never reviewed,91.35802469135803
+PYPL,PayPal Holdings Inc.,Long-term value,never reviewed,90.12345679012346
+GRND,Grindr Inc.,Compounder,never reviewed,90.0
+ANET,Arista Networks Inc.,Compounder,never reviewed,88.33333333333333
+CLS,Celestica Inc.,Compounder,never reviewed,86.66666666666667
+TOST,Toast Inc.,Compounder,never reviewed,84.16666666666667
+IESC,IES Holdings Inc.,Compounder,never reviewed,84.16666666666667
+NBIX,Neurocrine Biosciences Inc.,Compounder,never reviewed,81.66666666666667
+BLBD,Blue Bird Corporation,Compounder,never reviewed,80.0
+PTRN,Pattern Group Inc. Series A,Compounder,never reviewed,78.33333333333333
+PAY,Paymentus Holdings Inc.,Compounder,never reviewed,76.66666666666667
+VRT,Vertiv Holdings LLC,Compounder,never reviewed,75.0
+PODD,Insulet Corporation,Compounder,never reviewed,73.33333333333333
+SN,SharkNinja Inc.,Compounder,never reviewed,71.66666666666667
+CLMB,Climb Global Solutions Inc.,Compounder,never reviewed,70.0
+MEDP,Medpace Holdings Inc.,Compounder,never reviewed,68.33333333333333
+MTSI,MACOM Technology Solutions Holdings Inc.,Compounder,never reviewed,66.66666666666666
+BE,Bloom Energy Corporation,Compounder,never reviewed,65.0
+LMAT,LeMaitre Vascular Inc.,Compounder,never reviewed,63.33333333333333
+HEI,Heico Corporation,Compounder,never reviewed,61.66666666666667
+PR,Permian Resources Corporation,Compounder,never reviewed,60.0
