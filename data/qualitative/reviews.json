@@ -1958,5 +1958,178 @@
       "https://www.tikr.com/blog/logitech-sinks-11-on-weak-holiday-guidance-as-chip-supplier-incident-bites-fortunately-q3-carries-the-brunt",
       "https://finimize.com/content/logi-asset-snapshot"
     ]
+  },
+  {
+    "ticker": "AYI",
+    "company": "Acuity Inc.",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 4,
+      "industry": 3,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 4,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Leading North American commercial lighting franchise with an entrenched independent-agent channel (~$3.6B ABL sales) plus Distech/Atrius/QSC controls with mid-20s segment margins.",
+      "disruption": "The LED transition is complete; connected controls, building automation and data-center cooling controls are tech shifts Acuity is positioned to benefit from.",
+      "industry": "Lighting is mature and contested by Signify, Current and imports, while Intelligent Spaces faces much larger building-automation rivals such as Johnson Controls, Honeywell and Siemens.",
+      "demand": "Management sees its end markets flat to down low single digits in FY2027 and ABL sales slipped 1% in FY2026; only Intelligent Spaces (+45% FY26, data centers) is growing.",
+      "management": "CEO Neil Ashe has delivered strong FCF ($748M in FY26, up 40%), buybacks and an 18% dividend raise, but paid a premium (~16x forward EBITDA) for Parameter and ABL margins fell 130bp in Q4.",
+      "tail_risk": "Debt of about $697M was roughly offset by $636M cash at FY26 year-end, but a $500M borrowing for Parameter and non-residential construction cyclicality add some exposure.",
+      "catalyst": "The $675M Parameter Technologies deal is expected to close in fiscal Q2 2027 (Dec-Feb) and fiscal Q1 results come in early January, but neither is a clear re-rating event."
+    },
+    "bull_case": "Intelligent Spaces keeps compounding at 20%+ margins with data-center exposure via Distech and Parameter, while ABL holds share and restores margin through pricing and cost discipline.",
+    "bear_case": "Lighting volumes keep eroding beneath price increases, ABL margins drift lower, and a string of richly priced acquisitions dilutes returns just as data-center spending cools.",
+    "key_risk": "Non-residential construction weakness compressing ABL, which still produces about 72% of segment operating profit.",
+    "catalyst_note": "Parameter close expected fiscal Q2 2027; Q1 FY2027 earnings in early January 2027.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001144215/000114421526000047/ayi-20261001x8xk_ex991.htm",
+      "https://inside.lighting/news/26-10/acuitys-lighting-segment-posts-36-billion-third-straight-year",
+      "https://inside.lighting/news/26-10/acuity-acquire-parameter-675m-data-center-bet",
+      "https://www.nasdaq.com/articles/acuity-riding-smart-building-trends-lighting-demand-lags"
+    ]
+  },
+  {
+    "ticker": "BRC",
+    "company": "Brady Corporation",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 4,
+      "industry": 3,
+      "demand": 3,
+      "management": 3,
+      "tail_risk": 3,
+      "catalyst": 4
+    },
+    "reasons": {
+      "moat": "Niche identification and safety labeling with a printer-plus-consumables model (consumables ~40% of organic sales) supports gross margin near 52% and a long record of steady returns.",
+      "disruption": "Physical ID, wire marking and barcode capture remain needed in factories, warehouses and data centers; software-linked printers and scanners deepen customer lock-in.",
+      "industry": "Management describes AIDC as consolidated among a few players, but the acquired Honeywell scanning business competes head-on with larger Zebra, and price competition is real.",
+      "demand": "FY26 organic growth was 5.3% with data-center wire ID strong and Asia up ~20%, while Europe manufacturing is weak; IPS is guided to roughly low-single-digit growth.",
+      "management": "Long-disciplined capital allocator, but a new CEO (Vineet Nargolwala, named June 2026) is executing the largest deal in company history, so the record is unproven.",
+      "tail_risk": "The $1.4B IPS purchase moves Brady from $172M net cash to ~2.5x net leverage and nearly doubles revenue, adding integration and memory/electronics cost risk.",
+      "catalyst": "Q1 FY2027 results on Dec 8, 2026 will be the first quarter including IPS, against FY27 adjusted EPS guidance of $6.25-$6.75 (about 23% growth at midpoint)."
+    },
+    "bull_case": "IPS, bought at about 8x EBITDA, adds ~$0.80 EPS plus $25M synergies and turns Brady into a broader industrial-technology platform while core IDS keeps compounding mid-single digits at ~20% margins.",
+    "bear_case": "A first-time CEO stumbles integrating a lower-margin, Zebra-dominated hardware business, leverage stays elevated, and European industrial weakness spreads.",
+    "key_risk": "Integration of the ~$1.15B-revenue IPS business and deleveraging from ~2.5x to below 2x within two years.",
+    "catalyst_note": "Q1 FY2027 earnings call on Dec 8, 2026, first quarter with IPS consolidated.",
+    "sources": [
+      "https://bradyid.gcs-web.com/news-releases/news-release-details/brady-corporation-reports-2026-fourth-quarter-and-record-full",
+      "https://www.webull.com/news/15514713521710080",
+      "https://finance.yahoo.com/markets/stocks/articles/honeywell-sells-barcode-scanner-brady-142901431.html",
+      "https://finviz.com/news/424805/brady-corporation-announces-first-quarter-2027-earnings-conference-call",
+      "https://biztimes.com/brady-corp-ceo-retires-successor-named"
+    ]
+  },
+  {
+    "ticker": "MTCH",
+    "company": "Match Group Inc.",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 2,
+      "industry": 3,
+      "demand": 2,
+      "management": 3,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Largest dating portfolio (Tinder, Hinge) with network effects and ~39% adjusted EBITDA margin, but user pools churn and Hinge itself shows a new brand can win share.",
+      "disruption": "Swipe fatigue, a shift toward in-person events, AI matchmaking apps and AI companionship threaten the core product; global dating app revenue fell for the first time in 2025.",
+      "industry": "Match is the clear leader as Bumble is taken private for $1.3B after revenue declines, but entry barriers for new apps are low and Apple/Google set the take rate.",
+      "demand": "Q3 2026 revenue fell 3% and payers fell 5% to 13.8M; Hinge (+19%) is the lone grower while Evergreen & Emerging brands dropped 20%.",
+      "management": "CEO Spencer Rascoff is cutting costs and returning ~71% of FCF via buybacks/dividends, but Tinder's turnaround is unproven after years of misses.",
+      "tail_risk": "About $3.6B of long-term debt against $729M cash, rising Apple EU and Google Play fees (~1pt 2027 margin headwind), plus safety litigation and past FTC actions.",
+      "catalyst": "Q4 results and 2027 outlook in early 2027, Tinder's new recommendation engine by year-end and Hinge's $1B 2027 revenue target are possible but uncertain triggers."
+    },
+    "bull_case": "Tinder DAU growth that resumed in September turns into payer growth in 2027 while Hinge reaches $1B in revenue, and heavy buybacks shrink the share count at a low multiple.",
+    "bear_case": "Gen Z keeps drifting from swipe apps toward IRL and AI alternatives, Tinder payers keep falling, and higher app store fees plus marketing spend squeeze margins.",
+    "key_risk": "Secular decline in paying users at Tinder and legacy brands outweighing Hinge's growth.",
+    "catalyst_note": "Q4 2026 results with 2027 guidance in early 2027; Google Play fee change from Q2 2027.",
+    "sources": [
+      "https://www.securities.io/payers-fall-5-at-match-group-as-q3-revenue-slips-to-891-million/",
+      "https://www.globaldatinginsights.com/featured/match-group-q3-2026-results-hinge-growth-and-new-plans-for-tinder/",
+      "https://www.webull.com/news/15863767445052416",
+      "https://www.thedailyupside.com/technology/where-is-the-love-bumbles-take-private-deal-heralds-dating-apps-decline/?.tsrc=rss",
+      "https://www.marketplace.org/story/2026/12/01/how-dating-apps-hope-to-win-users-back"
+    ]
+  },
+  {
+    "ticker": "TPR",
+    "company": "Tapestry Inc.",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 4,
+      "industry": 3,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Coach brand heat gives real pricing power, shown by ~78.7% gross margin in Q1 FY27 and Coach revenue up 16%, though fashion brands can fade as Kate Spade shows.",
+      "disruption": "Handbags and leather goods are not threatened by technology; the risk is shifting taste rather than substitution.",
+      "industry": "Accessible luxury is fragmented and promotional (Capri revenue falling), with competition from European luxury above and mass brands below.",
+      "demand": "Coach is growing strongly in China (+43%) and Europe with Gen Z acquisition, but North America grew only 4% and current brand momentum may be near a cyclical peak.",
+      "management": "Raised FY27 EPS guidance to $8.25-$8.35 and plans ~$2.0B of capital returns; Kate Spade's turnaround is slower than hoped.",
+      "tail_risk": "Gross debt of $2.56B vs $782M cash (1.1x leverage), heavy dependence on Coach, tariff and China exposure, and discretionary-spend sensitivity.",
+      "catalyst": "Holiday-quarter (Q2 FY27) results in early 2027 against EPS guidance of about $3.05 are the next marker; no dated structural event."
+    },
+    "bull_case": "Coach keeps winning young customers globally, driving margin expansion and ~$1.7B of buybacks that compound EPS in the high teens.",
+    "bear_case": "Coach's popularity peaks, China stimulus fades, and Kate Spade keeps shrinking, leaving a single-brand company exposed to a consumer slowdown.",
+    "key_risk": "Concentration in one brand (Coach is ~88% of Q1 revenue) whose fashion momentum could reverse.",
+    "catalyst_note": "Q2 FY2027 holiday-quarter results in early 2027; FY27 includes a 53rd week.",
+    "sources": [
+      "https://www.morningstar.com/news/business-wire/20261105032106/tapestry-inc-reports-fiscal-2027-first-quarter-results-and-raises-full-year-outlook",
+      "https://zacks.com/stock/news/3025811/tpr-q1-earnings-beat-estimate-on-coach-gains-fy27-outlook-raised",
+      "https://www.nasdaq.com/articles/coachs-momentum-powers-tapestry-despite-stocks-sharp-pullback",
+      "https://www.nasdaq.com/articles/tpr-drops-132-past-month-selloff-opportunity"
+    ]
+  },
+  {
+    "ticker": "QNST",
+    "company": "QuinStreet Inc.",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 2,
+      "disruption": 2,
+      "industry": 2,
+      "demand": 3,
+      "management": 3,
+      "tail_risk": 2,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Scale, carrier integrations and media-buying data give some edge, but it is a performance-marketing middleman with ~10% adjusted EBITDA margins and limited pricing power.",
+      "disruption": "AI search and shopping agents could let carriers reach consumers directly or reshape paid search; management argues it can serve AI channels, but the outcome is open.",
+      "industry": "Fragmented lead-gen market with EverQuote, MediaAlpha, LendingTree and others bidding in the same auctions, plus dependence on Google traffic.",
+      "demand": "Revenue rose 46% in Q1 FY27 on a carrier ad-spend upcycle (auto insurance +42%), but auto insurance shopping is cooling and rates are falling, signalling a cyclical peak risk.",
+      "management": "Founder-CEO Doug Valenti has grown the business and HomeBuddy is scaling home services, though capital return is modest and guidance tends to be conservative.",
+      "tail_risk": "Heavy reliance on a few large insurance clients on cancellable contracts, TCPA/CFPB regulation and a history of sharp drops when carriers cut budgets (2022-23); cash $141.5M vs $70M debt.",
+      "catalyst": "Q2 FY27 results in early 2027 against guidance of $360-380M revenue, with possible further raises to the $1.5-1.6B FY27 outlook; timing of re-rating unclear."
+    },
+    "bull_case": "Carrier ad budgets stay elevated, home services keeps doubling, and margins expand toward FY27 adjusted EBITDA of $155-165M while QuinStreet becomes a key supplier to AI shopping channels.",
+    "bear_case": "Insurers cut acquisition spend as the auto pricing cycle softens, a large client pulls back, and AI agents disintermediate lead aggregators.",
+    "key_risk": "Reversal of the auto-insurance advertising cycle combined with high client concentration.",
+    "catalyst_note": "Q2 FY2027 earnings in early February 2027.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001117297/000119312526447260/qnst-ex99_1.htm",
+      "https://www.zacks.com/stock/news/3026489/qnst-q1-earnings-call-highlights-higher-outlook-and-ai-strategy",
+      "https://www.panabee.com/news/quinstreet-earnings-2026-annual",
+      "https://www.leadgen-economy.com/blog/q1-2026-lead-aggregator-scoreboard-lendingtree-quinstreet-everquote-mediaalpha/",
+      "https://www.insurancebusinessmag.com/us/news/auto-motor/us-auto-insurance-shopping-cools-from-hot-to-warm-in-q1-2026-report-574981.aspx"
+    ]
   }
 ]
