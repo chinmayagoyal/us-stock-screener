@@ -2301,5 +2301,173 @@
       "https://www.fiercepharma.com/pharma/takeda-gains-fda-nod-first-class-narcolepsy-treatment-orzeyful",
       "https://www.panabee.com/news/harmony-biosciences-earnings-q3-2026"
     ]
+  },
+  {
+    "ticker": "URBN",
+    "company": "Urban Outfitters Inc.",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 3,
+      "industry": 2,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 4,
+      "catalyst": 2
+    },
+    "reasons": {
+      "moat": "A portfolio of lifestyle brands (Free People, Anthropologie, Urban Outfitters) plus Nuuly rental gives some brand equity, but apparel tastes shift and pricing power is limited, as the Anthropologie markdowns show.",
+      "disruption": "Ultra-fast-fashion and marketplace rivals pressure younger shoppers, but URBN's digital channels and Nuuly subscription rental (subscribers up 27.6% in Q3 FY27) keep it adapting.",
+      "industry": "Specialty apparel is fragmented and promotional; management expects heavier promotions in Q4 and into the next quarter, especially at Anthropologie.",
+      "demand": "Discretionary apparel grows roughly with GDP; Q3 FY27 sales rose 8.9% to a record $1.67B, but retail comps slowed to +4.4% from about +8% a year earlier and store traffic softened.",
+      "management": "Founder-led under Dick Hayne, with no borrowings, record profits, about $300M of buybacks in the first nine months, and a candid, cautious holiday outlook.",
+      "tail_risk": "About $947M of cash and marketable securities and no debt; the main exposures are about $1.27B of lease liabilities, tariff and freight costs, and consumer-spending swings.",
+      "catalyst": "No clear dated event beyond the holiday-quarter report expected around March 2027, and management has already guided toward a cautious Q4."
+    },
+    "bull_case": "Free People and Nuuly keep compounding at double-digit rates while a debt-free balance sheet funds steady buybacks, and an Anthropologie assortment reset restores margins.",
+    "bear_case": "Slowing comps, deeper Anthropologie markdowns and higher freight costs squeeze margins in a promotional holiday season, and the brand cycle turns against the group.",
+    "key_risk": "Fashion misses and promotional intensity at Anthropologie eroding gross margin while traffic weakens.",
+    "catalyst_note": "Q4 FY27 holiday results, due around early March 2027, will show whether markdown pressure stays contained.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000912615/000119312526477264/urbn-ex99_1.htm",
+      "https://stockstory.org/us/stocks/nasdaq/urbn/news/earnings-call/urban-outfitters-q3-cy2026-deep-dive-margin-caution-emerges-despite-solid-growth-across-brands"
+    ]
+  },
+  {
+    "ticker": "JLL",
+    "company": "Jones Lang LaSalle Incorporated",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 4,
+      "industry": 3,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Global scale and an integrated service platform make JLL a preferred vendor as clients consolidate suppliers; it says it kept 99% of its top 100 clients over three years.",
+      "disruption": "Management sees little risk that AI cuts brokers out and is using AI (Ask JLL, agentic invoicing) to target 20+ bps of annual margin gains; fees have not been pressured so far.",
+      "industry": "A handful of global firms (CBRE, JLL, Cushman, Colliers, Newmark) lead a market that still has a long tail of local brokers; fee competition is real but mostly rational.",
+      "demand": "Outsourcing and data centers give secular support, but Q3 2026's 21% capital markets and 27% leasing growth reflect a cyclical rebound, and management expects capital markets growth to moderate in 2027 against tough comparisons.",
+      "management": "Raised 2026 adjusted EPS target to $25.20-$26.30, improved cash conversion, and is buying back over $1B in 2026 including a $500M ASR, a disciplined and shareholder-friendly record.",
+      "tail_risk": "Net leverage is only 0.5x with $3.6B liquidity, but leasing and capital markets fees can fall sharply in a real estate or credit downturn, and earnings are now near record levels.",
+      "catalyst": "Q4 results around February 2027 and completion of the ASR are visible, but there is no transformational dated event."
+    },
+    "bull_case": "A multi-year recovery in property transactions and leasing, plus steady management-services growth and AI-driven margin gains, keeps EPS compounding while buybacks shrink the share count.",
+    "bear_case": "Record 2026 earnings mark a cyclical high; if rates or credit tighten, transaction revenue falls quickly and the multiple compresses.",
+    "key_risk": "Cyclical drop in capital markets and leasing activity from a record 2026 base.",
+    "catalyst_note": "Q4 2026 results and 2027 commentary expected around February 2027; $500M ASR completing by year-end 2026.",
+    "sources": [
+      "https://www.jll.com/en-us/newsroom/jll-reports-financial-results-for-third-quarter-2026",
+      "https://s202.q4cdn.com/536608393/files/doc_financials/2026/q3/vFinal/JLL-3Q26-Earnings-Transcript-102826.pdf",
+      "https://www.costar.com/article/1508076758/jll-raises-outlook-for-2026-posts-record-revenue"
+    ]
+  },
+  {
+    "ticker": "PYPL",
+    "company": "PayPal Holdings Inc.",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 2,
+      "industry": 2,
+      "demand": 3,
+      "management": 3,
+      "tail_risk": 4,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "A two-sided network of about 440M active accounts and broad merchant acceptance is valuable, but stalled branded checkout shows the network effect is weakening.",
+      "disruption": "Apple Pay, Google Pay and other one-tap wallets are taking checkout share; branded checkout growth has been stuck at 1-2% for four straight quarters.",
+      "industry": "Digital payments face intense competition from Apple, Google, Stripe, Adyen and card-network wallets, with take rates under pressure in unbranded processing.",
+      "demand": "E-commerce keeps growing, but PayPal's Q3 2026 revenue rose only 2% on 6% TPV growth; Venmo debit and BNPL (+25% volume) are the faster-growing pockets.",
+      "management": "CEO Enrique Lores (since March 2026) is cutting costs (targeting $1.5B+ of gross savings) and returned $6B through buybacks over the trailing year, but he dropped multi-year targets and plans heavier 2027 investment.",
+      "tail_risk": "Cash and investments of $15.1B exceed $13.5B of debt and customers are diversified; consumer credit and BNPL exposure and payments regulation are moderate risks.",
+      "catalyst": "Stripe/Advent's reported $60.50-per-share approach was abandoned in August 2026, and the CEO is open to value-maximizing options, but nothing is dated."
+    },
+    "bull_case": "Cost cuts, Venmo monetization, BNPL and agentic-commerce partnerships reaccelerate profit growth, while heavy buybacks at a low valuation lift per-share value and renewed strategic interest sets a floor.",
+    "bear_case": "Branded checkout keeps losing share to native wallets, so 2027 reinvestment fails to revive growth and the turnaround drags on.",
+    "key_risk": "Continued erosion of high-margin branded checkout to Apple Pay and other one-tap wallets.",
+    "catalyst_note": "Q4 2026 results and 2027 guidance (around February 2027) will show whether reinvestment improves checkout; a revived takeover approach is possible but undated.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001633917/000163391726000086/pypl3q-26earningsrelease.htm",
+      "https://www.zacks.com/stock/news/3017136/paypal-q3-earnings-call-highlights-growth-and-2027-investments",
+      "https://www.thestreet.com/personal-finance/apple-exposes-the-crack-in-paypals-checkout-dominance",
+      "https://thepaypers.com/payments/news/advent-and-stripe-reportedly-abandon-pursuit-of-paypal",
+      "https://www.pymnts.com/earnings/2026/paypal-shares-sink-amid-online-branded-checkout-headwinds/"
+    ]
+  },
+  {
+    "ticker": "GRND",
+    "company": "Grindr Inc.",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 3,
+      "industry": 3,
+      "demand": 4,
+      "management": 2,
+      "tail_risk": 2,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Strong network effects in its niche, with nearly 16M MAU and adjusted EBITDA margins in the low-to-mid 40s, show pricing power that general dating apps lack.",
+      "disruption": "AI features (the Edge tier) and telehealth could widen the platform, but app-store dependence, rival hookup apps and shifting user habits are real if slow threats.",
+      "industry": "Grindr dominates its segment, but the broader dating market is competitive, and Apple and Google take a cut of subscriptions.",
+      "demand": "Q3 2026 revenue rose 22% to $141.4M and 2026 guidance was raised to about $560M; the 2027 outlook of at least $705M includes the Freddie telehealth acquisition, though core and ad growth are slowing.",
+      "management": "Controlling holders Zage and Lu own over 60% after buybacks raised Zage's stake; their 2025 take-private bid collapsed over financing, a shareholder sued in Delaware, stock compensation more than tripled, and the CFO is changing.",
+      "tail_risk": "About $382M of debt against $49M cash, a history of privacy litigation ($32M of Q3 legal costs, mainly a UK data settlement), anti-LGBTQ bans and new healthcare regulation together create real overhang.",
+      "catalyst": "The Edge premium tier (launched November 2026) and Freddie integration will report in 2027, and another take-private attempt is possible but undated."
+    },
+    "bull_case": "Grindr turns its dominant community into a broader platform for premium AI features and sexual-health services, keeping 20%+ growth with high cash margins.",
+    "bear_case": "Core growth slows, the telehealth push dilutes margins (2027 implied about 39% EBITDA margin versus about 42%), and controlling-holder governance and privacy litigation cap the valuation.",
+    "key_risk": "Governance and privacy-regulatory risk: a controlling holder steering capital allocation, plus repeated data-practice litigation.",
+    "catalyst_note": "Early read on Edge subscription uptake and Freddie PrEP patient growth with Q4 results around March 2027; a renewed take-private bid is possible but undated.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001820144/000182014426000039/exhibit991-q32026pressrele.htm",
+      "https://finviz.com/news/418125/grindrs-33-million-legal-charge-buries-a-raised-outlook-but-slowing-growth-and-a-thinner-2027-margin-complicate-the-story",
+      "https://www.globaldatinginsights.com/featured/grindr-q3-2026-results/",
+      "https://news.bloomberglaw.com/esg/grindr-sued-over-billionaire-ex-hedge-funders-buyback-takeover",
+      "https://finviz.com/news/239505/george-raymond-zage-ill-and-james-fu-bin-lu-respond-to-grindr-special-committee-decision-to-cease-engagement-on-proposed-take-private-transaction"
+    ]
+  },
+  {
+    "ticker": "ANET",
+    "company": "Arista Networks Inc.",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 4,
+      "industry": 3,
+      "demand": 4,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "EOS software, deep co-design ties with cloud giants and a reputation for quality support about 64% gross margins and about 49% non-GAAP operating margins, sustained over many years.",
+      "disruption": "The AI shift toward Ethernet over InfiniBand helps Arista, but Nvidia's bundled networking and in-house or white-box switches at hyperscalers are credible threats.",
+      "industry": "Data center Ethernet is now a three-way race; IDC's 2Q26 data put Nvidia at 20.4%, Arista at 18.7% and Cisco at 18.2% of the data center segment.",
+      "demand": "Q3 2026 revenue rose 58.5% to $3.66B, and 2027 guidance calls for 38-40% growth to about $18.5B, but the tailwind depends on hyperscaler AI capex, which is cyclical.",
+      "management": "Jayshree Ullal's team has a long record of beating guidance and being open with investors; capital return is light, with no buybacks in 2026 despite $14.4B of cash and investments.",
+      "tail_risk": "Net cash of about $14.4B, but heavy concentration in a few 10%+ cloud customers, $11.4B of purchase commitments and $3.2B of inventory add up to big risk if AI capex slows.",
+      "catalyst": "2027 guidance is already public; Q4 results around February 2027 and progress on scale-up products are the next checkpoints, with no discrete event."
+    },
+    "bull_case": "Ethernet becomes the standard for AI scale-out, scale-across and eventually scale-up, roughly doubling AI revenue to about $7B in 2027 while margins hold at 62-64%.",
+    "bear_case": "Nvidia's integrated networking and hyperscaler in-house designs take share, just as AI capex digestion leaves Arista with a large inventory and commitment overhang.",
+    "key_risk": "A pause in hyperscaler AI spending, made worse by customer concentration and $11.4B of supply commitments.",
+    "catalyst_note": "Q4 2026 results around February 2027 will test the 2027 guide of 38-40% growth, and scale-up trials start in 2027.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm",
+      "https://www.benzinga.com/node/62848727",
+      "https://www.idc.com/?p=120278"
+    ]
   }
 ]
