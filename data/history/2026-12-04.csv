@@ -1,0 +1,822 @@
+ticker,company,price,lt_score,st_score,value_score,comp_score,flag_lt,flag_st,flag_trap,flag_comp,conviction_label,in_core
+ADBE,Adobe Inc.,218.6,100,18.7886,97.775,,True,False,False,False,Medium,True
+LOPE,Grand Canyon Education Inc.,112.79,99.8764,11.0012,95.4265,,True,False,False,False,Medium,True
+NEM,Newmont Corporation,114.43,99.7528,88.8752,91.5946,,True,False,False,False,Medium,True
+DECK,Deckers Outdoor Corporation,80.31,99.6292,43.0161,94.8084,,True,False,False,False,Medium,True
+APA,APA Corporation,45.36,99.5056,97.8986,94.4376,,True,True,False,False,Low,True
+GAP,Gap Inc. (The),21.49,99.382,41.0383,98.2695,,True,False,False,False,Low,True
+CARG,CarGurus Inc.,32.64,99.2583,84.0544,89.246,,True,False,False,False,Medium,True
+HRB,H&R Block Inc.,49.08,99.1347,76.267,97.157,,True,False,False,False,Medium,True
+INTU,Intuit Inc.,276.65,99.0111,48.0841,95.3028,,True,False,False,False,High,True
+FICO,Fair Isaac Corporation,653.46,98.8875,5.19159,88.5043,,True,False,False,False,Low,True
+KFY,Korn Ferry,72.85,98.7639,71.4462,94.932,,True,False,False,False,Medium,True
+MPC,Marathon Petroleum Corporation,376.21,98.6403,98.7639,92.4598,,True,True,False,False,Low,True
+PARR,Par Pacific Holdings Inc.,66.65,98.5167,92.5834,92.9543,,True,False,False,False,Low,True
+CF,CF Industries Holdings Inc.,120.31,98.3931,55.377,96.2917,,True,False,False,False,Medium,True
+DINO,HF Sinclair Corporation,91.3,98.2695,100,96.0445,,True,True,False,False,Low,True
+EXPE,Expedia Group Inc.,258.23,98.1459,88.3807,83.8072,,True,False,False,False,Medium,True
+HRMY,Harmony Biosciences Holdings Inc.,36.37,98.0222,26.8232,87.2682,93.2203,False,False,False,True,Low,True
+GCT,GigaCloud Technology Inc,71.71,97.8986,99.8764,88.0099,96.6102,True,True,False,True,Low,True
+IT,Gartner Inc.,189.74,97.775,86.7738,97.2806,,True,False,False,False,Medium,True
+GDDY,GoDaddy Inc.,100.62,97.6514,68.6032,97.6514,,True,False,False,False,Medium,True
+EXEL,Exelixis Inc.,70.32,97.5278,92.2126,84.5488,,True,True,False,False,Medium,True
+SFM,Sprouts Farmers Market Inc.,51.48,97.4042,2.10136,88.6279,,True,False,False,False,Medium,True
+DXC,DXC Technology Company,15.76,97.2806,57.4784,99.8764,,True,False,False,False,Low,True
+CSTM,Constellium SE,20.9,97.157,51.6687,88.9988,,True,False,False,False,Medium,True
+VLO,Valero Energy Corporation,356.38,97.0334,98.5167,89.1224,,True,True,False,False,Low,True
+PEGA,Pegasystems Inc.,29.25,96.9098,13.1026,85.4141,,True,False,False,False,Medium,True
+EDU,New Oriental Education & Technology Group Inc. Sponsored ADR representing 10 Ordinary Share (Cayman Islands),47.32,96.7862,53.2756,87.6391,,True,False,False,False,Medium,True
+TXT,Textron Inc.,83.29,96.6625,28.9246,90.7293,,True,False,False,False,High,True
+CHRD,Chord Energy Corporation,127.59,96.5389,90.1112,98.3931,,True,False,False,False,Low,True
+MU,Micron Technology Inc.,727.08,96.4153,74.6601,81.953,,True,False,False,False,Medium,True
+EOG,EOG Resources Inc.,149.91,96.2917,91.1001,82.5711,,True,False,False,False,Medium,True
+TDC,Teradata Corporation,36.03,96.1681,83.4363,82.2002,,True,False,False,False,Low,True
+GTX,Garrett Motion Inc.,21.73,96.0445,27.1941,93.3251,,True,False,False,False,Low,True
+ENS,EnerSys,137.19,95.9209,14.5859,95.1792,,True,False,False,False,Medium,True
+DBX,Dropbox Inc.,37.86,95.7973,95.6737,96.9098,,True,True,False,False,Low,True
+TTD,The Trade Desk Inc.,14.97,95.6737,48.9493,81.2114,,True,False,False,False,Low,True
+BGC,BGC Group Inc.,11.17,95.5501,68.8504,78.3684,,True,False,False,False,Medium,True
+CVSA,Covista Inc.,118.03,95.4265,86.6502,90.8529,,True,False,False,False,Medium,True
+M,Macy's Inc,20.38,95.3028,85.7849,95.5501,,True,False,False,False,Low,True
+CNX,CNX Resources Corporation,35.57,95.1792,54.5117,90.3585,,True,False,False,False,Medium,True
+DLTR,Dollar Tree Inc.,152.82,95.0556,92.707,75.6489,,True,True,False,False,Medium,True
+BKNG,Booking Holdings Inc.,150.5,94.932,12.7318,83.1891,,True,False,False,False,High,True
+LOGI,Logitech International S.A.,98.57,94.8084,51.5451,77.0087,,True,False,False,False,Medium,True
+FDX,FedEx Corporation,324.28,94.6848,91.2237,86.0321,,False,True,False,False,,True
+ANF,Abercrombie & Fitch Company,184.17,94.5612,97.5278,87.021,,True,True,False,False,Low,True
+LRN,Stride Inc.,83.58,94.4376,70.8282,98.5167,,True,False,False,False,Low,True
+YETI,YETI Holdings Inc.,37.02,94.314,23.2386,85.6613,,True,False,False,False,Medium,True
+BRC,Brady Corporation,76.6,94.1904,55.8714,81.335,,True,False,False,False,Medium,True
+CRUS,Cirrus Logic Inc.,111.99,94.0667,12.4845,86.7738,,True,False,False,False,Medium,True
+URBN,Urban Outfitters Inc.,70.26,93.9431,64.5241,76.1434,,True,False,False,False,Medium,True
+AYI,Acuity Inc.,330.84,93.8195,43.5105,78.9864,,True,False,False,False,High,True
+NTAP,NetApp Inc.,172.42,93.6959,78.492,70.4574,,False,False,False,False,,True
+BKE,Buckle Inc. (The),40.84,93.5723,42.5216,95.7973,,True,False,False,False,Medium,True
+MTCH,Match Group Inc.,41.96,93.4487,64.0297,90.6057,,True,False,False,False,Low,True
+GNTX,Gentex Corporation,20.49,93.3251,4.82077,93.6959,,True,False,False,False,Medium,True
+MAS,Masco Corporation,87.93,93.2015,95.5501,84.6724,,True,True,False,False,Medium,True
+SNDK,Sandisk Corporation,102.46,93.0779,73.9184,81.5822,,True,False,False,False,Low,True
+PGNY,Progyny Inc.,37.92,92.9543,80.3461,69.5921,,False,False,False,False,,True
+CAH,Cardinal Health Inc.,270.11,92.8307,97.157,71.6934,,True,True,False,False,,True
+BBY,Best Buy Co. Inc.,105.61,92.707,91.9654,71.4462,,True,True,False,False,,True
+KTB,Kontoor Brands Inc.,82.04,92.5834,80.2225,77.5031,,True,False,False,False,Medium,True
+DVA,DaVita Inc.,165.51,92.4598,50.9271,99.382,,True,False,False,False,Medium,True
+CVI,CVR Energy Inc.,31.57,92.3362,83.9308,84.0544,,False,False,False,False,,True
+JLL,Jones Lang LaSalle Incorporated,367.69,92.2126,89.7404,79.4808,,True,False,False,False,Medium,True
+DK,Delek US Holdings Inc.,56.38,92.089,93.9431,73.424,,False,False,False,False,,True
+COP,ConocoPhillips,137.33,91.9654,92.4598,75.1545,,False,True,False,False,,True
+SM,SM Energy Company,29.6,91.8418,78.9864,82.6947,,False,False,False,False,,True
+TPR,Tapestry Inc.,128.29,91.7182,68.2324,66.5019,,False,False,False,False,Medium,True
+MATX,Matson Inc.,204.4,91.5946,94.314,87.7627,,False,True,False,False,Medium,True
+GPOR,Gulfport Energy Corporation,160.49,91.471,17.6761,90.9765,,False,False,True,False,,True
+SBLK,Star Bulk Carriers Corp.,28.21,91.3473,94.8084,99.2583,,True,True,False,False,Low,True
+LULU,lululemon athletica inc.,102.56,91.2237,29.9135,91.471,,False,False,False,False,,True
+MUSA,Murphy USA Inc.,506.16,91.1001,66.7491,66.7491,,False,False,False,False,,True
+PYPL,PayPal Holdings Inc.,57.51,90.9765,94.932,96.6625,,True,False,False,False,Low,True
+SIG,Signet Jewelers Limited,102.3,90.8529,96.9098,97.0334,,True,True,False,False,Medium,True
+COKE,Coca-Cola Consolidated Inc.,221.54,90.6675,70.3337,80.4697,,False,False,False,False,,True
+TNET,TriNet Group Inc.,66.24,90.6675,96.1681,93.8195,,True,True,False,False,Low,True
+MCK,McKesson Corporation,1073.8,90.4821,88.7515,75.4017,,True,False,False,False,High,True
+MTH,Meritage Homes Corporation,62.83,90.3585,23.115,86.403,,True,False,False,False,,True
+SPSC,SPS Commerce Inc.,80.11,90.2349,90.3585,72.8059,,False,False,False,False,,True
+CART,Maplebear Inc.,56.23,90.1112,77.7503,63.4116,,False,False,False,False,,True
+SKYW,SkyWest Inc.,80.14,89.9876,16.5637,98.7639,,False,False,True,False,,True
+DELL,Dell Technologies Inc.,355.17,89.864,97.775,71.8171,,False,True,False,False,Medium,True
+RMD,ResMed Inc.,239.68,89.7404,49.5674,74.2892,,False,False,False,False,,True
+HUBS,HubSpot Inc.,190.59,89.6168,38.0717,60.3214,,False,False,False,False,,True
+PBF,PBF Energy Inc.,61.94,89.4932,98.1459,86.1557,,False,True,False,False,,True
+XOM,ExxonMobil Holdings Corporation,162.3,89.3696,84.5488,68.8504,,False,False,False,False,,True
+RSI,Rush Street Interactive Inc.,12.89,89.246,3.21384,60.0742,,False,False,False,False,,True
+TEL,TE Connectivity plc,216.61,89.1224,52.6576,76.7614,,False,False,False,False,,True
+EAT,Brinker International Inc.,222.21,88.9988,96.4153,63.5352,,False,True,False,False,Medium,True
+DAL,Delta Air Lines Inc.,83.38,88.8752,65.3894,79.2336,,False,False,False,False,,True
+CENX,Century Aluminum Company,30.74,88.7515,7.78739,80.9642,,False,False,True,False,,True
+GMED,Globus Medical Inc.,75.3,88.6279,23.8566,69.3449,22.0339,False,False,False,False,,True
+AEO,American Eagle Outfitters Inc.,20.95,88.5043,83.6836,74.4129,,False,False,False,False,Low,True
+CHE,Chemed Corp,556.22,88.3807,85.2905,75.7726,,False,False,False,False,,True
+ACN,Accenture plc,256.63,88.2571,76.5142,81.4586,,False,False,False,False,,True
+ASO,Academy Sports and Outdoors Inc.,66.44,88.1335,87.6391,91.8418,,False,False,False,False,,True
+LAUR,Laureate Education Inc.,33.78,87.9481,81.2114,85.7849,,False,False,False,False,,True
+SWK,Stanley Black & Decker Inc.,109.58,87.9481,99.2583,91.9654,,False,True,False,False,,True
+LEA,Lear Corporation,103.37,87.7627,30.0371,98.8875,,False,False,False,False,,True
+EME,EMCOR Group Inc.,669.82,87.6391,63.1644,64.8949,66.1017,False,False,False,True,,True
+MDT,Medtronic plc.,94.06,87.5155,57.602,85.2905,,False,False,False,False,,True
+ALV,Autoliv Inc.,120.61,87.3918,24.4747,88.3807,,False,False,False,False,,True
+BBWI,Bath & Body Works Inc.,18.08,87.2682,88.2571,97.8986,,False,False,False,False,,True
+SUPN,Supernus Inc.,31.33,87.1446,50.4326,69.9629,,False,False,False,False,,True
+GM,General Motors Company,84.39,87.021,61.4339,99.5056,,False,False,False,False,,True
+CCK,Crown Holdings Inc.,125.33,86.8974,87.021,78.6156,,False,False,False,False,,True
+TTC,Toro Company (The),108.41,86.7738,82.4475,66.2546,,False,False,False,False,,True
+CMI,Cummins Inc.,444.05,86.6502,8.77627,76.6378,,False,False,False,False,,True
+DOCU,DocuSign Inc.,88.28,86.5266,87.5155,59.3325,,False,False,False,False,,True
+JKHY,Jack Henry & Associates Inc.,174.54,86.403,74.5365,68.4796,,False,False,False,False,,True
+CTSH,Cognizant Technology Solutions Corporation,66.02,86.2794,53.3993,97.5278,,False,False,False,False,,True
+ALRM,Alarm.com Holdings Inc.,68.43,86.1557,91.7182,60.5686,,False,True,False,False,,True
+CROX,Crocs Inc.,161.09,86.0321,99.7528,94.314,,False,True,False,False,,True
+VNT,Vontier Corporation,45.77,85.9085,88.6279,94.5612,,False,False,False,False,,True
+UHS,Universal Health Services Inc.,178.05,85.7849,44.623,99.1347,,False,False,False,False,,True
+HPQ,HP Inc.,31.5,85.6613,90.9765,97.4042,,False,True,False,False,,True
+DXCM,DexCom Inc.,72.52,85.5377,49.8146,55.0062,38.9831,False,False,False,False,,True
+NUE,Nucor Corporation,274.16,85.4141,94.0667,70.0865,,False,True,False,False,,True
+HESM,Hess Midstream LP Class A Representing Limited Partner Interests,30.1,85.2905,9.02349,74.9073,,False,False,False,False,,True
+THC,Tenet Healthcare Corporation,281.2,85.1669,98.6403,98.6403,,False,True,False,False,,True
+GEN,Gen Digital Inc.,32.27,85.0433,80.5933,93.5723,,False,False,False,False,,True
+SANM,Sanmina Corporation,153.94,84.9197,67.6143,78.2447,,False,False,False,False,,True
+DOCS,Doximity Inc.,29.31,84.796,53.0284,65.513,,False,False,False,False,,True
+LVS,Las Vegas Sands Corp.,36.36,84.6724,7.41656,89.6168,,False,False,True,False,,True
+EPAM,EPAM Systems Inc.,165.52,84.5488,66.9963,87.1446,,False,False,False,False,,True
+FOXA,Fox Corporation,68.37,84.4252,58.8381,80.5933,,False,False,False,False,,True
+WSM,Williams-Sonoma Inc.,193.32,84.3016,66.131,57.1075,,False,False,False,False,,True
+SNA,Snap-On Incorporated,360.88,84.178,26.2052,82.0766,,False,False,False,False,,True
+MD,Pediatrix Medical Group Inc.,30.58,84.0544,94.6848,89.4932,,False,True,False,False,,True
+BR,Broadridge Financial Solutions Inc.,180.62,83.9308,71.9407,81.8294,,False,False,False,False,,True
+APTV,Aptiv PLC,37.98,83.8072,21.1372,82.8183,,False,False,False,False,,True
+FTDR,Frontdoor Inc.,95.56,83.6836,80.0989,59.0853,,False,False,False,False,,True
+MO,Altria Group Inc.,79.28,83.56,76.6378,83.4363,,False,False,False,False,,True
+G,Genpact Limited,45.71,83.4363,60.3214,86.5266,,False,False,False,False,,True
+PPG,PPG Industries Inc.,125.44,83.3127,79.7281,73.6712,,False,False,False,False,,True
+FCN,FTI Consulting Inc.,213.91,83.1891,98.3931,80.2225,,False,True,False,False,,True
+ZBRA,Zebra Technologies Corporation,332.15,83.0655,89.6168,77.7503,,False,False,False,False,,True
+MWA,MUELLER WATER PRODUCTS,23.88,82.9419,14.3387,73.3004,,False,False,False,False,,True
+YUMC,Yum China Holdings Inc.,52.74,82.8183,64.2769,72.3115,,False,False,False,False,,True
+PINS,Pinterest Inc.,20.84,82.6947,14.7095,57.3548,,False,False,False,False,,True
+TPC,Tutor Perini Corporation,98.22,82.5711,92.3362,52.4104,,False,True,False,False,,True
+AIT,Applied Industrial Technologies Inc.,302.47,82.4475,55.0062,52.6576,,False,False,False,False,,True
+OXY,Occidental Petroleum Corporation,54.56,82.3239,93.6959,63.288,,False,True,False,False,,True
+HGV,Hilton Grand Vacations Inc.,43.75,82.1384,58.3436,98.1459,,False,False,True,False,,True
+STRL,Sterling Infrastructure Inc.,301.53,82.1384,54.759,57.602,,False,False,False,False,,True
+AOS,A.O. Smith Corporation,66.97,81.953,30.6551,93.4487,,False,False,False,False,,True
+JBL,Jabil Inc.,245.68,81.8294,72.5587,83.6836,,False,False,False,False,,True
+SSD,Simpson Manufacturing Company Inc.,198.54,81.7058,73.0532,56.4895,,False,False,False,False,,True
+ALGN,Align Technology Inc.,154.88,81.5204,28.6774,79.11,,False,False,False,False,,True
+GD,General Dynamics Corporation,377.11,81.5204,77.3795,52.1632,,False,False,False,False,,True
+MLI,Mueller Industries Inc.,53.22,81.335,28.4302,83.9308,,False,False,True,False,,True
+HL,Hecla Mining Company,13,81.2114,27.3177,48.3313,,False,False,False,False,,True
+MIDD,Middleby Corporation (The),135.62,81.0878,96.7862,91.2237,,False,True,False,False,,True
+SNEX,StoneX Group Inc.,37.12,80.9642,41.1619,74.1656,,False,False,False,False,,True
+WDAY,Workday Inc.,173.52,80.8405,59.7033,65.8838,25.4237,False,False,False,False,,True
+OSK,Oshkosh Corporation (Holding Company)Common Stock,141.27,80.7169,38.937,96.7862,,False,False,True,False,,True
+LPLA,LPL Financial Holdings Inc.,272.11,80.5933,17.5525,68.6032,,False,False,False,False,,True
+KEX,Kirby Corporation,136.96,80.4697,47.7132,81.0878,,False,False,False,False,,True
+MAT,Mattel Inc.,13.76,80.3461,44.8702,95.9209,,False,False,True,False,,True
+EXE,Expand Energy Corporation,84.7,80.1607,10.0124,76.3906,,False,False,False,False,,True
+NBIX,Neurocrine Biosciences Inc.,174.66,80.1607,73.5476,53.152,81.3559,False,False,False,True,,True
+CVX,Chevron Corporation,212.31,79.9753,98.0222,60.9394,,False,True,False,False,,True
+ACI,Albertsons Companies Inc.,12.4,79.8517,6.79852,96.5389,,False,False,True,False,,True
+CMCSA,Comcast Corporation,24.45,79.7281,58.9617,99.7528,,False,False,True,False,,True
+AA,Alcoa Corporation,37.18,79.6044,27.8121,81.7058,,False,False,False,False,,True
+CRGY,Crescent Energy Company,10.52,79.4808,86.2794,84.4252,,False,False,False,False,,True
+FRSH,Freshworks Inc.,12.74,79.2336,93.2015,54.6354,,False,True,False,False,,True
+OTEX,Open Text Corporation,22.53,79.2336,68.4796,99.6292,,False,False,True,False,,True
+LII,Lennox International Inc.,368.14,79.2336,8.15822,84.796,,False,False,True,False,,True
+AGX,Argan Inc.,314.64,78.9246,15.204,46.6007,98.3051,False,False,False,True,High,True
+CVS,CVS Health Corporation,86.05,78.9246,69.7157,90.1112,,False,False,False,False,,True
+GRND,Grindr Inc.,15.28,78.7392,31.3968,56.6131,89.8305,False,False,False,True,Medium,True
+QTWO,Q2 Holdings Inc.,65.6,78.6156,41.2855,50.309,,False,False,False,False,,True
+UBER,Uber Technologies Inc.,64.56,78.492,9.39431,71.199,,False,False,False,False,,True
+ECG,Everus Construction Group Inc.,88.4,78.3684,33.869,62.1755,,False,False,False,False,,True
+TMUS,T-Mobile US Inc.,168.17,78.2447,53.6465,84.178,,False,False,False,False,,True
+OTIS,Otis Worldwide Corporation,79.24,77.9975,31.8912,77.3795,,False,False,False,False,,True
+STX,Seagate Technology Holdings PLC,543.12,77.9975,59.4561,47.7132,,False,False,False,False,,True
+HSIC,Henry Schein Inc.,84.75,77.9975,44.1286,89.9876,,False,False,False,False,,True
+PAYC,Paycom Software Inc.,256.66,77.7503,99.6292,82.3239,,False,True,False,False,,True
+VRSN,VeriSign Inc.,337.42,77.6267,50.1854,45.241,,False,False,False,False,,True
+INSW,International Seaways Inc.,105.8,77.5031,99.382,87.3918,,False,True,False,False,,True
+SCCO,Southern Copper Corporation,152.71,77.3795,64.6477,45.4883,,False,False,False,False,,True
+ARCB,ArcBest Corporation,137.65,77.2559,67.7379,73.7948,,False,False,False,False,,True
+HCA,HCA Healthcare Inc.,470.63,77.1323,83.56,92.707,,False,False,True,False,,True
+PEP,PepsiCo Inc.,138.17,77.0087,17.3053,64.7713,,False,False,False,False,,True
+UPS,United Parcel Service Inc.,119.1,76.885,69.5921,92.5834,,False,False,True,False,,True
+PAYX,Paychex Inc.,116.29,76.6996,58.7145,72.6823,,False,False,False,False,,True
+LEVI,Levi Strauss & Co,23.87,76.6996,77.0087,61.3103,,False,False,False,False,,True
+MGRC,McGrath RentCorp,127.07,76.4524,71.199,75.0309,,False,False,False,False,,True
+OPCH,Option Care Health Inc.,31.54,76.4524,76.885,88.8752,,False,False,False,False,,True
+LMT,Lockheed Martin Corporation,627.11,76.267,67.3671,67.1199,,False,False,False,False,,True
+HALO,Halozyme Therapeutics Inc.,99.06,76.1434,74.9073,75.2781,,False,False,False,False,,True
+YOU,Clear Secure Inc.,56.48,76.0198,88.9988,43.5105,,False,False,False,False,,True
+BWA,BorgWarner Inc.,51.22,75.8962,38.1953,87.5155,,False,False,False,False,,True
+FIZZ,National Beverage Corp.,39.18,75.7726,47.5896,64.6477,,False,False,False,False,,True
+LYB,LyondellBasell Industries NV,55.38,75.6489,56.3659,94.0667,,False,False,True,False,,True
+EXLS,ExlService Holdings Inc.,45.97,75.5253,85.1669,61.5575,,False,False,False,False,,True
+EFX,Equifax Inc.,178.77,75.4017,15.6984,66.8727,,False,False,False,False,,True
+CALY,Callaway Golf Company,18.22,75.2781,97.4042,46.9716,,False,True,False,False,,True
+CDE,Coeur Mining Inc.,13.38,75.1545,1.48331,56.8603,,False,False,False,False,,True
+REZI,Resideo Technologies Inc.,21.61,75.0309,33.6218,69.7157,,False,False,False,False,,True
+PR,Permian Resources Corporation,21.66,74.9073,98.2695,62.0519,55.9322,False,True,False,False,,True
+FCFS,FirstCash Holdings Inc.,179.99,74.7837,21.8789,77.2559,,False,False,False,False,,True
+PODD,Insulet Corporation,133.11,74.5983,29.1718,49.8146,77.9661,False,False,False,True,,True
+PLNT,Planet Fitness Inc.,55.88,74.5983,34.2398,70.8282,,False,False,False,False,,True
+VRSK,Verisk Analytics Inc.,202.52,74.4129,20.1483,59.4561,,False,False,False,False,,True
+CHWY,Chewy Inc.,20.21,74.2892,8.89988,40.9147,,False,False,False,False,,True
+GGG,Graco Inc.,72.85,74.1656,12.8554,67.4907,,False,False,False,False,,True
+VSXY,Victorias Secret & Co.,75.92,74.042,60.6922,51.2979,,False,False,False,False,,True
+LRCX,Lam Research Corporation,196.5,73.9184,17.4289,44.623,,False,False,False,False,,True
+SFD,Smithfield Foods Inc.,19.3,73.7948,16.3164,95.0556,,False,False,True,False,,True
+AZZ,AZZ Inc.,130.73,73.6712,69.3449,62.4227,,False,False,False,False,,True
+SAIC,Science Applications International Corporation,169.67,73.5476,99.0111,91.3473,,False,True,False,False,,True
+ZTS,Zoetis Inc.,81.5,73.424,35.3523,95.6737,,False,False,True,False,,True
+EHC,Encompass Health Corporation,137.28,73.3004,85.0433,57.2311,,False,False,False,False,,True
+PHIN,PHINIA Inc.,71.28,73.1768,56.4895,87.8863,,False,False,True,False,,True
+RL,Ralph Lauren Corporation,399.97,72.9295,68.974,38.937,,False,False,False,False,,True
+LCII,LCI Industries,104.78,72.9295,44.9938,79.9753,,False,False,False,False,,True
+COLM,Columbia Sportswear Company,75.54,72.9295,97.0334,72.0643,,False,True,False,False,,True
+ALLE,Allegion plc,192.37,72.6823,76.7614,56.9839,,False,False,False,False,,True
+BJ,BJ's Wholesale Club Holdings Inc.,102.41,72.5587,73.3004,44.3758,,False,False,False,False,,True
+ADT,ADT Inc.,9.93,72.4351,95.4265,99.0111,,False,False,True,False,,True
+PAYO,Payoneer Global Inc.,7.21,72.3115,89.864,78.8628,,False,False,False,False,,True
+ADMA,ADMA Biologics Inc,12.97,72.1879,52.2868,85.9085,,False,False,True,False,,True
+SEZL,Sezzle Inc.,150.87,72.0643,91.5946,37.33,,False,False,False,False,,True
+FTI,TechnipFMC plc Ordinary Share,62.41,71.9407,79.9753,42.5216,,False,False,False,False,,True
+LDOS,Leidos Holdings Inc.,140.67,71.8171,68.356,91.7182,,False,False,True,False,,True
+NFLX,Netflix Inc.,57.98,71.6934,7.16934,57.8492,,False,False,False,False,,True
+RDDT,Reddit Inc.,97.39,71.5698,5.80964,38.5661,,False,False,False,False,,True
+JBHT,J.B. Hunt Transport Services Inc.,237.04,71.4462,20.5192,42.8925,,False,False,False,False,,True
+DG,Dollar General Corporation,138.17,71.3226,82.2002,57.7256,,False,False,False,False,,True
+BAH,Booz Allen Hamilton Holding Corporation,102.49,71.199,96.6625,89.864,,False,True,False,False,,True
+CNM,Core & Main Inc.,40.27,71.0754,16.0692,88.1335,,False,False,True,False,,True
+WU,Western Union Company (The),6.59,70.9518,26.0816,100,,False,False,True,False,,True
+CBT,Cabot Corporation,73.35,70.8282,34.6106,90.2349,,False,False,True,False,,True
+LKQ,LKQ Corporation,19.24,70.7046,3.46106,96.4153,,False,False,True,False,,True
+CMC,Commercial Metals Company,61.81,70.581,21.7553,92.2126,,False,False,True,False,,True
+CPRT,Copart Inc. (DE),28.38,70.4574,16.1928,71.3226,,False,False,False,False,,True
+AR,Antero Resources Corporation,36.5,70.3337,30.2843,60.445,,False,False,False,False,,True
+MTDR,Matador Resources Company,49.52,70.1483,77.9975,92.3362,,False,False,True,False,,True
+KR,Kroger Company (The),70.3,70.1483,63.7824,75.5253,,False,False,False,False,,True
+AM,Antero Midstream Corporation,21.06,69.9629,30.7787,62.2991,,False,False,False,False,,True
+OLED,Universal Display Corporation,80.27,69.8393,46.848,83.56,,False,False,True,False,,True
+CSL,Carlisle Companies Incorporated,420.86,69.7157,67.1199,79.6044,,False,False,False,False,,True
+CRM,Salesforce Inc.,180.23,69.5921,81.7058,92.089,,False,False,True,False,,True
+UAL,United Airlines Holdings Inc.,106.96,69.4685,21.3844,67.3671,,False,False,False,False,,True
+ABG,Asbury Automotive Group Inc,195.18,69.3449,17.0581,98.0222,,False,False,True,False,,True
+BMY,Bristol-Myers Squibb Company,64.88,69.2213,84.3016,93.2015,,False,False,True,False,,True
+KMB,Kimberly-Clark Corporation,109.77,69.0358,26.6996,62.9172,,False,False,False,False,,True
+FDS,FactSet Research Systems Inc.,332.06,69.0358,56.8603,76.5142,,False,False,False,False,,True
+WDC,Western Digital Corporation,315.64,68.8504,62.2991,50.6799,,False,False,False,False,,True
+PVH,PVH Corp.,97.81,68.7268,75.1545,89.7404,,False,False,True,False,,True
+VST,Vistra Corp.,129.05,68.6032,7.54017,70.9518,,False,False,False,False,,True
+ULTA,Ulta Beauty Inc.,673.89,68.4178,72.4351,46.2299,,False,False,False,False,,True
+ARW,Arrow Electronics Inc.,180.63,68.4178,89.3696,88.7515,,False,False,True,False,,True
+SSNC,SS&C Technologies Holdings Inc.,76.87,68.2324,63.288,92.8307,,False,False,True,False,,True
+VZ,Verizon Communications Inc.,48.45,68.1088,67.4907,93.9431,,False,False,True,False,,True
+INGR,Ingredion Incorporated,88.83,67.9852,12.1137,93.0779,,False,False,True,False,,True
+MEDP,Medpace Holdings Inc.,638.37,67.8616,82.3239,33.869,63.5593,False,False,False,True,,True
+FIVE,Five Below Inc.,210.98,67.7379,87.8863,35.5995,57.6271,False,False,False,False,,True
+ABM,ABM Industries Incorporated,55.63,67.6143,90.6057,94.6848,,False,False,True,False,,True
+NYT,New York Times Company (The),72.95,67.4907,22.4969,35.3523,,False,False,False,False,,True
+ADUS,Addus HomeCare Corporation,122.7,67.3053,54.1409,65.7602,,False,False,False,False,,True
+HQY,HealthEquity Inc.,101.12,67.3053,72.6823,64.2769,,False,False,False,False,,True
+WMS,Advanced Drainage Systems Inc.,120.14,66.9963,40.7911,80.8405,,False,False,True,False,,True
+ATR,AptarGroup Inc.,143.12,66.9963,49.691,61.063,,False,False,False,False,,True
+KBR,KBR Inc.,37.8,66.9963,54.8826,94.1904,,False,False,True,False,,True
+MUR,Murphy Oil Corporation,31.62,66.7491,69.9629,71.5698,,False,False,False,False,,True
+WK,Workiva Inc.,69.19,66.6255,36.5884,32.5093,,False,False,False,False,,True
+NSIT,Insight Enterprises Inc.,170.5,66.5019,99.1347,86.6502,,False,True,False,False,,True
+OVV,Ovintiv Inc. (DE),62.22,66.3782,79.11,63.1644,,False,False,False,False,,True
+CPAY,Corpay Inc.,465.63,66.2546,93.4487,78.7392,,False,True,False,False,,True
+PNR,Pentair plc. Ordinary Share,71.2,66.131,51.0507,85.0433,,False,False,True,False,,True
+DAR,Darling Ingredients Inc.,50.5,66.0074,66.5019,76.0198,,False,False,False,False,,True
+WWW,Wolverine World Wide Inc.,25.17,65.8838,93.8195,52.7812,,False,True,False,False,,True
+T,AT&T Inc.,22.9,65.7602,52.7812,96.1681,,False,False,True,False,,True
+ACIW,ACI Worldwide Inc.,47.88,65.6366,40.2967,79.8517,,False,False,False,False,,True
+NXPI,NXP Semiconductors N.V.,268.6,65.513,42.2744,67.2435,,False,False,False,False,,True
+MGM,MGM Resorts International,32.77,65.3894,8.52905,79.3572,,False,False,False,False,,True
+SONO,Sonos Inc.,18.49,65.2658,25.4635,37.8245,,False,False,False,False,,True
+POOL,Pool Corporation,219.66,65.1422,40.0494,80.0989,,False,False,True,False,,True
+EXPD,Expeditors International of Washington Inc.,206.97,64.9567,94.1904,47.8368,,False,True,False,False,,True
+CAT,Caterpillar Inc.,586.44,64.9567,12.3609,59.7033,,False,False,False,False,,True
+GFF,Griffon Corporation,107.03,64.7713,76.3906,78.492,,False,False,False,False,,True
+TREX,Trex Company Inc.,54.21,64.6477,97.2806,52.9048,,False,True,False,False,,True
+ADSK,Autodesk Inc.,241.85,64.5241,32.5093,55.6242,,False,False,False,False,,True
+SHOO,Steven Madden Ltd.,34.59,64.4005,27.9357,59.5797,,False,False,False,False,,True
+UTHR,United Therapeutics Corporation,565.24,64.2769,47.8368,71.0754,,False,False,False,False,,True
+RNG,RingCentral Inc.,74.02,64.1533,78.3684,67.6143,,False,False,False,False,,True
+LUV,Southwest Airlines Company,47.23,64.0297,53.152,48.9493,,False,False,False,False,,True
+INCY,Incyte Corp.,120.37,63.9061,43.1397,37.4536,,False,False,False,False,,True
+LSTR,Landstar System Inc.,159.19,63.7824,2.71941,48.8257,,False,False,False,False,,True
+KLIC,Kulicke and Soffa Industries Inc.,60.39,63.6588,70.9518,42.7689,,False,False,False,False,,True
+VMI,Valmont Industries Inc.,432.22,63.5352,47.466,63.9061,,False,False,False,False,,True
+QLYS,Qualys Inc.,243.81,63.4116,79.4808,33.4981,,False,False,False,False,,True
+LECO,Lincoln Electric Holdings Inc.,272.02,63.288,70.2101,43.2633,,False,False,False,False,,True
+NVDA,NVIDIA Corporation,138.81,63.1644,64.7713,66.6255,,False,False,False,False,,True
+DGII,Digi International Inc.,59.25,63.0408,56.1187,45.1174,,False,False,False,False,,True
+WLY,John Wiley & Sons Inc.,47.16,62.9172,93.5723,85.5377,,False,True,False,False,,True
+ZBH,Zimmer Biomet Holdings Inc.,109.18,62.7936,57.7256,90.4821,,False,False,True,False,,True
+BSX,Boston Scientific Corporation,44.97,62.67,5.93325,74.6601,,False,False,False,False,,True
+CON,Concentra Group Holdings Parent Inc.,44.48,62.5464,98.8875,55.2534,,False,True,False,False,,True
+TGT,Target Corporation,176.84,62.4227,92.9543,50.1854,,False,True,False,False,,True
+TRMB,Trimble Inc.,54.4,62.2991,13.2262,73.0532,,False,False,False,False,,True
+ZWS,Zurn Elkay Water Solutions Corporation,46.96,62.1755,35.5995,38.0717,,False,False,False,False,,True
+XYZ,Block Inc.,76.94,62.0519,83.0655,54.1409,,False,False,False,False,,True
+CVLT,Commvault Systems Inc.,180.26,61.9283,84.6724,28.0593,,False,False,False,False,,True
+OSIS,OSI Systems Inc.,204.4,61.8047,31.1496,86.2794,,False,False,True,False,,True
+LHX,L3Harris Technologies Inc.,270.15,61.6811,35.2287,54.2645,,False,False,False,False,,True
+MMS,Maximus Inc.,63.8,61.5575,30.9023,83.0655,,False,False,True,False,,True
+COO,The Cooper Companies Inc.,61.06,61.4339,5.68603,84.3016,,False,False,True,False,,True
+TOL,Toll Brothers Inc.,145.56,61.3103,53.5229,89.3696,,False,False,True,False,,True
+TKR,Timken Company (The),109.72,61.1867,68.1088,72.9295,,False,False,False,False,,True
+UFPI,UFP Industries Inc.,81.72,61.063,23.4858,77.8739,,False,False,False,False,,True
+BCC,Boise Cascade L.L.C.,64.23,60.9394,26.4524,85.1669,,False,False,True,False,,True
+RMBS,Rambus Inc.,77.62,60.8158,11.1248,36.4648,,False,False,False,False,,True
+DOV,Dover Corporation,211.12,60.6922,43.7577,59.8269,,False,False,False,False,,True
+HON,Honeywell International Inc.,232.74,60.5686,26.576,49.691,,False,False,False,False,,True
+DHI,D.R. Horton Inc.,149.62,60.445,37.7009,86.8974,,False,False,True,False,,True
+POWL,Powell Industries Inc.,168.85,60.3214,65.6366,53.7701,44.0678,False,False,False,False,,True
+EMN,Eastman Chemical Company,61.17,60.1978,24.5983,91.1001,,False,False,True,False,,True
+ZM,Zoom Communications Inc.,90.15,60.0742,56.2423,70.7046,,False,False,False,False,,True
+AWI,Armstrong World Industries Inc,184.48,59.9506,29.6663,50.0618,,False,False,False,False,,True
+ROST,Ross Stores Inc.,205.03,59.8269,52.1632,26.4524,,False,False,False,False,,True
+ITW,Illinois Tool Works Inc.,288.23,59.7033,44.2522,51.0507,,False,False,False,False,,True
+DE,Deere & Company,670.16,59.5797,34.9815,32.2621,,False,False,False,False,,True
+APPF,AppFolio Inc.,218.95,59.4561,22.8677,26.9468,,False,False,False,False,,True
+EXPO,Exponent Inc.,94.04,59.3325,63.9061,26.576,,False,False,False,False,,True
+PATH,UiPath Inc.,10.44,59.2089,23.733,42.6452,,False,False,False,False,,True
+PM,Philip Morris International Inc,190.62,59.0853,46.7244,34.1162,,False,False,False,False,,True
+BOOT,Boot Barn Holdings Inc.,139,58.8999,2.22497,38.1953,,False,False,False,False,,True
+SOLS,Solstice Advanced Materials Inc.,72.57,58.8999,36.0939,57.9728,,False,False,False,False,,True
+WMG,Warner Music Group Corp.,33.19,58.7145,84.9197,45.7355,,False,False,False,False,,True
+ALSN,Allison Transmission Holdings Inc.,132.13,58.5909,85.6613,65.3894,,False,False,False,False,,True
+IPAR,Interparfums Inc.,141.1,58.4054,74.4129,39.6786,,False,False,False,False,,True
+ABBV,AbbVie Inc.,289.55,58.4054,59.8269,49.3201,,False,False,False,False,,True
+HRL,Hormel Foods Corporation,20.3,58.22,11.7429,83.3127,,False,False,True,False,,True
+DIS,Walt Disney Company (The),130.03,58.0964,81.0878,58.5909,,False,False,False,False,,True
+CLS,Celestica Inc.,205.1,57.9728,19.9011,43.0161,88.1356,False,False,False,True,,True
+WOR,Worthington Enterprises Inc.,58.74,57.8492,72.1879,60.8158,,False,False,False,False,,True
+PACS,PACS Group Inc.,49.79,57.7256,96.0445,51.9159,54.2373,False,True,False,False,,True
+HAS,Hasbro Inc.,112.62,57.602,91.3473,34.2398,,False,False,False,False,,True
+SPGI,S&P Global Inc.,469.16,57.4784,48.3313,58.0964,,False,False,False,False,,True
+RHI,Robert Half Inc.,37.27,57.3548,88.5043,77.9975,,False,False,False,False,,True
+SYK,Stryker Corporation,316.29,57.2311,17.7998,50.5562,,False,False,False,False,,True
+RELY,Remitly Global Inc.,24.17,57.1075,79.3572,33.9926,,False,False,False,False,,True
+TAP,Molson Coors Beverage Company,39.43,56.9839,29.5426,88.2571,,False,False,True,False,,True
+TOST,Toast Inc.,35.17,56.8603,57.8492,25.3399,83.0508,False,False,False,True,,True
+GTES,Gates Industrial Corporation Ltd.,23.67,56.6749,38.5661,79.7281,,False,False,False,False,,True
+TTEK,Tetra Tech Inc.,38.81,56.6749,71.5698,62.67,,False,False,False,False,,True
+FFIV,F5 Inc.,395.9,56.4895,45.241,43.3869,,False,False,False,False,,True
+FLEX,Flex Ltd.,73.98,56.3659,42.1508,61.8047,,False,False,False,False,,True
+CCL,Carnival Corporation Ltd.,29.02,56.2423,83.8072,71.9407,,False,False,False,False,,True
+STZ,Constellation Brands Inc.,147.31,56.0569,51.1743,84.9197,,False,False,True,False,,True
+MSGE,Madison Square Garden Entertainment Corp.,84.53,56.0569,94.4376,27.5649,,False,False,False,False,,True
+BHE,Benchmark Electronics Inc.,59.88,55.8714,49.3201,58.3436,,False,False,False,False,,True
+LOW,Lowe's Companies Inc.,239.53,55.7478,27.5649,44.1286,,False,False,False,False,,True
+FSS,Federal Signal Corporation,116.62,55.6242,30.1607,41.2855,,False,False,False,False,,True
+CALX,Calix Inc,34,55.5006,27.4413,42.1508,,False,False,False,False,,True
+CDW,CDW Corporation,183.99,55.377,86.8974,77.6267,,False,False,False,False,,True
+STLD,Steel Dynamics Inc.,232.91,55.1916,70.581,68.2324,,False,False,False,False,,True
+CMG,Chipotle Mexican Grill Inc.,38.65,55.1916,29.419,23.733,,False,False,False,False,,True
+HAYW,Hayward Holdings Inc.,17.07,55.0062,84.4252,63.0408,,False,False,False,False,,True
+NWSA,News Corporation,26.2,54.8826,50.309,73.5476,,False,False,False,False,,True
+TT,Trane Technologies plc,422.35,54.759,13.9679,36.9592,,False,False,False,False,,True
+DKS,Dick's Sporting Goods Inc,142.54,54.6354,18.5414,62.7936,,False,False,False,False,,True
+PATK,Patrick Industries Inc.,85.8,54.5117,10.754,70.2101,,False,False,False,False,,True
+PCTY,Paylocity Holding Corporation,186.6,54.3881,97.6514,58.22,,False,True,False,False,,True
+HSY,The Hershey Company,178.56,54.2645,32.7565,53.5229,,False,False,False,False,,True
+ENSG,The Ensign Group Inc.,193.42,54.1409,55.5006,47.5896,45.7627,False,False,False,False,,True
+RPM,RPM International Inc.,108.81,53.8937,49.0729,60.1978,,False,False,False,False,,True
+WFRD,Weatherford International Corp,78.26,53.8937,51.2979,66.3782,,False,False,False,False,,True
+ALH,Alliance Laundry Holdings Inc.,26.22,53.8937,37.0828,29.0482,,False,False,False,False,,True
+IDXX,IDEXX Laboratories Inc.,721.02,53.5847,45.3646,19.6539,,False,False,False,False,,True
+NVR,NVR Inc.,5667.34,53.5847,9.1471,74.042,,False,False,False,False,,True
+AAPL,Apple Inc.,345.87,53.3993,46.6007,27.3177,,False,False,False,False,,True
+GEV,GE Vernova Inc.,785.17,53.2756,48.4549,37.0828,,False,False,False,False,,True
+BURL,Burlington Stores Inc.,226.51,53.152,1.23609,25.4635,,False,False,False,False,,True
+ROK,Rockwell Automation Inc.,402.62,53.0284,31.2732,34.8578,,False,False,False,False,,True
+EXP,Eagle Materials Inc,187.72,52.9048,9.64153,66.0074,,False,False,False,False,,True
+MTD,Mettler-Toledo International Inc.,1711.17,52.7812,81.5822,34.487,,False,False,False,False,,True
+OLLI,Ollie's Bargain Outlet Holdings Inc.,93.84,52.6576,41.78,38.4425,,False,False,False,False,,True
+VEEV,Veeva Systems Inc.,274.73,52.534,70.0865,21.8789,,False,False,False,False,,True
+BSY,Bentley Systems Incorporated,42.83,52.4104,57.1075,44.2522,,False,False,False,False,,True
+HAL,Halliburton Company,31.66,52.2868,20.89,68.7268,,False,False,False,False,,True
+STE,STERIS plc (Ireland),260.36,52.1632,74.1656,50.9271,,False,False,False,False,,True
+FTV,Fortive Corporation,68.43,52.0396,80.4697,65.6366,,False,False,False,False,,True
+UNP,Union Pacific Corporation,302.24,51.9159,40.5439,42.0272,,False,False,False,False,,True
+AN,AutoNation Inc.,181.23,51.7923,9.2707,82.4475,,False,False,True,False,,True
+PLUS,ePlus inc.,104,51.6687,90.2349,52.2868,,False,False,False,False,,True
+TER,Teradyne Inc.,235.6,51.5451,26.9468,33.3745,,False,False,False,False,,True
+APP,Applovin Corporation,387.49,51.4215,29.0482,23.6094,,False,False,False,False,,True
+ETSY,Etsy Inc.,80.78,51.2361,95.3028,64.0297,,False,True,False,False,,True
+VRT,Vertiv Holdings LLC,191.54,51.2361,42.8925,22.2497,74.5763,False,False,False,True,,True
+HURN,Huron Consulting Group Inc.,185.59,51.0507,84.178,60.6922,,False,False,False,False,,True
+REGN,Regeneron Pharmaceuticals Inc.,1018.84,50.9271,99.5056,65.2658,,False,True,False,False,,True
+ITRI,Itron Inc.,104.37,50.8035,86.1557,80.3461,,False,False,True,False,,True
+COR,Cencora Inc.,358.81,50.6799,58.0964,68.356,,False,False,False,False,,True
+TENB,Tenable Holdings Inc.,56.11,50.5562,95.1792,23.2386,,False,False,False,False,,True
+AGCO,AGCO Corporation,106.98,50.4326,37.9481,82.9419,,False,False,True,False,,True
+INGM,Ingram Micro Holding Corporation,27.06,50.309,57.3548,78.1211,,False,False,False,False,,True
+BOX,Box Inc.,50.13,50.1854,58.22,26.6996,,False,False,False,False,,True
+KNX,Knight-Swift Transportation Holdings Inc.,63.8,50.0618,33.1273,50.4326,,False,False,False,False,,True
+GEF,Greif Inc.,67.5,49.9382,38.6897,73.1768,,False,False,False,False,,True
+ST,Sensata Technologies Holding plc,39.24,49.7528,54.3881,76.267,,False,False,False,False,,True
+DT,Dynatrace Inc.,49.68,49.7528,27.0705,20.6428,42.3729,False,False,False,False,,True
+NOC,Northrop Grumman Corporation,586.8,49.5674,46.1063,52.0396,,False,False,False,False,,True
+HCC,Warrior Met Coal Inc.,83.09,49.4438,3.09023,47.466,,False,False,False,False,,True
+XYL,Xylem Inc.,100.37,49.3201,2.84302,66.9963,,False,False,False,False,,True
+HPE,Hewlett Packard Enterprise Company,46.22,49.1965,95.9209,61.4339,,False,True,False,False,,True
+WSO,Watsco Inc.,314.52,49.0111,6.05686,51.4215,,False,False,False,False,,True
+PAY,Paymentus Holdings Inc.,34.73,49.0111,65.8838,16.0692,76.2712,False,False,False,True,,True
+CL,Colgate-Palmolive Company,99.08,48.8257,46.2299,26.0816,,False,False,False,False,,True
+CSCO,Cisco Systems Inc.,109.46,48.7021,38.4425,42.2744,,False,False,False,False,,True
+WDFC,WD-40 Company,233.41,48.5785,45.1174,17.7998,,False,False,False,False,,True
+AVY,Avery Dennison Corporation,186.44,48.4549,55.1298,62.5464,,False,False,False,False,,True
+ISRG,Intuitive Surgical Inc.,421.63,48.3313,44.4994,21.7553,5.08475,False,False,False,False,,True
+CTVA,Corteva Inc.,8.17,48.2077,11.2485,80.7169,,False,False,True,False,,True
+TYL,Tyler Technologies Inc.,426.19,48.0841,28.0593,46.3535,,False,False,False,False,,True
+SYY,Sysco Corporation,83.38,47.9604,32.1384,53.0284,,False,False,False,False,,True
+BDX,Becton Dickinson and Company,217.58,47.8368,82.8183,69.8393,,False,False,False,False,,True
+EXTR,Extreme Networks Inc.,28.7,47.6514,81.4586,18.4178,,False,False,False,False,,True
+SHW,Sherwin-Williams Company (The),362.5,47.6514,41.6564,29.7899,,False,False,False,False,,True
+OII,Oceaneering International Inc.,34.63,47.466,18.665,39.1842,,False,False,False,False,,True
+MZTI,The Marzetti Company,118.1,47.3424,10.2596,67.8616,,False,False,False,False,,True
+DUOL,Duolingo Inc.,161.3,47.2188,31.5204,20.1483,,False,False,False,False,,True
+GEHC,GE HealthCare Technologies Inc.,84.09,47.0952,77.6267,72.4351,,False,False,False,False,,True
+MSCI,MSCI Inc.,660.72,46.9716,46.9716,28.5538,,False,False,False,False,,True
+MHK,Mohawk Industries Inc.,151.68,46.7862,64.4005,57.4784,,False,False,False,False,,True
+TJX,TJX Companies Inc. (The),138.83,46.7862,2.47219,21.3844,,False,False,False,False,,True
+CXT,Crane NXT Co.,57.17,46.6007,80.9642,74.7837,,False,False,False,False,,True
+EBAY,eBay Inc.,108.01,46.4771,86.0321,41.78,,False,False,False,False,,True
+J,Jacobs Solutions Inc.,155.44,46.2917,69.4685,48.4549,,False,False,False,False,,True
+MCO,Moody's Corporation,491.57,46.2917,32.8801,32.8801,,False,False,False,False,,True
+TRU,TransUnion,77.31,46.1063,26.3288,54.0173,,False,False,False,False,,True
+EQT,EQT Corporation,50.19,45.9827,9.88875,45.8591,,False,False,False,False,,True
+DRI,Darden Restaurants Inc.,243.13,45.8591,49.4438,40.2967,,False,False,False,False,,True
+SNDR,Schneider National Inc.,29.21,45.7355,10.8776,47.3424,,False,False,False,False,,True
+PHM,PulteGroup Inc.,128.16,45.6119,24.9691,77.1323,,False,False,False,False,,True
+NESR,National Energy Services Reunited Corp,19.68,45.4883,12.979,42.398,,False,False,False,False,,True
+MSM,MSC Industrial Direct Company Inc.,121.29,45.3646,70.4574,32.0148,,False,False,False,False,,True
+CRH,CRH PLC,96.07,45.241,6.42769,49.4438,,False,False,False,False,,True
+FELE,Franklin Electric Co. Inc.,101.11,45.1174,78.2447,56.2423,,False,False,False,False,,True
+NVST,Envista Holdings Corporation,23.43,44.9938,69.2213,55.1298,,False,False,False,False,,True
+ON,ON Semiconductor Corporation,66.39,44.8702,20.7664,75.8962,,False,False,False,False,,True
+ANET,Arista Networks Inc.,196.05,44.7466,90.7293,12.4845,84.7458,False,False,False,True,High,True
+VLTO,Veralto Corp,120.33,44.623,87.1446,36.0939,,False,False,False,False,,True
+AMKR,Amkor Technology Inc.,33.31,44.4376,7.04574,49.5674,,False,False,False,False,,True
+NKE,Nike Inc.,34.74,44.4376,21.508,64.1533,,False,False,False,False,,True
+CVCO,Cavco Industries Inc.,698.99,44.2522,81.8294,27.6885,,False,False,False,False,,True
+KD,Kyndryl Holdings Inc.,17.61,44.1286,62.4227,76.885,,False,False,False,False,,True
+KBH,KB Home,46.56,44.0049,5.56242,67.9852,,False,False,False,False,,True
+MSFT,Microsoft Corporation,450,43.8813,60.0742,37.2064,11.8644,False,False,False,False,,True
+ALB,Albemarle Corporation,84.76,43.6959,6.30408,53.3993,,False,False,False,False,,True
+TEAM,Atlassian Corporation,136.45,43.6959,79.2336,14.8331,,False,False,False,False,,True
+CW,Curtiss-Wright Corporation,471.38,43.5105,6.18047,24.5983,,False,False,False,False,,True
+TKO,TKO Group Holdings Inc.,208.37,43.3869,56.6131,43.6341,,False,False,False,False,,True
+ROP,Roper Technologies Inc.,492.57,43.2633,63.6588,69.0977,,False,False,False,False,,True
+MANH,Manhattan Associates Inc.,257.15,43.1397,71.0754,21.1372,,False,False,False,False,,True
+PPC,Pilgrim's Pride Corporation,30.24,43.0161,19.0358,70.581,,False,False,False,False,,True
+PCAR,PACCAR Inc.,113.69,42.8925,23.9802,68.974,,False,False,False,False,,True
+BCPC,Balchem Corporation,163.55,42.7689,47.2188,26.3288,,False,False,False,False,,True
+DORM,Dorman Products Inc.,139,42.6452,59.2089,54.759,,False,False,False,False,,True
+LNTH,Lantheus Holdings Inc.,102.26,42.5216,89.4932,63.6588,,False,False,False,False,,True
+BYD,Boyd Gaming Corporation,76.41,42.398,28.5538,74.5365,,False,False,False,False,,True
+IESC,IES Holdings Inc.,193.52,42.2744,19.1595,30.6551,86.4407,False,False,False,True,,True
+AVPT,AvePoint Inc.,18.73,42.1508,96.2917,18.047,,False,False,False,False,,True
+MHO,M/I Homes Inc.,130.57,42.0272,10.3832,73.9184,,False,False,False,False,,True
+GWRE,Guidewire Software Inc.,139.09,41.9036,42.0272,22.4969,,False,False,False,False,,True
+AMAT,Applied Materials Inc.,321.6,41.78,24.3511,46.848,,False,False,False,False,,True
+USFD,US Foods Holding Corp.,114.16,41.6564,57.2311,40.5439,,False,False,False,False,,True
+PSN,Parsons Corporation,58.59,41.5328,28.801,69.4685,,False,False,False,False,,True
+HAE,Haemonetics Corporation,127.74,41.4091,75.8962,51.1743,,False,False,False,False,,True
+DGX,Quest Diagnostics Incorporated,270.37,41.2237,73.7948,58.7145,,False,False,False,False,,True
+FANG,Diamondback Energy Inc.,182.37,41.2237,62.7936,65.1422,,False,False,False,False,,True
+MKC,McCormick & Company Incorporated,49.14,41.0383,17.1817,67.7379,,False,False,False,False,,True
+LLY,Eli Lilly and Company,1424.07,40.9147,61.3103,17.1817,,False,False,False,False,,True
+CME,CME Group Inc.,319.43,40.7911,50.0618,44.7466,,False,False,False,False,,True
+CHRW,C.H. Robinson Worldwide Inc.,147.1,40.6675,4.20272,41.4091,,False,False,False,False,,True
+FIX,Comfort Systems USA Inc.,1183.17,40.5439,42.7689,40.0494,,False,False,False,False,,True
+FND,Floor & Decor Holdings Inc.,47.83,40.4203,4.07911,35.8467,,False,False,False,False,,True
+VC,Visteon Corporation,94.81,40.2967,2.96663,66.131,,False,False,False,False,,True
+CTAS,Cintas Corporation,222.38,40.1731,66.0074,11.9901,,False,False,False,False,,True
+BMI,Badger Meter Inc.,165,40.0494,16.9345,37.9481,,False,False,False,False,,True
+ACAD,ACADIA Pharmaceuticals Inc.,17.87,39.9258,34.487,32.7565,,False,False,False,False,,True
+ACM,AECOM,86.14,39.8022,20.6428,72.1879,,False,False,False,False,,True
+LNG,Cheniere Energy Inc.,324.61,39.6786,89.1224,61.9283,,False,False,False,False,,True
+DCI,Donaldson Company Inc.,89.37,39.555,41.4091,51.6687,,False,False,False,False,,True
+ODFL,Old Dominion Freight Line Inc.,181.92,39.4314,33.2509,26.2052,,False,False,False,False,,True
+QCOM,QUALCOMM Incorporated,161.97,39.3078,6.67491,70.3337,,False,False,False,False,,True
+GRDN,Guardian Pharmacy Services Inc.,55.1,39.1842,90.8529,13.1026,,False,False,False,False,,True
+LEN,Lennar Corporation,79.67,39.0606,18.4178,72.5587,,False,False,False,False,,True
+BC,Brunswick Corporation,74.5,38.937,84.796,61.1867,,False,False,False,False,,True
+AXTA,Axalta Coating Systems Ltd.,39.18,38.8133,39.8022,55.8714,,False,False,False,False,,True
+NVT,nVent Electric plc,112.09,38.6897,28.1829,35.4759,35.5932,False,False,False,False,,True
+TXRH,Texas Roadhouse Inc.,194.55,38.5661,8.28183,14.4623,,False,False,False,False,,True
+LW,Lamb Weston Holdings Inc.,52.59,38.4425,93.3251,69.2213,,False,False,False,False,,True
+ICE,Intercontinental Exchange Inc.,176.49,38.2571,60.8158,51.7923,,False,False,False,False,,True
+JCI,Johnson Controls International plc Ordinary Share,144.29,38.2571,50.5562,49.0729,,False,False,False,False,,True
+TXN,Texas Instruments Incorporated,282.19,38.0717,79.6044,29.5426,,False,False,False,False,,True
+FSLR,First Solar Inc.,149.66,37.9481,16.44,65.0185,,False,False,False,False,,True
+OMC,Omnicom Group Inc.,93.47,37.8245,48.8257,68.1088,,False,False,False,False,,True
+EPD,Enterprise Products Partners L.P.,37.26,37.7009,45.4883,39.4314,,False,False,False,False,,True
+NDSN,Nordson Corporation,336.23,37.5155,81.335,29.1718,,False,False,False,False,,True
+ADI,Analog Devices Inc.,350.09,37.5155,50.8035,46.4771,,False,False,False,False,,True
+NXT,Nextpower Inc.,74.11,37.33,32.3857,61.6811,27.1186,False,False,False,False,,True
+MYRG,MYR Group Inc.,294.12,37.2064,43.8813,17.4289,,False,False,False,False,,True
+ORLY,O'Reilly Automotive Inc.,91.07,37.0828,22.6205,24.4747,,False,False,False,False,,True
+NEU,NewMarket Corp,707.87,36.9592,35.7231,64.4005,,False,False,False,False,,True
+GRMN,Garmin Ltd.,290.02,36.8356,94.5612,29.419,,False,False,False,False,,True
+SITE,SiteOne Landscape Supply Inc.,120.6,36.712,34.3634,44.8702,,False,False,False,False,,True
+IMAX,Imax Corporation,50.16,36.5884,87.7627,16.5637,,False,False,False,False,,True
+FTNT,Fortinet Inc.,178.25,36.4648,86.5266,19.5303,10.1695,False,False,False,False,,True
+DY,Dycom Industries Inc.,188.18,36.3412,23.6094,63.7824,,False,False,False,False,,True
+HNGE,Hinge Health Inc.,118.72,36.2176,83.3127,5.43881,,False,False,False,False,,True
+KNSA,Kiniksa Pharmaceuticals International plc,108.905,36.0939,86.403,3.83189,,False,False,False,False,,True
+DASH,DoorDash Inc.,171.39,35.9703,33.4981,7.16934,,False,False,False,False,,True
+FERG,Ferguson Enterprises Inc.,258.83,35.8467,36.712,47.2188,,False,False,False,False,,True
+FIGS,FIGS Inc.,22.25,35.7231,95.7973,4.44994,,False,False,False,False,,True
+WHD,Cactus Inc.,62.85,35.5377,54.6354,24.3511,,False,False,False,False,,True
+UI,Ubiquiti Inc.,757.96,35.5377,75.4017,15.9456,,False,False,False,False,,True
+PLTR,Palantir Technologies Inc.,177.92,35.3523,75.0309,5.3152,,False,False,False,False,,True
+ULS,UL Solutions Inc.,82.58,35.2287,3.33745,8.77627,,False,False,False,False,,True
+NTNX,Nutanix Inc.,48.07,35.1051,82.9419,41.5328,,False,False,False,False,,True
+CGNX,Cognex Corporation,49.99,34.9815,14.0915,22.6205,,False,False,False,False,,True
+TW,Tradeweb Markets Inc.,131.32,34.8578,37.33,12.3609,3.38983,False,False,False,False,,True
+ONC,BeOne Medicines Ltd.,451.11,34.7342,92.8307,5.56242,,False,False,False,False,,True
+IEX,IDEX Corporation,236.56,34.6106,64.1533,40.1731,,False,False,False,False,,True
+SHOP,Shopify Inc. Class A Subordinate Voting Shares,141.67,34.487,25.958,10.2596,,False,False,False,False,,True
+ORCL,Oracle Corporation,97.52,34.3634,24.2274,43.1397,,False,False,False,False,,True
+SKY,Champion Homes Inc.,99,34.2398,37.8245,31.1496,,False,False,False,False,,True
+AVA,Avista Corporation,39.68,34.1162,13.597,48.5785,,False,False,False,False,,True
+SBUX,Starbucks Corporation,109.37,33.9926,59.3325,10.3832,,False,False,False,False,,True
+AMRZ,Amrize Ltd,43.87,33.869,12.6082,64.5241,,False,False,False,False,,True
+COST,Costco Wholesale Corporation,1105.04,33.7454,39.0606,4.94438,,False,False,False,False,,True
+GOLF,Acushnet Holdings Corp.,85.14,33.6218,7.66378,34.3634,,False,False,False,False,,True
+AMGN,Amgen Inc.,485.35,33.4981,89.9876,44.4994,,False,False,False,False,,True
+ADP,Automatic Data Processing Inc.,320.06,33.3745,82.0766,59.9506,,False,False,False,False,,True
+USLM,United States Lime & Minerals Inc.,115.08,33.2509,38.8133,22.9913,,False,False,False,False,,True
+KEYS,Keysight Technologies Inc.,291.74,33.1273,73.1768,33.0037,,False,False,False,False,,True
+ATEN,A10 Networks Inc.,35.21,33.0037,44.7466,11.6193,,False,False,False,False,,True
+LH,Labcorp Holdings Inc.,381.83,32.8801,62.1755,55.7478,,False,False,False,False,,True
+MSA,MSA Safety Incorporated,186.77,32.7565,42.6452,54.8826,,False,False,False,False,,True
+FAST,Fastenal Company,54.33,32.6329,34.7342,9.51792,,False,False,False,False,,True
+ARQT,Arcutis Biotherapeutics Inc.,29.86,32.5093,24.1038,3.9555,,False,False,False,False,,True
+WTS,Watts Water Technologies Inc.,373.55,32.3857,67.8616,14.3387,,False,False,False,False,,True
+FLYW,Flywire Corporation Voting,24.24,32.2002,78.8628,15.0803,,False,False,False,False,,True
+URI,United Rentals Inc.,1137.73,32.2002,90.4821,53.8937,,False,True,False,False,,True
+GE,GE Aerospace,336.82,32.0148,58.4672,23.9802,1.69492,False,False,False,False,,True
+V,Visa Inc.,430.97,31.8912,63.4116,21.2608,,False,False,False,False,,True
+ILMN,Illumina Inc.,210.75,31.7676,58.5909,12.8554,,False,False,False,False,,True
+FORM,FormFactor Inc. FormFactor Inc.,79.83,31.644,57.9728,17.9234,,False,False,False,False,,True
+AVNT,Avient Corporation,47.05,31.5204,91.471,59.2089,,False,True,False,False,,True
+WCC,WESCO International Inc.,323.06,31.3968,81.953,49.9382,,False,False,False,False,,True
+ABNB,Airbnb Inc.,180.46,31.2732,69.0977,15.5748,,False,False,False,False,,True
+MA,Mastercard Incorporated,668.06,31.1496,59.9506,14.5859,,False,False,False,False,,True
+AROC,Archrock Inc.,28.56,31.026,16.6873,50.8035,,False,False,False,False,,True
+ABT,Abbott Laboratories,103.81,30.9023,31.7676,58.9617,,False,False,False,False,,True
+MGY,Magnolia Oil & Gas Corporation,22.94,30.7787,22.2497,56.7367,,False,False,False,False,,True
+GWW,W.W. Grainger Inc.,1480.64,30.6551,88.1335,20.2719,,False,False,False,False,,True
+ESE,ESCO Technologies Inc.,221.23,30.5315,40.9147,28.801,,False,False,False,False,,True
+CORT,Corcept Therapeutics Incorporated,74.05,30.4079,36.3412,18.7886,32.2034,False,False,False,False,,True
+AZO,AutoZone Inc.,3145.99,30.2843,14.4623,36.5884,,False,False,False,False,,True
+CRDO,Credo Technology Group Holding Ltd,102.25,30.1607,9.76514,24.8455,,False,False,False,False,,True
+XPO,XPO Inc.,200.72,30.0371,68.7268,12.7318,,False,False,False,False,,True
+NTCT,NetScout Systems Inc.,36.8,29.9135,56.7367,41.9036,,False,False,False,False,,True
+CLH,Clean Harbors Inc.,294.66,29.7899,65.513,19.1595,,False,False,False,False,,True
+IBM,International Business Machines Corporation,270.61,29.6663,19.4067,56.1187,,False,False,False,False,,True
+META,Meta Platforms Inc.,625.7,29.5426,15.0803,22.3733,30.5085,False,False,False,False,,True
+TGLS,Tecnoglass Holdings Inc.,55.93,29.419,20.2719,55.5006,,False,False,False,False,,True
+AGYS,Agilysys Inc.,117.96,29.2954,63.5352,8.89988,15.2542,False,False,False,False,,True
+VFC,V.F. Corporation,19.46,29.1718,88.0099,43.8813,,False,False,False,False,,True
+CRS,Carpenter Technology Corporation,305.38,29.0482,24.8455,22.1261,,False,False,False,False,,True
+VSH,Vishay Intertechnology Inc.,24.68,28.8628,49.1965,49.1965,,False,False,False,False,,True
+PTON,Peloton Interactive Inc.,5.93,28.8628,47.3424,17.3053,,False,False,False,False,,True
+ALNY,Alnylam Pharmaceuticals Inc.,176.68,28.6774,21.2608,23.8566,,False,False,False,False,,True
+KAI,Kadant Inc,287.51,28.5538,25.8344,39.9258,,False,False,False,False,,True
+HII,Huntington Ingalls Industries Inc.,315.12,28.4302,53.7701,41.0383,,False,False,False,False,,True
+MMSI,Merit Medical Systems Inc.,82.78,28.3066,53.8937,39.0606,,False,False,False,False,,True
+FCX,Freeport-McMoRan Inc.,54.06,28.1829,60.445,47.9604,,False,False,False,False,,True
+SLB,SLB Limited,48.43,28.0593,8.40544,36.2176,,False,False,False,False,,True
+TSCO,Tractor Supply Company,37.39,27.9357,16.8109,39.3078,,False,False,False,False,,True
+ROL,Rollins Inc.,37.16,27.8121,2.34858,17.5525,,False,False,False,False,,True
+VCEL,Vericel Corporation,63.04,27.6885,77.1323,2.96663,,False,False,False,False,,True
+PG,Procter & Gamble Company (The),175.88,27.5649,55.9951,31.026,,False,False,False,False,,True
+RS,Reliance Inc.,429.8,27.4413,92.089,44.0049,,False,True,False,False,,True
+PSMT,PriceSmart Inc.,174.19,27.3177,19.2831,12.6082,,False,False,False,False,,True
+SAIA,Saia Inc.,336.44,27.1941,3.83189,24.1038,,False,False,False,False,,True
+SARO,StandardAero Inc.,29.55,27.0705,7.911,39.555,,False,False,False,False,,True
+WMT,Walmart Inc.,126.76,26.9468,34.8578,7.04574,,False,False,False,False,,True
+MAN,ManpowerGroup,46.11,26.8232,48.2077,53.2756,,False,False,False,False,,True
+TDY,Teledyne Technologies Incorporated,673.8,26.6996,67.9852,41.6564,,False,False,False,False,,True
+TEVA,Teva Pharmaceutical Industries Limited,40.37,26.576,85.5377,33.2509,,False,False,False,False,,True
+MCHP,Microchip Technology Incorporated,62.5,26.4524,13.3498,56.3659,,False,False,False,False,,True
+MOD,Modexus Solutions Inc.,142.59,26.3288,0.618047,24.2274,,False,False,False,False,,True
+KRYS,Krystal Biotech Inc.,362.18,26.2052,25.2163,7.54017,,False,False,False,False,,True
+LITE,Lumentum Holdings Inc.,577.87,26.0816,46.3535,11.2485,,False,False,False,False,,True
+AVGO,Broadcom Inc.,317.18,25.958,5.43881,27.8121,33.8983,False,False,False,False,,True
+SN,SharkNinja Inc.,262.71,25.8344,87.2682,4.82077,72.8814,False,False,False,True,,True
+EW,Edwards Lifesciences Corporation,107.67,25.7108,55.2534,19.9011,,False,False,False,False,,True
+PEN,Penumbra Inc.,323.7,25.5871,4.69716,6.5513,19.4915,False,False,False,False,,True
+OTTR,Otter Tail Corporation,77.61,25.4635,4.57355,58.4672,,False,False,False,False,,True
+MCD,McDonald's Corporation,284.64,25.2781,18.9122,31.8912,,False,False,False,False,,True
+FN,Fabrinet,323.13,25.2781,14.9567,31.644,49.1525,False,False,False,False,,True
+APH,Amphenol Corporation,79.33,25.0927,76.0198,25.2163,,False,False,False,False,,True
+ADM,Archer-Daniels-Midland Company,66.02,24.9073,67.2435,58.8381,,False,False,False,False,,True
+ICLR,ICON plc,215.42,24.9073,46.4771,55.377,,False,False,False,False,,True
+MTSI,MACOM Technology Solutions Holdings Inc.,226.35,24.7219,37.5773,10.754,67.7966,False,False,False,True,,True
+PRIM,Primoris Services Corporation,67.3,24.5983,22.3733,54.3881,,False,False,False,False,,True
+SHAK,Shake Shack Inc.,74.34,24.4747,42.398,1.3597,,False,False,False,False,,True
+CHEF,The Chefs' Warehouse Inc.,108.25,24.3511,82.5711,6.05686,,False,False,False,False,,True
+ARM,Arm Holdings plc,161.39,24.2274,4.32633,3.21384,13.5593,False,False,False,False,,True
+PTC,PTC Inc.,196.5,24.1038,78.6156,53.6465,,False,False,False,False,,True
+LFUS,Littelfuse Inc.,391.17,23.9802,60.9394,38.8133,,False,False,False,False,,True
+ATMU,Atmus Filtration Technologies Inc.,56.81,23.7948,35.8467,34.6106,,False,False,False,False,,True
+DIOD,Diodes Incorporated,84.18,23.7948,65.1422,46.7244,,False,False,False,False,,True
+VIAV,Viavi Solutions Inc.,30.95,23.6094,62.5464,16.6873,,False,False,False,False,,True
+PTRN,Pattern Group Inc. Series A,22.73,23.4858,43.6341,2.47219,79.661,False,False,False,True,,True
+MDLZ,Mondelez International Inc.,66.53,23.3622,51.4215,47.0952,,False,False,False,False,,True
+JBTM,JBT Marel Corporation,126.96,23.2386,18.2942,48.7021,,False,False,False,False,,True
+MELI,MercadoLibre Inc.,1479.54,23.115,6.92213,30.2843,59.322,False,False,False,True,,True
+BELFB,Bel Fuse Inc.,221.24,22.9913,54.2645,33.1273,,False,False,False,False,,True
+REYN,Reynolds Consumer Products Inc.,26,22.8677,47.9604,55.9951,,False,False,False,False,,True
+HWM,Howmet Aerospace Inc.,228.64,22.7441,41.9036,7.911,,False,False,False,False,,True
+WM,Waste Management Inc.,244.42,22.5587,25.7108,31.2732,,False,False,False,False,,True
+OPLN,OPENLANE Inc.,34.51,22.5587,61.1867,23.115,,False,False,False,False,,True
+NOV,NOV Inc.,17.86,22.3733,6.5513,52.534,,False,False,False,False,,True
+GLW,Corning Incorporated,112.93,22.2497,30.4079,15.822,,False,False,False,False,,True
+HD,Home Depot Inc. (The),356.79,22.1261,19.7775,30.7787,,False,False,False,False,,True
+LIVN,LivaNova PLC,98.1,22.0025,72.8059,12.979,,False,False,False,False,,True
+YUM,Yum! Brands Inc.,168.6,21.8171,22.7441,28.6774,,False,False,False,False,,True
+HWKN,Hawkins Inc.,159.85,21.8171,14.8331,11.1248,,False,False,False,False,,True
+DD,DuPont de Nemours Inc.,160.72,21.6316,66.8727,38.3189,,False,False,False,False,,True
+MAR,Marriott International,423.03,21.508,82.6947,18.665,,False,False,False,False,,True
+DRS,Leonardo DRS Inc.,35.46,21.3844,52.0396,20.0247,,False,False,False,False,,True
+DDOG,Datadog Inc.,186.54,21.2608,29.2954,1.60692,,False,False,False,False,,True
+CAVA,CAVA Group Inc.,59.89,21.1372,0.741656,1.48331,,False,False,False,False,,True
+P,Everpure Inc.,112.41,21.0136,93.0779,3.58467,,False,False,False,False,,True
+FRPT,Freshpet Inc.,65.81,20.89,77.2559,7.41656,,False,False,False,False,,True
+PAG,Penske Automotive Group Inc.,213.64,20.7664,55.7478,51.5451,,False,False,False,False,,True
+UNF,Unifirst Corporation,202.5,20.6428,34.1162,28.3066,,False,False,False,False,,True
+PLXS,Plexus Corp.,200.93,20.5192,59.5797,35.7231,,False,False,False,False,,True
+IR,Ingersoll Rand Inc.,87.87,20.3956,55.6242,45.3646,,False,False,False,False,,True
+AVTR,Avantor Inc.,14.8,20.2719,69.8393,54.5117,,False,False,False,False,,True
+BTSG,BrightSpring Health Services Inc.,69.88,20.1483,77.8739,15.3276,,False,False,False,False,,True
+VCYT,Veracyte Inc.,30.16,20.0247,10.136,25.8344,,False,False,False,False,,True
+RBA,RB Global Inc.,95.87,19.9011,3.58467,30.0371,,False,False,False,False,,True
+VECO,Veeco Instruments Inc.,39.59,19.7775,0.865266,38.6897,,False,False,False,False,,True
+WRBY,Warby Parker Inc.,24.15,19.6539,18.047,3.70828,,False,False,False,False,,True
+ATRC,AtriCure Inc.,66.02,19.5303,89.246,0.741656,,False,False,False,False,,True
+VICR,Vicor Corporation,140.75,19.4067,39.555,10.0124,,False,False,False,False,,True
+ATRO,Astronics Corporation,64.31,19.2831,37.2064,11.7429,52.5424,False,False,False,False,,True
+HEI,Heico Corporation,366.52,19.1595,64.8949,3.33745,63.5593,False,False,False,True,,True
+OKE,ONEOK Inc.,92.16,19.0358,44.0049,40.7911,,False,False,False,False,,True
+MDB,MongoDB Inc.,260.09,18.9122,9.51792,3.46106,,False,False,False,False,,True
+COCO,The Vita Coco Company Inc.,61.83,18.7886,32.6329,9.76514,,False,False,False,False,,True
+KO,Coca-Cola Company (The),95.72,18.665,79.8517,17.6761,,False,False,False,False,,True
+MGNI,Magnite Inc.,28.86,18.5414,78.7392,16.1928,,False,False,False,False,,True
+MNST,Monster Beverage Corporation,45.15,18.4178,27.6885,5.19159,,False,False,False,False,,True
+AIR,AAR Corp.,112.15,18.2942,60.1978,40.4203,,False,False,False,False,,True
+SYM,Symbotic Inc.,39.3,18.1706,21.0136,0.618047,,False,False,False,False,,True
+IOT,Samsara Inc.,43.02,17.9852,66.2546,1.23609,,False,False,False,False,,True
+EMR,Emerson Electric Company,166.98,17.9852,60.5686,35.1051,,False,False,False,False,,True
+JNJ,Johnson & Johnson,268.29,17.7998,20.0247,23.4858,,False,False,False,False,,True
+CSX,CSX Corporation,52.36,17.6761,70.7046,36.3412,,False,False,False,False,,True
+NDAQ,Nasdaq Inc.,111.24,17.5525,80.7169,31.5204,,False,False,False,False,,True
+KLAC,KLA Corporation,145.65,17.4289,32.0148,21.6316,,False,False,False,False,,True
+WAB,Westinghouse Air Brake Technologies Corporation,298.66,17.3053,52.534,23.3622,,False,False,False,False,,True
+RUSHA,Rush Enterprises Inc.,47.78,17.1817,15.822,32.6329,,False,False,False,False,,True
+GHC,Graham Holdings Company,1277.53,17.0581,66.3782,48.0841,,False,False,False,False,,True
+CACI,CACI International Inc.,713.57,16.8727,80.8405,45.6119,,False,False,False,False,,True
+PWR,Quanta Services Inc.,654.85,16.8727,65.0185,6.79852,47.4576,False,False,False,False,,True
+ZETA,Zeta Global Holdings Corp.,35.54,16.6873,95.0556,2.71941,,False,False,False,False,,True
+DTM,DT Midstream Inc.,122.64,16.5637,0.988875,16.3164,,False,False,False,False,,True
+PRVA,Privia Health Group Inc.,26.73,16.44,11.6193,8.15822,,False,False,False,False,,True
+WST,West Pharmaceutical Services Inc.,366.83,16.3164,91.8418,22.7441,,False,False,False,False,,True
+ACLS,Axcelis Technologies Inc.,105.62,16.1928,39.3078,46.1063,,False,False,False,False,,True
+NOW,ServiceNow Inc.,84.46,16.0692,2.5958,29.9135,,False,False,False,False,,True
+UFPT,UFP Technologies Inc.,307.74,15.9456,62.0519,24.9691,,False,False,False,False,,True
+IBP,Installed Building Products Inc.,241.71,15.822,19.5303,31.3968,,False,False,False,False,,True
+WTRG,Essential Utilities Inc.,47.57,15.6984,61.5575,43.7577,,False,False,False,False,,True
+MKSI,MKS Inc.,208.82,15.5748,25.3399,34.9815,,False,False,False,False,,True
+SWKS,Skyworks Solutions Inc.,81.69,15.3894,50.6799,48.2077,,False,False,False,False,,True
+WWD,Woodward Inc.,365.82,15.3894,33.3745,10.6304,,False,False,False,False,,True
+TTMI,TTM Technologies Inc.,65.43,15.204,19.6539,32.3857,,False,False,False,False,,True
+ATI,ATI Inc.,202.29,15.0803,54.0173,8.28183,,False,False,False,False,,True
+LFST,LifeStance Health Group Inc.,14.43,14.9567,65.7602,9.02349,,False,False,False,False,,True
+ROG,Rogers Corporation,122.88,14.8331,77.5031,30.5315,,False,False,False,False,,True
+KN,Knowles Corporation,33.07,14.7095,15.3276,17.0581,,False,False,False,False,,True
+HXL,Hexcel Corporation,78.3,14.5859,20.3956,37.7009,,False,False,False,False,,True
+ALAB,Astera Labs Inc.,201.43,14.4623,37.4536,4.32633,,False,False,False,False,,True
+CAKE,Cheesecake Factory Incorporated (The),108.53,14.3387,75.5253,12.2373,,False,False,False,False,,True
+RTX,RTX Corporation,206.26,14.2151,72.0643,13.7206,,False,False,False,False,,True
+THO,Thor Industries Inc.,74.34,14.0915,11.9901,44.9938,,False,False,False,False,,True
+CALM,Cal-Maine Foods Inc.,68,13.9679,1.97775,45.9827,,False,False,False,False,,True
+WAY,Waystar Holding Corp.,28.14,13.8443,62.67,40.6675,,False,False,False,False,,True
+PKG,Packaging Corporation of America,247.32,13.7206,72.9295,27.1941,,False,False,False,False,,True
+A,Agilent Technologies Inc.,184.37,13.597,76.1434,27.0705,,False,False,False,False,,True
+OSW,OneSpaWorld Holdings Limited,32.84,13.4734,78.1211,11.8665,,False,False,False,False,,True
+RSG,Republic Services Inc.,251.3,13.3498,24.7219,27.4413,,False,False,False,False,,True
+TMDX,TransMedics Group Inc.,98.37,13.2262,43.3869,8.52905,,False,False,False,False,,True
+BLLN,BillionToOne Inc.,104.52,13.1026,61.9283,0.494438,,False,False,False,False,,True
+CELH,Celsius Holdings Inc.,33.84,12.979,29.7899,15.204,,False,False,False,False,,True
+GRBK,Green Brick Partners Inc.,56.05,12.8554,11.3721,41.1619,,False,False,False,False,,True
+CSW,CSW Industrials Inc.,302.53,12.7318,25.5871,39.8022,,False,False,False,False,,True
+AKAM,Akamai Technologies Inc.,108.82,12.6082,1.11248,25.5871,,False,False,False,False,,True
+HUBB,Hubbell Inc,442.85,12.4845,5.06799,36.712,,False,False,False,False,,True
+CIEN,Ciena Corporation,278.01,12.3609,18.1706,11.0012,,False,False,False,False,,True
+EE,Excelerate Energy Inc.,38.4,12.1755,22.9913,13.597,,False,False,False,False,,True
+BE,Bloom Energy Corporation,215.51,12.1755,66.6255,0.247219,61.0169,False,False,False,True,,True
+Q,Qnity Electronics Inc.,115.47,11.9901,74.042,36.8356,,False,False,False,False,,True
+MTZ,MasTec Inc.,181.06,11.8665,3.70828,35.2287,,False,False,False,False,,True
+OKTA,Okta Inc.,228.41,11.7429,75.2781,4.07911,,False,False,False,False,,True
+HLT,Hilton Worldwide Holdings Inc.,369.84,11.6193,59.0853,14.0915,,False,False,False,False,,True
+MSI,Motorola Solutions Inc.,566.97,11.4957,51.7923,25.0927,,False,False,False,False,,True
+SXI,Standex International Corporation,221.45,11.3721,28.3066,28.9246,,False,False,False,False,,True
+CDNA,CareDx Inc.,83.24,11.2485,85.4141,2.34858,,False,False,False,False,,True
+PTCT,PTC Therapeutics Inc.,62.78,11.1248,1.85414,28.4302,,False,False,False,False,,True
+NHC,National HealthCare Corporation,193.5,11.0012,61.6811,30.9023,,False,False,False,False,,True
+POWI,Power Integrations Inc.,42.96,10.8158,11.4957,21.0136,,False,False,False,False,,True
+ALGM,Allegro MicroSystems Inc.,30.66,10.8158,7.29295,13.3498,,False,False,False,False,,True
+LIN,Linde plc,528.92,10.6304,39.1842,19.0358,,False,False,False,False,,True
+MPWR,Monolithic Power Systems Inc.,1339.74,10.5068,44.3758,5.80964,19.4915,False,False,False,False,,True
+AMD,Advanced Micro Devices Inc.,451.14,10.3832,73.424,7.66378,,False,False,False,False,,True
+AEIS,Advanced Energy Industries Inc.,221.64,10.1978,21.6316,14.7095,,False,False,False,False,,True
+NFG,National Fuel Gas Company,73.63,10.1978,8.65266,31.7676,,False,False,False,False,,True
+AXTI,AXT Inc,36.7,10.0124,40.1731,18.9122,,False,False,False,False,,True
+MMM,3M Company,192.04,9.88875,71.6934,30.1607,,False,False,False,False,,True
+HNI,HNI Corporation,50.3,9.70334,85.9085,24.7219,,False,False,False,False,,True
+RVTY,Revvity Inc.,157.53,9.70334,87.3918,37.5773,,False,False,False,False,,True
+VVV,Valvoline Inc.,39.09,9.51792,22.1261,29.2954,,False,False,False,False,,True
+GOOGL,Alphabet Inc.,285.39,9.39431,5.3152,13.9679,,False,False,False,False,,True
+LIF,Life360 Inc.,39.91,9.2707,14.2151,9.88875,,False,False,False,False,,True
+RCL,Royal Caribbean Cruises Ltd.,329.62,9.1471,65.2658,27.9357,,False,False,False,False,,True
+BROS,Dutch Bros Inc.,35.36,9.02349,0.247219,2.10136,,False,False,False,False,,True
+TDW,Tidewater Inc.,76.77,8.89988,4.94438,34.7342,,False,False,False,False,,True
+EL,Estee Lauder Companies Inc. (The),114.03,8.77627,72.3115,7.78739,,False,False,False,False,,True
+PTGX,Protagonist Therapeutics Inc.,146.22,8.65266,71.8171,1.85414,,False,False,False,False,,True
+BB,BlackBerry Limited,10.72,8.52905,74.2892,2.84302,,False,False,False,False,,True
+ONTO,Onto Innovation Inc.,188.83,8.40544,13.4734,30.4079,,False,False,False,False,,True
+AAON,AAON Inc.,78.44,8.28183,36.4648,13.2262,23.7288,False,False,False,False,,True
+CHD,Church & Dwight Company Inc.,114.27,8.15822,39.4314,20.89,,False,False,False,False,,True
+DHR,Danaher Corporation,232.6,8.03461,75.6489,35.9703,,False,False,False,False,,True
+FLS,Flowserve Corporation,85.89,7.911,48.5785,33.7454,,False,False,False,False,,True
+NPO,Enpro Inc.,274.1,7.78739,33.0037,11.3721,,False,False,False,False,,True
+ELF,e.l.f. Beauty Inc.,123.65,7.66378,96.5389,4.57355,,False,False,False,False,,True
+ETN,Eaton Corporation PLC,342.78,7.54017,15.9456,19.7775,,False,False,False,False,,True
+PH,Parker-Hannifin Corporation,951.1,7.41656,36.2176,22.8677,,False,False,False,False,,True
+ENPH,Enphase Energy Inc.,21.88,7.29295,0.370828,33.6218,,False,False,False,False,,True
+TMO,Thermo Fisher Scientific Inc,705.92,7.16934,61.063,32.1384,,False,False,False,False,,True
+SPXC,SPX Technologies Inc.,146.01,7.04574,10.5068,29.6663,,False,False,False,False,,True
+AME,AMETEK Inc.,241.52,6.92213,51.9159,20.3956,,False,False,False,False,,True
+WCN,Waste Connections Inc.,180.69,6.73671,45.9827,18.5414,,False,False,False,False,,True
+NSC,Norfolk Southern Corporation,338.91,6.73671,36.8356,20.7664,,False,False,False,False,,True
+CVNA,Carvana Co.,73.18,6.5513,25.0927,2.5958,,False,False,False,False,,True
+GNRC,Generac Holdlings Inc.,227.56,6.42769,33.7454,21.508,,False,False,False,False,,True
+CDNS,Cadence Design Systems Inc.,292.62,6.30408,3.9555,12.1137,,False,False,False,False,,True
+CSGP,CoStar Group Inc.,33.43,6.18047,31.026,25.7108,,False,False,False,False,,True
+DOCN,DigitalOcean Holdings Inc.,80.88,6.05686,41.5328,4.69716,,False,False,False,False,,True
+MRVL,Marvell Technology Inc.,151.91,5.93325,15.5748,9.2707,,False,False,False,False,,True
+DVN,Devon Energy Corporation,43.59,5.80964,40.6675,26.8232,,False,False,False,False,,True
+RBC,RBC Bearings Incorporated,514.14,5.68603,32.2621,5.93325,,False,False,False,False,,True
+ESI,Element Solutions Inc.,32.68,5.56242,45.6119,16.9345,,False,False,False,False,,True
+VNOM,Viper Energy Inc.,42.52,5.43881,10.6304,15.6984,,False,False,False,False,,True
+SXT,Sensient Technologies Corporation,127.3,5.3152,52.4104,9.1471,,False,False,False,False,,True
+KWR,Quaker Houghton,152.87,5.19159,56.9839,28.1829,,False,False,False,False,,True
+ATEX,Anterix Inc.,115.06,5.06799,73.6712,1.97775,,False,False,False,False,,True
+SMTC,Semtech Corporation,105.37,4.94438,23.3622,10.136,,False,False,False,False,,True
+SEB,Seaboard Corporation,3594.34,4.82077,4.44994,18.2942,,False,False,False,False,,True
+SEI,Solaris Energy Infrastructure Inc.,72.71,4.69716,45.7355,6.18047,,False,False,False,False,,True
+VMC,Vulcan Materials Company (Holding Company),292.15,4.57355,15.4512,19.4067,,False,False,False,False,,True
+TRGP,Targa Resources Inc.,312.09,4.44994,62.9172,8.03461,,False,False,False,False,,True
+BWXT,BWX Technologies Inc.,131.03,4.32633,1.73053,13.8443,,False,False,False,False,,True
+MTRN,Materion Corporation,209.46,4.20272,52.9048,6.92213,,False,False,False,False,,True
+LTH,Life Time Group Holdings Inc.,49.56,4.07911,71.3226,5.68603,,False,False,False,False,,True
+BKR,Baker Hughes Company,48.91,3.9555,8.03461,25.958,,False,False,False,False,,True
+KGS,Kodiak Gas Services Inc.,47.16,3.83189,0.494438,8.40544,,False,False,False,False,,True
+KNF,Knife Riv Holding Co.,53.5,3.70828,0.123609,20.5192,,False,False,False,False,,True
+AMZN,Amazon.com Inc.,254.52,3.58467,35.9703,5.06799,,False,False,False,False,,True
+TGTX,TG Therapeutics Inc.,70.48,3.46106,40.4203,15.4512,,False,False,False,False,,True
+AWR,American States Water Company,89.91,3.33745,35.1051,16.44,,False,False,False,False,,True
+ITT,ITT Inc.,231.1,3.21384,61.8047,11.4957,,False,False,False,False,,True
+CR,Crane Company,228.42,3.09023,83.1891,10.5068,,False,False,False,False,,True
+JHX,James Hardie Industries plc.,28.31,2.90482,48.7021,22.0025,,False,False,False,False,,True
+SGI,Somnigroup International Inc.,64.97,2.90482,1.60692,19.2831,,False,False,False,False,,True
+WTTR,Select Water Solutions Inc.,16.76,2.71941,39.9258,8.65266,,False,False,False,False,,True
+TDS,Telephone and Data Systems Inc.,34.47,2.5958,38.3189,9.39431,,False,False,False,False,,True
+VRTX,Vertex Pharmaceuticals Incorporated,547.34,2.47219,31.644,16.8109,,False,False,False,False,,True
+GME,GameStop Corporation,25.2,2.34858,63.0408,18.1706,,False,False,False,False,,True
+ECL,Ecolab Inc.,313.33,2.22497,45.8591,9.64153,,False,False,False,False,,True
+TWLO,Twilio Inc.,188.73,2.10136,35.4759,7.29295,,False,False,False,False,,True
+ENTG,Entegris Inc.,159.35,1.97775,74.7837,14.2151,,False,False,False,False,,True
+RGEN,Repligen Corporation,173.1,1.85414,47.0952,6.42769,,False,False,False,False,,True
+MRCY,Mercury Systems Inc,86.73,1.73053,33.9926,0.370828,,False,False,False,False,,True
+SITM,SiTime Corporation,424.31,1.60692,30.5315,2.22497,,False,False,False,False,,True
+CAI,Caris Life Sciences Inc.,17.71,1.48331,36.9592,4.20272,,False,False,False,False,,True
+ATO,Atmos Energy Corporation,172.64,1.3597,17.9234,14.9567,,False,False,False,False,,True
+LPX,Louisiana-Pacific Corporation,80.67,1.23609,49.9382,13.4734,,False,False,False,False,,True
+BA,Boeing Company (The),169.49,1.11248,1.3597,0.123609,,False,False,False,False,,True
+PANW,Palo Alto Networks Inc.,466.61,0.988875,75.7726,0.988875,,False,False,False,False,,True
+CEG,Constellation Energy Corporation,248.05,0.865266,13.7206,10.8776,,False,False,False,False,,True
+TSLA,Tesla Inc.,410.65,0.741656,12.2373,0.865266,,False,False,False,False,,True
+IPGP,IPG Photonics Corporation,67.835,0.618047,11.8665,6.30408,,False,False,False,False,,True
+GSAT,Globalstar Inc.,86.18,0.494438,39.6786,6.67491,,False,False,False,False,,True
+INTC,Intel Corporation,58.51,0.370828,13.8443,1.11248,,False,False,False,False,,True
+VSEC,VSE Corporation,192.99,0.247219,22.0025,3.09023,,False,False,False,False,,True
+DCO,Ducommun Incorporated,148.82,0.123609,43.2633,1.73053,,False,False,False,False,,True
+INOD,Innodata Inc.,31.355,,,,100,False,False,False,True,Low,False
+QNST,QuinStreet Inc.,19.59,,,,94.9153,False,False,False,True,Low,False
+PAYS,Paysign Inc.,12.64,,,,91.5254,False,False,False,True,Medium,False
+CLMB,Climb Global Solutions Inc.,45.71,,,,71.1864,False,False,False,True,,False
+LMAT,LeMaitre Vascular Inc.,73.32,,,,69.4915,False,False,False,True,,False
+EZPW,EZCORP Inc. Class A Non Voting,24.3,,,,50.8475,False,False,False,False,,False
+MAMA,Mama's Creations Inc.,11.37,,,,40.678,False,False,False,False,,False
+BLBD,Blue Bird Corporation,43.01,,,,37.2881,False,False,False,False,,False
+NPK,National Presto Industries Inc.,162.18,,,,28.8136,False,False,False,False,,False
+IRMD,iRadimed Corporation,81.79,,,,16.9492,False,False,False,False,,False
+PAHC,Phibro Animal Health Corporation,33.69,,,,8.47458,False,False,False,False,,False
+RDVT,Red Violet Inc.,73.69,,,,6.77966,False,False,False,False,,False
