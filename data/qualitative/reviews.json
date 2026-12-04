@@ -1790,5 +1790,173 @@
       "https://www.mitrade.com/insights/news/live-news/article-8-2254892-20261115",
       "https://www.stocktitan.net/sec-filings/PAYS/10-k-paysign-inc-files-annual-report-3376b58fa9c8.html"
     ]
+  },
+  {
+    "ticker": "MATX",
+    "company": "Matson Inc.",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 4,
+      "industry": 4,
+      "demand": 2,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Largest West Coast-Hawaii carrier under Jones Act protection (about 51% of 2025 ocean revenue) plus a premium expedited CLX/MAX China service that customers fill first before using slower rivals.",
+      "disruption": "Ocean freight to islands and Alaska has no practical substitute; the main structural threat is legal or political change to the Jones Act, which is slow-moving.",
+      "industry": "Hawaii is effectively a duopoly with Pasha and Alaska has few carriers, but the China lane is open to ZIM, CMA CGM, Hede and others, and that is where most current profit upside comes from.",
+      "demand": "Q3 2026 ocean operating income jumped 62% on elevated China rates and 16% volume growth, yet Hawaii and Alaska volumes are slipping and management concedes some capacity tightness may be temporary, which looks like a rate-cycle high.",
+      "management": "Has bought back roughly a third of the share count since 2021, kept debt at about $331M, and prefunded about 90% of remaining Aloha Class vessel payments from its Capital Construction Fund.",
+      "tail_risk": "The balance sheet is sound, but earnings depend on transpacific rates that can normalize sharply, a lawsuit challenging the Jones Act is pending (Matson intervened), and US-China port-fee and tariff actions add risk.",
+      "catalyst": "The Q4 2026 report (early 2027) will give the first 2027 outlook, and the first new Aloha Class ship, Makua, is due for delivery in Q1 2027; both are dated, but they could reset expectations up or down."
+    },
+    "bull_case": "Matson's expedited China service keeps a structural speed premium, e-commerce demand stays firm, and new vessels add about 12,000 containers of yearly capacity while the protected Jones Act franchise funds steady buybacks.",
+    "bear_case": "Transpacific rates normalize in 2027 as capacity constraints ease, and profits fall back toward the Jones Act base while Hawaii and Alaska volumes drift lower.",
+    "key_risk": "China expedited rate normalization from a cyclical high.",
+    "catalyst_note": "Q4 2026 results with 2027 guidance (early 2027); Makua delivery in Q1 2027.",
+    "sources": [
+      "https://www.morningstar.com/news/pr-newswire/20261104sf88484/matson-inc-announces-third-quarter-2026-results-and-raises-full-year-outlook",
+      "https://www.nasdaq.com/articles/matson-matx-q3-2026-earnings-call-transcript",
+      "https://www.stocktitan.net/sec-filings/MATX/10-k-matson-inc-files-annual-report-c319dd436101.html"
+    ]
+  },
+  {
+    "ticker": "SNDK",
+    "company": "Sandisk Corporation",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 2,
+      "disruption": 4,
+      "industry": 2,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 2,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Kioxia JV scale and BiCS process technology are real assets, but NAND is a largely interchangeable commodity, and the current 85% non-GAAP gross margin reflects shortage pricing rather than a durable advantage.",
+      "disruption": "Flash is gaining share from HDDs in AI data centers; management expects calendar 2027 NAND bit demand up about 40% with data center exceeding half the market, so technology shifts help.",
+      "industry": "There are five or six producers (Samsung, SK Hynix/Solidigm, Kioxia/Sandisk, Micron, and YMTC, which is expanding), with a long history of abrupt price collapses, and independent analysts expect substantial new capacity in response to the shortage.",
+      "demand": "The AI storage tailwind is real (datacenter revenue was $4.8B in fiscal Q1 2027 versus $269M a year earlier), but revenue up 378% year over year with about 40% of sequential growth from price marks a cyclical peak.",
+      "management": "Under CEO Goeckeler the company repaid its term loan in March 2026, built $5.1B in cash with an undrawn $1.5B revolver, and moved quickly toward data center products; it is also buying back stock heavily at peak-cycle prices ($5.0B last quarter).",
+      "tail_risk": "The balance sheet is net cash, but two customers each account for 12% of revenue, nearly all wafers come from Kioxia JVs carrying about $2.9B of guarantee exposure, and peak margins leave a lot of earnings to lose in a downturn.",
+      "catalyst": "Fiscal Q2 2027 results (around late January 2027) are guided to $12.2-12.6B revenue; the 8-for-1 split took effect on Nov 20, 2026; the direction of NAND contract pricing in 2027 is the real swing factor."
+    },
+    "bull_case": "AI inference and data center SSD demand keep NAND tight through 2027 as Kioxia expects, and Sandisk turns peak cash generation into a permanently smaller share count while data center makes the business less cyclical.",
+    "bear_case": "Samsung, SK Hynix, Kioxia and YMTC capacity additions arrive as demand growth cools, prices roll over the way they have in past NAND cycles, and margins fall from 85% toward historical levels.",
+    "key_risk": "A NAND price downcycle from record shortage pricing and margins.",
+    "catalyst_note": "Fiscal Q2 2027 earnings (around late January 2027) and NAND contract pricing trends for 2027.",
+    "sources": [
+      "https://www.storagenewsletter.com/2026/11/10/sandisk-fiscal-1q27-financial-results/",
+      "https://quartr.com/events/sandisk-corporation-sndk-q1-2027_F6lVAeGG",
+      "https://www.sec.gov/Archives/edgar/data/0002023554/000162828026068601/sndk-20261002.htm",
+      "https://seekingalpha.com/article/4891717-sandisk-a-supercycle-is-still-a-cycle",
+      "https://www.mitrade.com/insights/news/live-news/article-8-2256634-20261116"
+    ]
+  },
+  {
+    "ticker": "YETI",
+    "company": "YETI Holdings Inc.",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 4,
+      "industry": 2,
+      "demand": 3,
+      "management": 3,
+      "tail_risk": 4,
+      "catalyst": 2
+    },
+    "reasons": {
+      "moat": "A premium brand supports an adjusted gross margin around 59%, but drinkware (58% of 2025 sales) has proven easy to contest, and Stanley and Owala have taken mindshare.",
+      "disruption": "Coolers, drinkware and bags face little technological substitution; the risk is trend-driven taste shifts rather than obsolescence.",
+      "industry": "This is a crowded, fragmented consumer category (Stanley, Owala, HydroFlask, SharkNinja, Igloo, Coleman, private label) that management itself calls highly promotional and deal-driven.",
+      "demand": "Adjusted sales grew about 6%, with international up 19% offsetting a soft US DTC/Amazon channel; FY26 sales guidance was cut and consumers are trading down to cheaper items.",
+      "management": "It runs a $100M productivity program and has repurchased about $150M of stock year to date, but the CFO changed in February 2026, guidance was cut in Q3, and non-GAAP definitions were changed to exclude recall adjustments.",
+      "tail_risk": "Cash exceeds debt with an undrawn $300M revolver and no customer above 10% of sales, but heavy Asian contract manufacturing leaves it exposed to tariffs and supplier concentration, and inventory is up 22%.",
+      "catalyst": "Beyond the Q4 report and the first 2027 outlook (management points to mid-to-high single-digit growth as drinkware SKU pressure fades), there is no clearly dated inflection."
+    },
+    "bull_case": "International expansion (Europe, Australia, first Japan and Korea stores, China marketplace) and new categories keep growth in the high single digits while tariff costs fall and margins hold near 15% operating.",
+    "bear_case": "US consumers keep trading down and rivals keep taking drinkware share, so YETI's premium pricing erodes and growth stalls in its largest market.",
+    "key_risk": "Brand fatigue and share loss in drinkware amid a promotional US consumer market.",
+    "catalyst_note": "Q4 2026 results and 2027 guidance (around February 2027); no other dated event.",
+    "sources": [
+      "https://finviz.com/news/421404/yeti-reports-third-quarter-2026-results",
+      "https://s22.q4cdn.com/322452763/files/content_files/YETI-3Q26-Earnings-Transcript.pdf",
+      "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm"
+    ]
+  },
+  {
+    "ticker": "GNTX",
+    "company": "Gentex Corporation",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 3,
+      "industry": 3,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 4,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Holds about 79% of the global auto-dimming mirror market (2025 10-K) with decades of vertically integrated electrochromic know-how and a long record of high returns on capital.",
+      "disruption": "Regulators in Japan, Europe, Korea and China now permit camera monitoring systems in place of mirrors, a slow but real substitution threat that Gentex is countering with Full Display Mirror and driver-monitoring systems.",
+      "industry": "Magna is a formidable competitor and OEMs push on price constantly, while Chinese suppliers and tariffs eroded Gentex's share in China in 2025.",
+      "demand": "Primary-market light vehicle production is expected to fall about 1% in 2027, but 2027 revenue guidance of $2.8-2.9B implies 6-9% content-driven growth from Full Display Mirror, driver monitoring and Alpine audio.",
+      "management": "Buybacks are steady (11.6M shares for $270M year to date), the company carries no meaningful debt, and acquisitions like VOXX ($148M) are small; the drag is repeated guidance trims tied to launch delays and cost pressures.",
+      "tail_risk": "Holds cash and investments of about $380M and no meaningful debt, but Toyota, VW and GM each exceed 10% of sales, and precious metal and memory costs (some DDR prices up 8-10x) are squeezing margins.",
+      "catalyst": "The Q4 2026 report (around late January 2027) should show whether the $10-15M of Q4 cost increases are recovered in 1H 2027 and whether the 2027 guide holds; the first dimmable visor launch is not until Q4 2027."
+    },
+    "bull_case": "Content per vehicle keeps rising (Full Display Mirror, $80-100M of in-cabin monitoring revenue in 2027, PCBA awards), cost recoveries arrive in 1H 2027 and gross margin rebuilds toward 35%, all on a debt-free balance sheet with ongoing buybacks.",
+    "bear_case": "Flat-to-down auto production, program losses (VW, China), OEM pricing pressure and slow camera substitution of mirrors cap growth, and diversification into lower-margin audio dilutes returns.",
+    "key_risk": "Margin squeeze from precious metal and electronics costs alongside weak light vehicle production.",
+    "catalyst_note": "Q4 2026 results and confirmation of 2027 guidance (around late January 2027).",
+    "sources": [
+      "https://finviz.com/news/407205/gentex-reports-third-quarter-2026-financial-results",
+      "https://www.marketbeat.com/instant-alerts/transcript-gentex-q3-earnings-call-highlights-2026-10-23/",
+      "https://www.sec.gov/Archives/edgar/data/355811/000035581126000010/gntx-20251231.htm"
+    ]
+  },
+  {
+    "ticker": "LOGI",
+    "company": "Logitech International S.A.",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 3,
+      "industry": 3,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 4,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Leads several peripheral categories through brand, retail reach and scale; pointing-device share rose about 320bps and keyboard share about 280bps last quarter, and ROIC is in the high teens.",
+      "disruption": "Global PC shipments fell about 20% in the quarter and tablet accessories dropped 32%; peripherals are not becoming obsolete, but device form factors shift and commoditization is a slow risk.",
+      "industry": "A crowded field (Apple, Microsoft, HP, Dell, Cisco, Sony, Bose, Razer, Corsair) with promotional holiday pricing, though Logitech's scale lets it gain share.",
+      "demand": "Sales rose 3% in Q2 FY27, the 11th straight growth quarter, helped by video collaboration (+12%) and gaming (+8%), but Q3 guides to -5% to flat in constant currency and the PC market is weak.",
+      "management": "CEO Hanneke Faber has held margin discipline (FY27 operating margin guided to the high end of 15-18%), finished a $1.6B buyback and launched a new $1.4B program, and returned $406M in the quarter.",
+      "tail_risk": "Holds $1.5B of cash with no meaningful debt and diversified retail customers; the risks are concentrated Asian manufacturing, tariffs, and a single-source chip supplier failure that cost $70-80M of Q3 sales.",
+      "catalyst": "The fiscal Q3 report (around late January 2027) should confirm the supplier issue is resolved by Q4 FY27; the reset to a 41-42% gross margin is the swing factor."
+    },
+    "bull_case": "Share gains in mice and keyboards continue despite a weak PC market, B2B video collaboration grows double digits on office refreshes, and strong cash flow funds a $1.4B buyback.",
+    "bear_case": "Rising freight and component costs and more promotions keep gross margin near 41-42% beyond the holiday quarter, while the shrinking PC base and tablet-accessory weakness cap growth.",
+    "key_risk": "Input cost inflation and supply-chain fragility in a mature, competitive peripherals market.",
+    "catalyst_note": "Q3 FY27 results (around late January 2027) confirming supplier recovery and the margin path.",
+    "sources": [
+      "https://finviz.com/news/409306/logitech-announces-q2-fiscal-year-2027-results",
+      "https://s25.q4cdn.com/933964201/files/content_files/Logitech-Q2-FY27-Earnings-Transcript-md.pdf",
+      "https://www.tikr.com/blog/logitech-sinks-11-on-weak-holiday-guidance-as-chip-supplier-incident-bites-fortunately-q3-carries-the-brunt",
+      "https://finimize.com/content/logi-asset-snapshot"
+    ]
   }
 ]
