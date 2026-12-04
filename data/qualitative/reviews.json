@@ -2131,5 +2131,175 @@
       "https://www.leadgen-economy.com/blog/q1-2026-lead-aggregator-scoreboard-lendingtree-quinstreet-everquote-mediaalpha/",
       "https://www.insurancebusinessmag.com/us/news/auto-motor/us-auto-insurance-shopping-cools-from-hot-to-warm-in-q1-2026-report-574981.aspx"
     ]
+  },
+  {
+    "ticker": "BKE",
+    "company": "Buckle Inc. (The)",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 3,
+      "industry": 2,
+      "demand": 2,
+      "management": 4,
+      "tail_risk": 4,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Service-heavy stores, exclusive BKE private label and tight inventory control produce unusually stable ~48% gross margins and high ROIC, but it is still a fashion retailer that has to keep picking the right trends.",
+      "disruption": "The model depends on malls and outlets, and Q3 FY26 online sales slipped 1.4%. Shifts in fit trends are already pressuring men's denim (down about 5%), though in-store selling has held up.",
+      "industry": "Teen and young-adult apparel is crowded with AEO, ANF, URBN, Levi's DTC and fast fashion. Buckle succeeds through execution, not market structure.",
+      "demand": "Q3 comps rose only 0.6% (2.5% year to date) as warm weather hurt denim. Category demand is GDP-like at best, and enclosed-mall traffic is in long-term decline.",
+      "management": "Long-tenured, founder-led team with no funded debt. It returns excess cash through regular and special dividends and keeps opening stores selectively, about 8 planned for 2027 after 14 this year.",
+      "tail_risk": "About $332M of cash and investments and no debt. The main exposures are ~$434M of operating lease liabilities, consumer cyclicality and a high payout that could be cut in a downturn.",
+      "catalyst": "The board has a pattern of declaring a special dividend in December ($3.00 in Dec 2025), and holiday sales and Q4 results follow, but there is no thesis-changing event."
+    },
+    "bull_case": "A debt-free, high-margin specialty retailer whose private label and service model have kept profits steady through mall decline, with women's and kids' momentum (+4% and +14% in Q3) and large special dividends.",
+    "bear_case": "Comps are stalling near flat, men's denim is shrinking and online is declining. A fashion miss or weaker teen spending would deleverage a fixed store base and put the special dividend at risk.",
+    "key_risk": "A fashion or trend miss, especially in denim, combined with falling mall traffic and weaker discretionary spending.",
+    "catalyst_note": "Likely December 2026 special and quarterly dividend declaration, followed by holiday sales and Q4 FY26 results in early 2027.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000885245/000088524526000041/bke20261120-8kexhibit.htm",
+      "https://nasdaq.com/articles/buckle-bke-q3-2026-earnings-call-transcript",
+      "https://www.businesswire.com/news/home/20251209414924/en/The-Buckle-Inc.-Announces-a-3.00-Per-Share-Special-Cash-Dividend-a-0.35-Per-Share-Quarterly-Dividend-and-the-Appointment-of-Ashley-L.-Andreas-as-Vice-President-of-Human-Resources",
+      "https://koalagains.com/stocks/NYSE/BKE"
+    ]
+  },
+  {
+    "ticker": "KTB",
+    "company": "Kontoor Brands Inc.",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 4,
+      "industry": 3,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 4
+    },
+    "reasons": {
+      "moat": "Wrangler is a heritage, high-share brand in value and western denim with sourcing scale, and Helly Hansen adds premium outdoor and workwear. Apparel brands still have only moderate pricing power.",
+      "disruption": "Basic denim, western and workwear are slow-changing categories that new technology is unlikely to replace. Wrangler is also expanding into female, non-denim and DTC.",
+      "industry": "Denim and outdoor are competitive (Levi's, private label, VF and Amer brands, Columbia), and the business relies heavily on large mass-merchant wholesale partners.",
+      "demand": "Q3 2026 continuing revenue grew about 3% (Wrangler +3%, Helly Hansen +3%), and full-year revenue guidance stays around $2.66-2.71B. Growth is modest and roughly GDP-like.",
+      "management": "Sold Lee to Authentic Brands for up to $1B ($750M upfront plus a $250M earnout), above some analyst expectations. Proceeds go to a $400M ASR and debt paydown, and the company targets about $1B of 2026 shareholder returns.",
+      "tail_risk": "Leverage from the Helly Hansen deal (about $1.1B gross debt at Q2) is falling toward its below-1.5x target. Section 301 tariffs of 10-12.5% and higher 2027 freight costs are live cost risks.",
+      "catalyst": "The $400M ASR started in November 2026, and guidance calls for FY2026 adjusted EPS of about $5.40 and FY2027 of at least $6.60. Q4 results and 2027 guidance come in early 2027."
+    },
+    "bull_case": "Now a simpler two-brand company, with Helly Hansen expected to grow double digits with margin expansion. Buybacks and deleveraging from Lee proceeds drive 20%+ EPS growth guidance for 2027.",
+    "bear_case": "Top-line growth is only low single digits, and EPS growth depends heavily on buybacks and margin. Tariffs, retailer inventory caution or a stumble in Helly Hansen's US expansion could cut the earnings path.",
+    "key_risk": "Tariff and freight cost inflation combined with heavy reliance on a few mass-market wholesale customers.",
+    "catalyst_note": "Execution of the $400M ASR through Q4 2026 and confirmation of the FY2027 adjusted EPS target of at least $6.60 at Q4 results in early 2027.",
+    "sources": [
+      "https://fashionunited.com/news/business/kontoor-brands-lifts-annual-profit-guidance-following-lee-sale-and-steady-third-quarter-gains/2026110575588",
+      "https://stockstory.org/us/stocks/nyse/ktb/news/earnings-call/ktb-q3-2026-deep-dive-lee-divestiture-sharpens-focus-on-wrangler-and-helly-hansen",
+      "https://www.retaildive.com/news/kontoor-sells-lee-jeans-authentic-brands-one-billion/820843/",
+      "https://www.kontoorbrands.com/news-media/press-release/241/kontoor-brands-reports-2026-second-quarter-results-and"
+    ]
+  },
+  {
+    "ticker": "CRUS",
+    "company": "Cirrus Logic Inc.",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 3,
+      "industry": 3,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 2,
+      "catalyst": 2
+    },
+    "reasons": {
+      "moat": "Deep co-design ties and low-power mixed-signal and audio IP give it repeat sockets in flagship smartphones and about 54% gross margins in Q2 FY27. Its strength depends on one customer's design decisions.",
+      "disruption": "The constant risk is that its largest customer takes chips in-house or switches suppliers. Diversification into PC codecs and amplifiers, wearables and industrial is real but still small.",
+      "industry": "Analog and mixed-signal audio and power chips are contested by large incumbents and customer in-house teams. Pricing is periodically renegotiated, and management referred to planned price reductions.",
+      "demand": "Q2 FY27 revenue of $559.5M was flat year over year, and December-quarter guidance of $510-570M is down about 7% year over year at the midpoint. PC volumes are hurt by memory shortages, and some analysts see 2027 iPhone units flat to down.",
+      "management": "Conservative balance sheet and steady buybacks ($125.5M in Q2, plus a new $500M authorization). It is making tuck-in M&A (INVENTVM), and it bid for Synaptics, then withdrew and disclosed the bid in October 2026.",
+      "tail_risk": "About $1.1B of cash and investments protects the balance sheet, but one customer was about 93% of Q2 revenue, so losing a single socket could sharply cut earnings.",
+      "catalyst": "There is no clear positive event: the December guide is soft, the GlobalFoundries wafer benefit is fading, the PC recovery has been pushed into 2027 or later, and wearable launches are only expected 'in the next few quarters'."
+    },
+    "bull_case": "A cash-rich, highly profitable chip designer with entrenched flagship-phone content. A $500M buyback and new PC, wearable and industrial wins could broaden the business as the PC market recovers.",
+    "bear_case": "Extreme dependence on one customer, flat revenue, falling gross margin guidance (51-53%) and a delayed PC ramp. Weaker iPhone volumes or lost content would hit directly.",
+    "key_risk": "Customer concentration of about 93% of revenue in one smartphone OEM that could cut units, pricing or content.",
+    "catalyst_note": "Q3 FY27 results in early 2027 and any confirmed next-generation design wins or PC recovery; timing and direction are unclear.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000772406/000077240626000053/shareholderletter.htm",
+      "https://finviz.com/news/416387/cirrus-logic-beats-on-a-pulled-forward-september-but-a-soft-december-guide-margin-step-down-and-worsening-pc-outlook-cap-the-upside",
+      "https://www.webull.com/news/15775529818760192",
+      "https://www.panabee.com/news/cirrus-logic-confirms-withdrawn-bid-for-synaptics"
+    ]
+  },
+  {
+    "ticker": "DVA",
+    "company": "DaVita Inc.",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 4,
+      "industry": 4,
+      "demand": 3,
+      "management": 3,
+      "tail_risk": 2,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "One of two scale US dialysis operators. Together with Fresenius it is alleged to hold about 80% of clinics and over 90% of revenue, giving it density, purchasing and payer-contracting advantages.",
+      "disruption": "Patients with kidney failure need dialysis, and no substitute exists at scale. GLP-1s, transplants and home modalities are slow-moving threats rather than imminent obsolescence.",
+      "industry": "A consolidated duopoly with high barriers. Medicare sets most rates, and the commercial mix that drives profits is under payer and political scrutiny.",
+      "demand": "Q3 2026 US treatments rose only 1.2% year over year (about 0.4% normalized non-acquired), with improving mortality aiding census. The CY2027 ESRD PPS final rule raises payments about 2.7%.",
+      "management": "Shrinks the share count aggressively with leverage (about $198M repurchased from Q3 through late October). Execution is mixed: the IKC operating income fell to $4M and a $62M China impairment was taken in Q3.",
+      "tail_risk": "About $10.3B of net debt at 3.38x leverage, reliance on commercial-payer pricing, and a pending private antitrust class action alleging price-fixing with Fresenius.",
+      "catalyst": "The CY2027 Medicare rate update takes effect in January 2027 and 2027 guidance is due with Q4 results. Management expects faster volume growth and lower binder costs in 2027, but no single decisive event."
+    },
+    "bull_case": "A cash-generative duopolist (FY2026 FCF guide of $1.0-1.25B, EPS guide raised at the low end to $14.30-15.20). Improving mortality and buybacks support steady per-share growth.",
+    "bear_case": "Volume growth is near zero and revenue per treatment is up only about 1%, with high leverage. Pressure on commercial rates, antitrust litigation or regulatory reform could quickly compress the profit pool.",
+    "key_risk": "Erosion of commercial-payer pricing, through policy changes, litigation or payer pushback, on a highly leveraged balance sheet.",
+    "catalyst_note": "2.7% CY2027 Medicare ESRD payment update effective January 2027, and 2027 guidance at Q4 2026 results (February 2027).",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000927066/000092706626000132/dva93026ex991.htm",
+      "https://quartr.com/events/davita-inc-dva-q3-2026_33rmeIlY",
+      "https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-end-stage-renal-disease-esrd-prospective-payment-system-final-rule-cms-1846-f",
+      "https://www.saverilawfirm.com/our-cases/dialysis-treatment-antitrust-litigation"
+    ]
+  },
+  {
+    "ticker": "HRMY",
+    "company": "Harmony Biosciences Holdings Inc.",
+    "review_date": "2026-12-04",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 2,
+      "industry": 3,
+      "demand": 3,
+      "management": 3,
+      "tail_risk": 2,
+      "catalyst": 5
+    },
+    "reasons": {
+      "moat": "WAKIX is the only non-scheduled narcolepsy drug and is nearing $1B in annual sales, with patent protection the company expects through March 2030. It is still a single product with a finite patent life.",
+      "disruption": "Takeda's orexin agonist Orzeyful was approved in 2026 for narcolepsy type 1, targeting the disease's root cause with $2-3B peak sales hopes. This directly threatens symptomatic drugs like WAKIX.",
+      "industry": "The sleep-disorder market is a branded oligopoly (oxybates, pitolisant, now orexin agonists) with rising competition from large pharma and generic filers.",
+      "demand": "Q3 2026 WAKIX revenue grew 12% to $268.9M with about 9,350 patients, and 2026 guidance is $1.0-1.04B. Growth is solid now but faces a new competitor entering.",
+      "management": "Has settled with 6 of 7 ANDA filers and is building lifecycle products (pitolisant GR and HD) and a pipeline (BP-205, EPX-100). Q3 EPS missed consensus on milestone and royalty costs.",
+      "tail_risk": "Over $1.05B of cash and investments offsets some risk, but almost all revenue is one drug, and unresolved litigation with AET and Sandoz could allow earlier generics if rulings go badly.",
+      "catalyst": "Several dated binary events: the preliminary injunction hearing on Jan 26, 2027 with a ruling around the February 2027 30-month stay expiry, BP-205 Phase 1b data in Q1 2027, and the pitolisant GR PDUFA on Apr 1, 2027."
+    },
+    "bull_case": "A cash-rich company with a $1B franchise. Wins in the patent cases plus pitolisant GR approval in 2027 could protect WAKIX revenue into the 2030s while the pipeline, including the BP-205 orexin agonist, matures.",
+    "bear_case": "An adverse patent ruling in early 2027 could open the door to an at-risk generic, while Orzeyful and other orexin agonists could take narcolepsy share, leaving a single-asset company with shrinking revenue.",
+    "key_risk": "Generic entry for WAKIX via the AET/Sandoz litigation, combined with orexin agonist competition, against near-total single-product concentration.",
+    "catalyst_note": "Patent preliminary injunction hearing (Jan 26, 2027) and ruling around February 2027, BP-205 Phase 1b data in Q1 2027, and pitolisant GR PDUFA on April 1, 2027.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001802665/000110465926122377/hrmy-ex99d1.htm",
+      "https://zacks.com/stock/news/3024802/hrmy-q3-earnings-miss-estimates-on-higher-costs-despite-wakix-growth",
+      "https://www.fiercepharma.com/pharma/takeda-gains-fda-nod-first-class-narcolepsy-treatment-orzeyful",
+      "https://www.panabee.com/news/harmony-biosciences-earnings-q3-2026"
+    ]
   }
 ]
