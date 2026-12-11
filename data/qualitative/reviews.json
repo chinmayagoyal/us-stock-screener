@@ -2469,5 +2469,180 @@
       "https://www.benzinga.com/node/62848727",
       "https://www.idc.com/?p=120278"
     ]
+  },
+  {
+    "ticker": "CAH",
+    "company": "Cardinal Health Inc.",
+    "review_date": "2026-12-11",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 4,
+      "industry": 4,
+      "demand": 4,
+      "management": 3,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "As one of three national drug wholesalers, Cardinal has scale and logistics that are hard to copy, but its pricing power is thin: the Pharmaceutical segment earned about a 1.25% margin in Q1 FY27, and big contracts get re-bid on price.",
+      "disruption": "Physical drug distribution is hard to replace, but manufacturer list-price cuts, 340B changes, IRA price negotiation (Part B from 2028) and biosimilars are slowly eating into the revenue base wholesalers earn on.",
+      "industry": "The Big Three are expected to distribute about $933B of drugs in 2026 and behave rationally with low leverage, but buyers are also concentrated: five customers make up more than 40% of US distribution revenue.",
+      "demand": "Q1 FY27 revenue rose 5% to $67.5B after 14% growth in FY26, and non-GAAP EPS rose 28%; specialty drugs, the MSO build-out and at-Home lift the Other segment (+16% profit), though GLP-1 growth is slowing.",
+      "management": "Under Jason Hollar the turnaround has gone well, with FY27 EPS guidance raised to $12.80-13.00 and a $500M buyback finished, but about $5B+ of MSO deals in 2025-26 carry integration risk, and Navista already took a $184M goodwill impairment.",
+      "tail_risk": "About $8.8B of debt against $5.3B of cash, a shareholders' deficit, about $4.2B of opioid settlements payable through 2038, DOJ kickback and false-claims probes, and CVS at 28% of revenue, though the CVS contract is now locked to 2032.",
+      "catalyst": "The AdaptHealth diabetes deal is expected to close in fiscal Q3 (Jan-Mar 2027) and Q2 results come around early February 2027; these are steady checkpoints, not a discrete re-rating event."
+    },
+    "bull_case": "Specialty distribution and the gastroenterology, urology and oncology MSO platforms keep compounding profit in the mid-teens, the CVS renewal through 2032 removes the biggest customer risk, and strong free cash flow funds buybacks toward the 12-14% long-term EPS growth target.",
+    "bear_case": "Drug-pricing reform, 340B and biosimilars shrink distribution economics, while the expensive MSO acquisitions underdeliver and lead to more impairments, on a balance sheet already burdened by opioid payments and negative equity.",
+    "key_risk": "Customer concentration (CVS 28%, top five 43% of revenue) combined with policy-driven pressure on branded drug pricing and wholesaler margins.",
+    "catalyst_note": "Q2 FY27 results around early February 2027 and the AdaptHealth Diabetes Health closing in fiscal Q3 will test the raised $12.80-13.00 EPS guide.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000721371/000072137126000042/a27q1_x093026xex991xnewsre.htm",
+      "https://s201.q4cdn.com/566741227/files/doc_financials/2026/q4/10-K.pdf",
+      "https://finviz.com/news/397512/cardinal-health-enters-into-binding-letter-of-intent-to-extend-pharmaceutical-distribution-agreements-with-cvs-health",
+      "https://drugchannels.net/2026/10/10-crucial-trends-facing-us-drug.html",
+      "https://www.fiercehealthcare.com/finance/cardinal-health-buy-strive-medical-adapthealths-diabetes-health-business-360m"
+    ]
+  },
+  {
+    "ticker": "BBY",
+    "company": "Best Buy Co. Inc.",
+    "review_date": "2026-12-11",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 2,
+      "disruption": 3,
+      "industry": 2,
+      "demand": 3,
+      "management": 3,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Best Buy is the largest US specialty electronics chain, with about 1,068 stores, a services and membership layer, and showroom value to vendors; but it sells easily price-compared branded goods, so the full-year adjusted operating margin is only about 4.5%.",
+      "disruption": "E-commerce and vendors selling direct (Apple, carriers) are a real but slow-moving threat; Best Buy is responding with online sales up 10.8% in Q3, a US marketplace and retail media, and digital is now about a third of domestic revenue.",
+      "industry": "Best Buy competes with Amazon, Walmart, Costco, Target and the brands themselves in a price-transparent category, so pricing pressure is structural even though specialty rivals have mostly exited.",
+      "demand": "Q3 FY27 revenue rose 5.8% to $10.24B with comps up 6.1%, a five-year high, but replacement cycles drive the growth and computing gains came from roughly 25% higher prices on falling units; after declines from $46.3B (FY23), it is GDP-like over the cycle.",
+      "management": "Insider Jason Bonfig took over as CEO at the end of October 2026 after Corie Barry stepped down; he built the marketplace and ads businesses. The company steadily returns cash ($606M of dividends year to date, about $300M of buybacks planned for FY27), but Best Buy Health impairments hurt the record.",
+      "tail_risk": "Cash of $1.99B against $1.16B of debt is a modest net cash position, but there are large store lease obligations, five vendors (Apple, Samsung, HP, LG, Sony) supply about 55% of purchases, and tariff and China-sourcing exposure is high.",
+      "catalyst": "Guidance is already raised (FY27 revenue $43.0-43.3B, adjusted EPS $6.90-7.05); Q4 results around late February or early March 2027 and the new CEO's strategy are the next checkpoints, with no discrete event."
+    },
+    "bull_case": "A multi-year upgrade cycle in PCs, TVs and AI devices, plus higher-margin marketplace and advertising revenue, lifts comps and pushes operating margin above 4.5% while buybacks and a $0.96 quarterly dividend return cash.",
+    "bear_case": "Q3 strength was flattered by price-driven computing sales and $41M of one-time tariff refunds; once these fade, price competition from Amazon, Walmart and direct-selling vendors squeezes thin margins again.",
+    "key_risk": "Price competition and vendor concentration in a cyclical, tariff-exposed category leave little room on a roughly 4.5% operating margin.",
+    "catalyst_note": "Q4 FY27 results around late February or early March 2027 will test the 2.0-4.0% Q4 comp guide and the first full-year targets under new CEO Bonfig.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000764478/000076447826000045/bby-fy27q3xexx99.htm",
+      "https://www.boardroomalpha.com/sec/bby-10-k-2026-03-18-0000764478-26-000009",
+      "https://stockstory.org/us/stocks/nyse/bby/news/earnings-call/best-buy-q3-cy2026-deep-dive-broad-based-category-growth-and-digital-momentum-drive-guidance-raise",
+      "https://ca.marketscreener.com/news/best-buy-co-inc-after-the-reset-what-still-works--ce7e5bdddd8bf127",
+      "https://www.mprnews.org/story/2026/04/22/best-buy-ceo-jason-bonfig-corie-barry"
+    ]
+  },
+  {
+    "ticker": "MTH",
+    "company": "Meritage Homes Corporation",
+    "review_date": "2026-12-11",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 2,
+      "disruption": 4,
+      "industry": 2,
+      "demand": 2,
+      "management": 3,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "An all-spec, entry-level and first move-up model with a 60-day closing-ready promise gives some scale and speed benefits, but pricing power is thin: gross margin fell from 24.9% in 2024 to 19.7% in 2025 and 17.4% in Q3 2026.",
+      "disruption": "New homes are not being made obsolete by technology; the real substitutes are resale homes and rentals, which matter through the cycle rather than as a structural threat.",
+      "industry": "Builders compete in each local market with national, regional and local rivals plus resale. In November 46% of builders cut prices and 68% offered incentives; consolidation such as Dream Finders buying Beazer is only slowly changing the structure.",
+      "demand": "Q3 2026 orders fell 15% and monthly sales per community fell 21% to 3.0. NAHB builder sentiment hit 25 in November, its lowest since 2012, so the long-run housing shortage is not yet showing up as demand.",
+      "management": "CEO Phillippe Lord and executive chairman Steven Hilton chose to protect margin over sales pace and cut land spend about 40%. But the company missed Q3 revenue by about 10%, gave no Q4 or full-year guidance, and slowed buybacks to $55M in Q3, below its plan of $100M per quarter.",
+      "tail_risk": "The balance sheet is investment grade: $677.5M cash, an undrawn revolver and 18.9% net debt to capital. But about 55,900 owned lots and an all-spec inventory leave the company exposed to impairments and margin pressure if prices keep falling.",
+      "catalyst": "Q4 2026 results come on January 27, 2027 (call January 28) and should bring 2027 guidance after guidance was pulled in October. The date is fixed, but whether the news is good or bad is unclear."
+    },
+    "bull_case": "If mortgage rates ease, Meritage's quick-close spec homes and conservative balance sheet let it regain pace quickly, with margins moving back toward its 22.5-23.5% normalized target while buybacks shrink the share count.",
+    "bear_case": "The affordability squeeze lasts into 2027: incentives keep eating gross margin, which is already below 18%, closings keep falling, and a large owned-lot position forces impairments.",
+    "key_risk": "Mortgage rates staying near 7%, with rivals cutting prices, forcing deeper incentives and land write-downs at a 100% spec builder.",
+    "catalyst_note": "Q4 2026 results and the first 2027 outlook on January 27-28, 2027.",
+    "sources": [
+      "https://finviz.com/news/410686/meritage-homes-reports-third-quarter-2026-results",
+      "https://quartr.com/events/meritage-homes-corporation-mth-q3-2026_33c03CCU",
+      "https://www.boardroomalpha.com/sec/mth-10-k-2026-02-13-0000833079-26-000010",
+      "https://kpmg.com/us/en/articles/2026/october-2026-new-home-sales.html",
+      "https://nationalmortgageprofessional.com/news/builder-margin-pressure-could-reshape-mortgage-competition-2027"
+    ]
+  },
+  {
+    "ticker": "CLS",
+    "company": "Celestica Inc.",
+    "review_date": "2026-12-11",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 3,
+      "industry": 2,
+      "demand": 4,
+      "management": 3,
+      "tail_risk": 2,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Its own HPS designs for hyperscale switches and AI racks, plus deep engineering ties with cloud customers, earn about 42% ROIC today, but this is still contract manufacturing at an 8.5% adjusted operating margin, and the high returns are recent rather than a decade long.",
+      "disruption": "The AI build-out helps it directly, with compute and storage revenue up 242% in Q3 2026, but customers can in-source work or shift programs to Taiwanese ODMs such as Quanta and Wiwynn.",
+      "industry": "Celestica's own filing describes aggressive pricing and a long list of rivals: EMS firms (Foxconn, Jabil, Flex, Sanmina), ODMs (Quanta, Wiwynn, Accton), and branded OEMs such as Arista and Cisco.",
+      "demand": "Q3 2026 revenue rose 83% to $5.83B, 2026 guidance was raised to $21.0B and the initial 2027 outlook is $40B, but almost all of it rests on hyperscaler and AI-lab capex, which is cyclical.",
+      "management": "Rob Mionis's team has beaten the top of its guidance quarter after quarter, but it raised $3.45B in equity in August 2026 (11.1M new shares), cut the 2026 FCF outlook to $460M from $600M and moved CFO Mandeep Chawla to a new role on Oct 1.",
+      "tail_risk": "Cash of about $3.96B against $0.82B of debt gives a net cash cushion, but one customer was 32% of 2025 revenue, the top 10 were 79%, three CCS customers drove about two-thirds of Q3 revenue, and inventory doubled to $4.51B.",
+      "catalyst": "Q4 2026 results, expected around late January 2027, will test the $6.275-6.575B guide and early progress toward the 2027 target; there is no other discrete event."
+    },
+    "bull_case": "AI networking and compute programs, including a system it is ramping for OpenAI, carry revenue to about $40B and adjusted EPS to $21.50 in 2027 while adjusted operating margin edges up to 9%.",
+    "bear_case": "A pause in hyperscaler or AI-lab spending, or one large customer moving a program in-house or to an ODM, leaves Celestica with $4.5B of inventory and $1.5-2B of planned capex just as its thin margins come under pressure.",
+    "key_risk": "Heavy reliance on a few hyperscale customers (one was 32% of 2025 revenue) whose AI capex is cyclical and who can re-source work.",
+    "catalyst_note": "Q4 2026 results around late January 2027 against guidance of $6.275-6.575B revenue and $3.37-3.57 adjusted EPS, plus the first read on the $40B 2027 outlook.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001030894/000103089426000049/cls-20260930prcondensedfs.htm",
+      "https://www.boardroomalpha.com/sec/cls-10-k-2026-02-27-0001030894-26-000011",
+      "https://finviz.com/news/391213/celestica-announces-new-leadership-structure-to-support-unprecedented-growth",
+      "https://finimize.com/content/cls-asset-snapshot",
+      "https://www.trefis.com/stock/cls/articles/631841/what-just-happened-to-celestica-stock-2/2026-12-07"
+    ]
+  },
+  {
+    "ticker": "IESC",
+    "company": "IES Holdings Inc.",
+    "review_date": "2026-12-11",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 4,
+      "industry": 3,
+      "demand": 4,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Contracting is a project-by-project business with little lock-in, but scale, bonding capacity, skilled crews and prefab/custom-engineered gear for data centers matter; FY2026 operating margin rose to about 13.5% and Infrastructure Solutions earned about 23.5%.",
+      "disruption": "Wiring, structured cabling, power gear and now structural steel for physical buildings are hard to substitute, and the AI data center buildout is a direct tailwind rather than a threat.",
+      "industry": "Electrical and specialty contracting is still fragmented with many regional private firms, but data center work is concentrating among larger contractors with labor, bonding and balance sheets, and tight craft labor is supporting pricing.",
+      "demand": "Q4 FY2026 revenue rose 55% to $1.39B and backlog roughly doubled to $4.96B before DBM's $2.6B, driven by data centers; Residential (27% of sales) fell 7% on weak housing, and a data center capex slowdown would hit three of four segments.",
+      "management": "Tontine-controlled (about 52%) with a long record of profitable bolt-on deals and opportunistic buybacks (new $350M authorization in Nov 2026); the roughly $650-685M DBM Global deal is its largest bet yet, and the 10-K admits some past acquisitions underperformed.",
+      "tail_risk": "Ended FY2026 debt-free with $444M of cash and securities, but DBM was funded partly with $525M of borrowing ($400M still out by Nov 19), and fixed-price contracts plus heavy data center exposure add risk; no customer exceeded 10% of revenue.",
+      "catalyst": "Q1 FY2027 results around early February 2027 will be the first quarter with DBM Global consolidated and will test the backlog conversion story; no formal numeric guidance is given."
+    },
+    "bull_case": "Data center demand keeps Communications, C&I and Infrastructure Solutions growing strongly through FY2027, DBM adds a national structural-steel platform with $2.6B of backlog, and buybacks plus quick deleveraging compound per-share earnings.",
+    "bear_case": "AI data center spending pauses just as IES has levered up for DBM, while Residential stays weak and fixed-price project overruns or integration problems erode the record FY2026 margins.",
+    "key_risk": "Concentrated exposure to the data center construction cycle, now amplified by acquisition debt and a large structural steel business (about $1.3B of revenue) to integrate.",
+    "catalyst_note": "Q1 FY2027 results expected around early February 2027 will show the first DBM contribution and whether the $4.96B backlog converts at FY2026 margins.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001048268/000104826826000176/q42026pressrelease-septemb.htm",
+      "https://www.sec.gov/Archives/edgar/data/0001048268/000104826826000175/iesc-20260930.htm",
+      "https://www.sec.gov/Archives/edgar/data/0001048268/000149315226036976/ex99-1.htm",
+      "https://www.bisnow.com/news/national/data-center-development/-winner-take-all-data-center-gold-rush-reshaping-construction-squeezing-out-smaller-firms",
+      "https://www.benzinga.com/node/63495188"
+    ]
   }
 ]
