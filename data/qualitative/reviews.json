@@ -2818,5 +2818,179 @@
       "https://www.stocktitan.net/sec-filings/PAY/10-k-paymentus-holdings-inc-files-annual-report-a5582987b82b.html",
       "https://finviz.com/news/413596/paymentus-named-the-best-in-class-billing-and-payments-solution-provider-in-datos-insights-market-report"
     ]
+  },
+  {
+    "ticker": "VRT",
+    "company": "Vertiv Holdings LLC",
+    "review_date": "2026-12-11",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 4,
+      "industry": 3,
+      "demand": 4,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "A full line of power, thermal and service products, plus a large installed base and service network, supports a 25.2% adjusted operating margin in Q3 2026. That margin is recent, though, and Schneider, Eaton and Huawei offer similar portfolios, so the edge is real but contestable.",
+      "disruption": "The shift to liquid cooling, higher rack densities and higher-voltage power helps Vertiv rather than threatens it. The main risk is chip-vendor reference designs and new cooling specialists commoditizing parts of the stack.",
+      "industry": "Critical digital infrastructure is led by a few large players (Schneider, Eaton, Vertiv, Huawei) with a long tail including Delta, Stulz and Johnson Controls. Pricing is firm while demand exceeds supply, but the 10-K flags price-based competition and rivals are adding capacity.",
+      "demand": "Q3 2026 sales rose 61% (55% organic) to $4.31B, organic orders more than doubled, and year-end 2025 backlog was $15B. FY26 guidance is $14.45-14.85B, but nearly all of this depends on AI data center capex, which is cyclical.",
+      "management": "Vertiv has raised guidance repeatedly and expanded margins (FY26 adjusted EPS guide is $7.10-7.20; Q3 adjusted free cash flow rose 50% to $652M). M&A is getting bigger: UIG cost $1.45B upfront, about 13x 2027 EBITDA, plus up to $1.15B in earnouts.",
+      "tail_risk": "At Q3 Vertiv had about $3.7B of cash and short-term investments against about $2.9B of debt, a net cash position, before paying for UIG in Q4. Americas sales are about 70% of the total and tied to a few hyperscale and neocloud buyers, so a capex pause would hit hard from today's cyclical peak.",
+      "catalyst": "FY26 guidance is already raised. Q4 2026 results and the first 2027 outlook (management expects above-market organic growth) should come around February 2027, but no discrete event is scheduled."
+    },
+    "bull_case": "AI densification keeps Vertiv's power, liquid cooling and now behind-the-meter power (UIG) in short supply. Orders that doubled in Q3 turn into several more years of above-market growth and adjusted operating margins above 25%.",
+    "bear_case": "Hyperscaler and neocloud capex peaks or pauses just as Schneider, Eaton and new liquid cooling entrants add capacity. Backlog conversion would slow, pricing would weaken, and recent acquisitions (UIG and its earnout) would look expensive.",
+    "key_risk": "A slowdown in AI data center spending, worsened by concentration in a few large Americas customers and record-high margins.",
+    "catalyst_note": "Q4 2026 results and the 2027 guidance, expected around February 2027, plus early evidence on how UIG performs against its EBITDA earnout targets.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001674101/000162828026067707/q32026exhibit991vrt10282026.htm",
+      "https://www.sec.gov/Archives/edgar/data/0001674101/000162828026067393/exhibit991vrt-q42026102720.htm",
+      "https://www.autobound.ai/companies/vertiv/10-k",
+      "https://www.zacks.com/stock/news/2993955/eaton-vs-vertiv-which-data-center-power-stock-has-an-edge",
+      "https://www.nasdaq.com/articles/vertivs-15-billion-backlog-loudest-ai-signal-2026"
+    ]
+  },
+  {
+    "ticker": "SN",
+    "company": "SharkNinja Inc.",
+    "review_date": "2026-12-11",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 3,
+      "industry": 2,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Shark is the top US floorcare brand and Ninja the best-selling small kitchen appliance brand, and a fast launch and marketing machine supports about 23% adjusted EBITDA margins, but appliance features are easy to copy and buyers face no switching costs.",
+      "disruption": "Countertop and floorcare appliances are not becoming obsolete, but low-cost Asian brands and fast copycats can erode pricing in any category where SharkNinja's launch cadence slows.",
+      "industry": "Small appliances are crowded, with Dyson, Hoover, Bissell, Breville, De'Longhi, Cuisinart and others, low entry barriers and heavy promotion through a few powerful retailers.",
+      "demand": "The underlying appliance market grows roughly with consumer spending; SharkNinja's 21.2% Q3 growth (14th straight double-digit quarter) comes mostly from taking share and entering new subcategories such as water filtration.",
+      "management": "CEO Mark Barrocas's team has raised guidance repeatedly (FY2026 now 18-19% sales growth, adjusted EPS $6.65-6.75) and bought back $170M of stock year to date, though related-party ties to former parent JS Global remain.",
+      "tail_risk": "Debt is modest (about $709M against $488M cash), but Amazon, Costco and Walmart took 45.7% of 2025 sales, sourcing is mainly China-based and tariff-exposed, and inventory is up 42.5% since year-end.",
+      "catalyst": "The S&P 500 addition on Dec 2 has already happened; Q4 results and the first 2027 outlook around February 2027 are the next checkpoint, with no discrete event beyond that."
+    },
+    "bull_case": "The new-category engine (water filtration, beauty, two more subcategories in 2027) and the shift to direct international markets keep growth in the high teens, while EBITDA grows faster than sales as management targets.",
+    "bear_case": "Growth driven by hit products and heavy marketing fades as rivals copy features, and the one-off boost from IEEPA tariff refunds disappears, exposing pressure on underlying gross margin at a premium valuation.",
+    "key_risk": "Dependence on three retailers for nearly half of sales and on Asian, mostly Chinese, manufacturing that is exposed to US tariff policy.",
+    "catalyst_note": "Q4 2026 results and 2027 guidance around February 2027 will show whether growth and margin expansion continue without tariff-refund help.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm",
+      "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/sharkninja-20251231.htm",
+      "https://nasdaq.com/articles/sharkninja-q3-earnings-call-highlights",
+      "https://www.bostonglobe.com/2026/11/27/business/needham-based-sharkninja-joins-ranks-sp-500/",
+      "https://finimize.com/content/sn-asset-snapshot"
+    ]
+  },
+  {
+    "ticker": "CLMB",
+    "company": "Climb Global Solutions Inc.",
+    "review_date": "2026-12-11",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 2,
+      "disruption": 3,
+      "industry": 3,
+      "demand": 4,
+      "management": 3,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Niche distributor for emerging security and cloud software vendors with strong vendor ties, but vendor agreements are cancellable on short notice and gross profit is only about 4.7% of billings ($33.0M on $706.4M in Q3 2026).",
+      "disruption": "Vendors selling direct and cloud marketplaces could bypass two-tier distribution; Climb is responding with its interworks.cloud MSP marketplace and a proprietary cloud marketplace due in Q1 2027, so the threat is real but slow.",
+      "industry": "Broadline distribution is dominated by much larger TD Synnex, Ingram Micro and Arrow, and the 10-K flags thin margins from price competition; Climb competes on focus and service rather than scale.",
+      "demand": "Q3 2026 gross billings rose 40% to $706.4M and net sales 37% to $220.3M, mostly organic, with 19 of the top 20 vendors growing sequentially on cybersecurity and cloud spend; management warned repeating that pace will be hard.",
+      "management": "CEO Dale Foster's team has delivered record results and small accretive tuck-ins (interworks.cloud, NeoVAD for about $18M) without debt, but it gives no numeric guidance and suspended the $0.68 annual dividend from Q1 2026.",
+      "tail_risk": "No debt and $66.9M of cash at September 30, 2026 (partly working-capital timing), but two reseller customers were 24% and 13% of 2025 net sales and the top five were 55%.",
+      "catalyst": "Q4 2026 results due around early 2027 and the planned Q1 2027 cloud marketplace launch are the next checkpoints, with NeoVAD integration in France; nothing discrete is likely to re-rate the business."
+    },
+    "bull_case": "Climb keeps winning share as the go-to distributor for fast-growing challenger security vendors like Fortinet and Darktrace, while European bolt-ons and marketplace tools add growth and SG&A leverage pushes the effective margin above the low-40% range.",
+    "bear_case": "Q3's surge partly reflects vendors pulling renewals forward and lower-margin billings mix, so growth slows sharply while heavy customer concentration and cancellable vendor contracts leave a thin-margin middleman exposed.",
+    "key_risk": "Loss of a major reseller customer (top two were 37% of 2025 net sales) or a key vendor moving business direct or to a larger distributor.",
+    "catalyst_note": "Q4 2026 results in early 2027 will show whether billings growth holds after Q3's 40% jump, alongside the Q1 2027 cloud marketplace rollout.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000945983/000143774926033785/ex_996726.htm",
+      "https://www.boardroomalpha.com/sec/clmb-10-k-2026-02-27-0001437749-26-006072",
+      "https://finviz.com/news/411726/climb-global-solutions-beats-as-growth-inflects-sharply-higher-but-billings-driven-mix-dilutes-gross-margin",
+      "https://finviz.com/news/406376/climb-global-solutions-acquires-neovad-building-greater-scale-in-france",
+      "https://www.channelinsider.com/channel-business/climb-global-solutions-q3-2026-revenue-growth/"
+    ]
+  },
+  {
+    "ticker": "LMAT",
+    "company": "LeMaitre Vascular Inc.",
+    "review_date": "2026-12-11",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 4,
+      "industry": 4,
+      "demand": 3,
+      "management": 3,
+      "tail_risk": 4,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "LeMaitre leads in small open-surgery vascular niches, which it defines as under $400M a year each, and as large rivals lose interest it can keep raising prices; Q3 2026 growth included 7 points of price, gross margin was 71.7% and operating margin was about 26%.",
+      "disruption": "Biologics such as Artegraft (the only PMA product), RestoreFlow allografts and patches made 53% of 2025 sales and are hard to copy, but the 10-K flags the long shift from open surgery to endovascular procedures as a structural threat.",
+      "industry": "Each niche is small and has few serious players; the 10-K names Gore, BD, Getinge, Artivion, LifeNet and others as rivals, some with lower costs in polyester and ePTFE grafts, but steady price increases show pricing is rational.",
+      "demand": "Q3 organic sales rose 12% and FY26 guidance calls for about 11%, but only about 5 points of Q3 growth came from units; the rest came from price in a surgical market growing at a mid-single-digit rate.",
+      "management": "Founder-CEO George LeMaitre has a long record of small tuck-in deals, such as the $19.2M B. Braun graft assets bought in October 2026, and pays a growing dividend, but FY26 EPS guidance has been cut from $3.00 to $2.80 as opex rose 18% (adjusted), and President Dave Roberts leaves at year-end.",
+      "tail_risk": "About $390M of cash and securities against $169M of 2.5% convertible notes due 2030, and no customer above 2% of sales; the risks are an open FDA warning letter (August 2025) at the North Brunswick tissue facility and sole-source tissue suppliers.",
+      "catalyst": "Q4 results and 2027 guidance should arrive around late February 2027; FDA reinspection and closure of the warning letter could help, but no date has been set."
+    },
+    "bull_case": "Price increases, a larger sales force (171 reps, up 13%) and Artegraft's international rollout to 60 countries keep organic growth near 11-12%, while the B. Braun assets and future tuck-ins add sales in niches with little competition.",
+    "bear_case": "Opex growth keeps running ahead of sales, so profit guidance keeps getting cut; the FDA issue at North Brunswick lingers and caps RestoreFlow cardiac capacity, and endovascular procedures slowly shrink the open-surgery base.",
+    "key_risk": "Regulatory or quality trouble at the tissue-processing facility under the 2025 FDA warning letter, which could disrupt the fast-growing RestoreFlow allograft business.",
+    "catalyst_note": "Q4 2026 results with 2027 guidance around late February 2027 will show whether margin discipline returns; timing of the FDA reinspection is unknown.",
+    "sources": [
+      "https://finviz.com/news/415876/lemaitre-q3-2026-financial-results",
+      "https://finviz.com/news/416481/lemaitre-vascular-misses-on-eps-and-cuts-profit-guidance-again-even-as-organic-growth-accelerates-to-12",
+      "https://www.sec.gov/Archives/edgar/data/1158895/000119312526073360/ck0001158895-20251231.htm",
+      "https://stockstory.org/us/stocks/nasdaq/lmat/news/earnings-call/lmat-q3-2026-deep-dive-organic-growth-and-recent-acquisition-offset-cautious-outlook",
+      "https://www.sec.gov/Archives/edgar/data/1158895/000110465924129159/tm2430433d3_ex99-1.htm"
+    ]
+  },
+  {
+    "ticker": "MTSI",
+    "company": "MACOM Technology Solutions Holdings Inc.",
+    "review_date": "2026-12-11",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 3,
+      "industry": 3,
+      "demand": 4,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Specialist analog, RF and compound-semiconductor know-how, four owned wafer fabs (including trusted defense fabs) and long defense design cycles support about 59.5% adjusted gross margin in FY26, but the high-return record is short, since MACOM was restructuring only a few years ago.",
+      "disruption": "Linear optics and faster 1.6T/3.2T links favor MACOM's high-speed analog parts, but co-packaged optics built with integrated CMOS could absorb discrete drivers and TIAs over time.",
+      "industry": "The 10-K names a crowded field (Broadcom, Marvell, ADI, Semtech, Credo, MaxLinear, Microchip, NXP, Skyworks, Sumitomo) and flags rising competition from Chinese suppliers; niches are defensible, but the market is not consolidated.",
+      "demand": "FY26 revenue rose 37.3% to $1.33B and Q4 rose 62.7% to $424.8M; data center grew about 74% and industrial and defense 27.8%, though telecom is flat and AI optics spending is cyclical.",
+      "management": "CEO Stephen Daly's team turned the business around and keeps beating and raising (Q1 FY27 guide of $450-460M was above consensus), but there are no buybacks and convertible notes are being settled partly in shares.",
+      "tail_risk": "About $914M of cash and investments against $340.7M of convertible debt, now classified as current, leaves net cash, but 37.7% of sales ship to China (export-control exposure) and two distributors account for 20.3% and 14.3% of revenue.",
+      "catalyst": "Q1 FY27 results due around late January 2027 will test the guide and the roughly 80% data center growth base case, and management expects a CHIPS Act agreement within one to two quarters, though its timing is not fixed."
+    },
+    "bull_case": "Data center analog content per AI optical link keeps rising through 1.6T and 3.2T while defense budgets lift industrial and defense, letting MACOM approach its framed roughly $2B of FY27 revenue with expanding margins.",
+    "bear_case": "AI optics orders digest just as capex rises to $100-110M, co-packaged optics with integrated CMOS takes share from discrete analog parts, and China export restrictions hit a large share of shipments.",
+    "key_risk": "A slowdown in hyperscaler AI optics spending, made worse by 37.7% China-bound sales, export-control rules and concentration in two large distributors.",
+    "catalyst_note": "Q1 FY27 results (around late January 2027) against the $450-460M guide, plus a CHIPS Act funding agreement that management expects within one to two quarters.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001493594/000149359426000041/ex99_1earningsreleaseq4fy26.htm",
+      "https://www.sec.gov/Archives/edgar/data/0001493594/000149359426000044/mtsi-20261002.htm",
+      "https://finviz.com/news/417343/macom-delivers-an-accelerating-beat-and-raise-as-data-center-surges-but-a-steep-pre-report-sell-off-shows-the-market-is-weighing-capex-and-order-cadence",
+      "https://stockstory.org/us/stocks/nasdaq/mtsi/news/earnings-call/mtsi-q3-cy2026-deep-dive-robust-growth-met-by-market-skepticism-amid-supply-chain-and-end-market-shifts"
+    ]
   }
 ]
