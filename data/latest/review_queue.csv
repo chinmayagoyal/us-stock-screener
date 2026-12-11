@@ -1,21 +1,5 @@
 ticker,company,list,reason,priority_score
-CAH,Cardinal Health Inc.,Both,never reviewed,192.83065512978987
-BBY,Best Buy Co. Inc.,Both,never reviewed,192.7070457354759
-MTH,Meritage Homes Corporation,Long-term value,never reviewed,90.3584672435105
-CLS,Celestica Inc.,Compounder,never reviewed,88.13559322033898
-IESC,IES Holdings Inc.,Compounder,never reviewed,86.4406779661017
-TOST,Toast Inc.,Compounder,never reviewed,83.05084745762711
-NBIX,Neurocrine Biosciences Inc.,Compounder,never reviewed,81.35593220338984
-PTRN,Pattern Group Inc. Series A,Compounder,never reviewed,79.66101694915254
-PODD,Insulet Corporation,Compounder,never reviewed,77.96610169491525
-PAY,Paymentus Holdings Inc.,Compounder,never reviewed,76.27118644067797
-VRT,Vertiv Holdings LLC,Compounder,never reviewed,74.57627118644068
-SN,SharkNinja Inc.,Compounder,never reviewed,72.88135593220339
-CLMB,Climb Global Solutions Inc.,Compounder,never reviewed,71.1864406779661
-LMAT,LeMaitre Vascular Inc.,Compounder,never reviewed,69.49152542372882
-MTSI,MACOM Technology Solutions Holdings Inc.,Compounder,never reviewed,67.79661016949152
-EME,EMCOR Group Inc.,Compounder,never reviewed,66.10169491525424
-MEDP,Medpace Holdings Inc.,Compounder,never reviewed,63.559322033898304
-HEI,Heico Corporation,Compounder,never reviewed,63.559322033898304
-BE,Bloom Energy Corporation,Compounder,never reviewed,61.016949152542374
-MELI,MercadoLibre Inc.,Compounder,never reviewed,59.32203389830508
+LPG,Dorian LPG Ltd.,Both,never reviewed,190.28465346534654
+COKE,Coca-Cola Consolidated Inc.,Long-term value,never reviewed,91.33663366336634
+CHE,Chemed Corp,Long-term value,never reviewed,90.47029702970298
+SKYW,SkyWest Inc.,Long-term value,never reviewed,90.28465346534654
