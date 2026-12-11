@@ -2644,5 +2644,179 @@
       "https://www.bisnow.com/news/national/data-center-development/-winner-take-all-data-center-gold-rush-reshaping-construction-squeezing-out-smaller-firms",
       "https://www.benzinga.com/node/63495188"
     ]
+  },
+  {
+    "ticker": "TOST",
+    "company": "Toast Inc.",
+    "review_date": "2026-12-11",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 4,
+      "industry": 3,
+      "demand": 4,
+      "management": 3,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "An all-in-one restaurant POS, payments and back-office suite creates real switching costs (ARR of $2.5B, up 24%), but Toast has been profitable only recently, so there is no long record of high returns, and Baird estimates Fiserv's Clover still leads in small-restaurant processing.",
+      "disruption": "AI add-ons such as Toast IQ Grow and Team deepen the product rather than threaten it; the larger risk is pressure on payment take rates from rivals and big chains that negotiate low rates.",
+      "industry": "Moderately competitive: Baird puts Clover at about 20% of small-restaurant processing, Toast at 17%, Square at 13% and Global Payments at 11%, with NCR Voyix, Oracle Micros and SpotOn also competing.",
+      "demand": "Q3 2026 revenue rose about 21% to $1.98B, locations grew 21% to about 189,000 (about 8,500 net adds) and GPV grew 20%, helped by share gains plus enterprise, retail and international expansion; underlying restaurant spending grows at only a mid-single-digit rate.",
+      "management": "Under CEO Aman Narang, the company raised FY26 guidance (recurring gross profit up about 26%, adjusted EBITDA of $840-850M) and bought back $486M of stock year to date; however, the FTC's hidden-fee allegations and a CFO handover on Jan 1, 2027 weigh on the score.",
+      "tail_risk": "About $1.9B of cash and marketable securities and a very diversified base of small customers, offset by an FTC and eight-state lawsuit over fees and cancellations and exposure to cyclical restaurant spending.",
+      "catalyst": "Q4 2026 results around February 2027 will bring the first 2027 outlook under new CFO Michael Senno; the timing of any FTC resolution is unclear."
+    },
+    "bull_case": "Toast keeps taking about 8,000+ net locations a quarter while ARR from enterprise, retail and international roughly doubles, and AI-led upsells lift ARPU and margins after FY26 adjusted EBITDA of about $845M.",
+    "bear_case": "The FTC case forces changes to fees and contracts that lower monetization, while Clover and Square compete on price for small restaurants, so ARR growth slows from 24% (Q3 ARR already missed estimates).",
+    "key_risk": "The FTC and state lawsuit over hidden fees and hard-to-cancel subscriptions could force pricing and practice changes and hurt Toast's reputation with restaurants.",
+    "catalyst_note": "Q4 2026 results and initial 2027 guidance around February 2027, the first under the new CFO; the timing of FTC litigation milestones is unknown.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001650164/000165016426000214/tost-20260930xexhibit991.htm",
+      "https://stockstory.org/us/stocks/nyse/tost/news/earnings-call/tost-q3-2026-deep-dive-ai-driven-product-expansion-and-new-markets-shape-outlook",
+      "https://www.americanbanker.com/payments/news/why-the-ftc-and-8-states-are-suing-payments-fintech-toast",
+      "https://www.restaurantdive.com/news/toast-clover-battle-for-small-eateries/809137/?sub4=On-The-Fly-3"
+    ]
+  },
+  {
+    "ticker": "NBIX",
+    "company": "Neurocrine Biosciences Inc.",
+    "review_date": "2026-12-11",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 4,
+      "industry": 4,
+      "demand": 4,
+      "management": 3,
+      "tail_risk": 3,
+      "catalyst": 4
+    },
+    "reasons": {
+      "moat": "Ingrezza is one of only two branded VMAT2 drugs for tardive dyskinesia and Crenessity was first to market in CAH; together they drove GAAP operating income of $331M on $1.12B of Q3 2026 revenue, a margin near 30%.",
+      "disruption": "Patent-protected small molecules in niche neurology and endocrine diseases are hard to substitute; the main threat is pricing, as rival Austedo gets a 38% Medicare discount from 2027, not technology.",
+      "industry": "Tardive dyskinesia is effectively a two-player market with Teva, and CAH and Prader-Willi are rare-disease niches with few rivals, though US drug-pricing policy limits pricing power.",
+      "demand": "Q3 2026 revenue rose 41% (Ingrezza +17% to $801M, Crenessity +115% to $211M, plus $107M from Vykat XR), but management expects mid- to high-single-digit Ingrezza net price erosion in 2027.",
+      "management": "CEO Kyle Gano's team keeps raising Ingrezza guidance (now $2.90-2.925B for 2026) and bought back about $100M of stock in Q3, but the $2.9B Soleno deal quickly drew safety questions and the CMO role changed hands again.",
+      "tail_risk": "Ingrezza is still about 70% of revenue; cash fell to about $790M after the Soleno buyout, which used some debt; and FAERS reports for Vykat XR, including seven deaths, add regulatory and label risk.",
+      "catalyst": "R&D Day on December 15, 2026 and Q4 results with 2027 guidance come first, and Phase 3 readouts for osavampator (depression) and direclidine (schizophrenia) are expected in 2027 without exact dates."
+    },
+    "bull_case": "Ingrezza keeps double-digit volume growth while Crenessity becomes a second blockbuster, and a positive 2027 Phase 3 readout in depression or schizophrenia gives the company a third large franchise.",
+    "bear_case": "Ingrezza net pricing erodes faster as Austedo's Medicare price cut reshapes the market, Vykat XR safety concerns stall the Soleno asset, and the 2027 Phase 3 trials fail.",
+    "key_risk": "Heavy reliance on Ingrezza at a time of falling net prices, made worse by safety questions over the newly acquired Vykat XR.",
+    "catalyst_note": "R&D Day on December 15, 2026, Q4 results and 2027 guidance in early 2027, then Phase 3 data for osavampator and direclidine during 2027.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000914475/000091447526000053/q3-2026xearningsrelease.htm",
+      "https://www.zacks.com/stock/news/3021962/nbix-beats-on-q3-earnings-sales-raises-26-ingrezza-sales-view",
+      "https://www.fiercepharma.com/pharma/neurocrines-blockbuster-hopeful-vykat-xr-tied-possible-safety-risks-prader-willi-clinicians",
+      "https://www.genengnews.com/topics/translational-medicine/neurocrine-grows-in-endocrinology-rare-disease-with-2-9b-soleno-buyout/",
+      "https://ng.investing.com/news/analyst-ratings/neurocrine-bio-stock-jumps-as-rival-drug-faces-modest-medicare-price-cut-93CH-2230858"
+    ]
+  },
+  {
+    "ticker": "PTRN",
+    "company": "Pattern Group Inc. Series A",
+    "review_date": "2026-12-11",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 3,
+      "industry": 2,
+      "demand": 4,
+      "management": 3,
+      "tail_risk": 2,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Scale, marketplace data and its Pattern Intelligence software keep brands growing with it (net revenue retention 127% in Q3 2026), but as a reseller on one-year distribution deals it earns only about 6.5% adjusted EBITDA margins, which points to limited pricing power.",
+      "disruption": "Amazon could change fees or terms, or brands could take marketplace selling in-house or move to Amazon 1P; AI shopping agents may help Pattern's data-led model or route around it.",
+      "industry": "Marketplace management is fragmented across agencies, aggregators, software tools and brands' own teams, with low barriers to entry; Pattern stands out by scale rather than through a consolidated market structure.",
+      "demand": "Q3 2026 revenue rose 38% to $886M (about 42% adjusting for promotion timing), with non-Amazon revenue up 86% and international up 56%, riding the long-run shift of branded goods to online marketplaces.",
+      "management": "Co-founders Dave Wright and Melanie Alder built a profitable, debt-free business and have bought back $22M of stock this year, but they hold about 86% of the votes through 20-vote Series B shares and run Pattern as a controlled company.",
+      "tail_risk": "$352M of cash and no debt, but about 90% of revenue still comes from Amazon (94% in 2024), so a change in Amazon's policy or fees, or the loss of a major brand, could impair the equity.",
+      "catalyst": "Q4 2026 results and the first 2027 outlook are due around February 2027, and P&G's purchase of Thorne is set to close in Q4 2026, which tests a brand relationship management calls business as usual."
+    },
+    "bull_case": "Pattern becomes the default outsourced marketplace channel for large brands, compounding 30%+ growth as it adds non-Amazon and international marketplaces, while its AI investment raises margins from today's mid-single digits.",
+    "bear_case": "Growth keeps slowing from 47% in Q2 to the guided 34-36% in Q4, with EBITDA growth lagging as R&D surges; an Amazon policy change or the loss of a large brand like Thorne after the P&G deal exposes how thin the margins are.",
+    "key_risk": "Heavy reliance on Amazon, whose fees, rules or 1P ambitions Pattern does not control, about 90% of revenue.",
+    "catalyst_note": "Q4 2026 results and the 2027 guide around February 2027; the P&G-Thorne close in Q4 2026 shows whether that brand partnership holds.",
+    "sources": [
+      "https://www.pattern.com/news/third-quarter-2026-financial-results",
+      "https://www.nasdaq.com/articles/pattern-group-q3-earnings-call-highlights",
+      "https://finviz.com/news/416364/pattern-group-beats-and-raises-a-third-straight-time-but-cooling-growth-vectors-and-a-thinner-q4-margin-guide-complicate-the-story",
+      "https://www.sec.gov/Archives/edgar/data/0001811935/000162828025042213/pattern-424b4.htm",
+      "https://ppc.land/pattern-group-files-s-1-for-ipo-with-94-amazon-revenue-dependency/"
+    ]
+  },
+  {
+    "ticker": "PODD",
+    "company": "Insulet Corporation",
+    "review_date": "2026-12-11",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 3,
+      "industry": 3,
+      "demand": 4,
+      "management": 3,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "For years Omnipod was the only tubeless patch pump in the US. Selling through the pharmacy channel, a large installed base and manufacturing scale support a Q3 2026 adjusted gross margin of 74.2% and an adjusted operating margin of 22.0%.",
+      "disruption": "Automated insulin delivery is taking share from injections, which helps Insulet. But FDA-cleared tubeless rivals from Tandem, MiniMed and Beta Bionics arrive in 2027, and the 10-K names GLP-1 drugs and smart pens as substitutes.",
+      "industry": "A small, rational group of pump makers with high regulatory and manufacturing barriers. Still, patch pumps go from near-monopoly to four players in 2027, and management expects to lose a couple of points of US new starts.",
+      "demand": "Q3 revenue rose 19.2% to $842M, with International Omnipod up 31.7%, and type 2 diabetes is a large underpenetrated market. But US new patient starts were flat year over year, and 2027 growth was pre-guided to modestly below mid-teens.",
+      "management": "CEO Ashley McEvoy has lifted margins and raised 2026 guidance, and the board approved a $1B buyback. Against that, there were two voluntary device corrections in 2026, the CFO changed in December, and the 2027 outlook was cut one quarter after it was set.",
+      "tail_risk": "Modest net debt (about $584M cash against about $962M debt, before a planned roughly $400M Q4 buyback). Three distributors made up 78% of 2025 revenue, nearly all sales come from Omnipod, and the risks of recalls and sole-source components are real.",
+      "catalyst": "Omnipod 6 is expected to launch in the US and overseas in 2027, and Q4 results around February 2027 should bring formal 2027 guidance. Rival patch pumps launching in the first half of 2027 make it hard to tell which way these events will cut."
+    },
+    "bull_case": "Omnipod 6 and its leading installed base hold off the new tubeless entrants, while international growth and adoption by type 2 patients keep growth in the high teens and adjusted operating margins keep rising.",
+    "bear_case": "Tandem, MiniMed and Beta Bionics patch pumps take more US new starts than the couple of points management expects, just as the price-mix boost from the Dash-to-Omnipod 5 upgrade fades, pushing growth well below mid-teens.",
+    "key_risk": "New tubeless competitors launching in 2027 erode Omnipod's US new-patient starts and pricing.",
+    "catalyst_note": "Q4 2026 results and the 2027 guide around February 2027, then the Omnipod 6 launch in 2027 alongside rival patch pump launches in 1H27.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001145197/000114519726000190/podd2026-09x30ex991.htm",
+      "https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm",
+      "https://www.medtechdive.com/news/the-competition-for-insulin-patch-pumps-begins-next-year/875880/",
+      "https://finviz.com/news/415565/insulet-beats-on-record-margins-but-a-pre-cut-2027-outlook-and-stalling-us-patient-starts-shift-the-story",
+      "https://finviz.com/news/426666/insulet-appoints-todd-trapp-chief-financial-officer"
+    ]
+  },
+  {
+    "ticker": "PAY",
+    "company": "Paymentus Holdings Inc.",
+    "review_date": "2026-12-11",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 3,
+      "industry": 3,
+      "demand": 4,
+      "management": 3,
+      "tail_risk": 4,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Deep integrations with utility, insurance and government billers, bank partners like JPMorgan Chase and U.S. Bank, and about 724M payments a year create real switching costs, but much revenue passes through to card networks (Q3 gross margin about 25%) and the profit record is short.",
+      "disruption": "Real-time payments, BillWallet (users doubled to over 200,000) and the Instant Payment Network help, but management itself flags agentic AI and wallets as a possible way to cut out the biller-direct portal.",
+      "industry": "Biller-direct is now the main U.S. online bill-pay channel, and Datos rated Paymentus best of eight vendors, but it still competes with legacy processors, bank in-house systems, CIS vendors and wallets.",
+      "demand": "Q3 2026 revenue rose 19.8% to $372.2M on 20.1% transaction growth as paper and in-person bill pay keep moving online, though growth is slowing from 30% in Q1 to an implied about 14% in Q4.",
+      "management": "Founder-CEO Dushyant Sharma has grown the business profitably, with Q3 adjusted EBITDA up 38.6%, but AKKR and the founder hold about 89% of votes through dual-class stock, there are no buybacks, and no early 2027 outlook was given.",
+      "tail_risk": "About $408M of cash, no funded debt and customers spread across stable billers in many verticals; the main risks are cyber or fraud events, state pay-to-pay fee limits, card network rules and the controlled-company structure.",
+      "catalyst": "Q4 results around February 2027 should bring 2027 guidance and show whether growth settles near the low teens; interchange monetization from the new IPN deal is said to be a couple of years out."
+    },
+    "bull_case": "A large signed backlog goes live, IPN interchange and BillWallet add new high-margin revenue, and operating leverage keeps adjusted EBITDA growing far faster than revenue as Paymentus nears its roughly $2B revenue-plus-backlog aspiration.",
+    "bear_case": "Revenue growth slips to low teens as per-transaction gains end, go-to-market spending weighs on margins, and AI agents or wallets weaken the biller-direct portal over time.",
+    "key_risk": "Sharp revenue deceleration (Q4 implied about 14% vs 30% in Q1) if large biller launches slip or pricing gains have run their course.",
+    "catalyst_note": "Q4 2026 results and first 2027 guidance, expected around February 2027.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001841156/000119312526443656/pay-ex99_1.htm",
+      "https://www.nasdaq.com/articles/paymentus-q3-earnings-call-highlights",
+      "https://finviz.com/news/413817/paymentus-matches-the-whisper-and-raises-again-but-a-sharp-growth-slowdown-sets-the-real-test",
+      "https://www.stocktitan.net/sec-filings/PAY/10-k-paymentus-holdings-inc-files-annual-report-a5582987b82b.html",
+      "https://finviz.com/news/413596/paymentus-named-the-best-in-class-billing-and-payments-solution-provider-in-datos-insights-market-report"
+    ]
   }
 ]
