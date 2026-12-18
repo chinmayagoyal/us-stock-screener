@@ -3167,5 +3167,140 @@
       "https://www.retail-insight-network.com/news/mercadolibre-may-review-brazil-investment/",
       "https://www.nasdaq.com/articles/has-competition-permanently-changed-mercadolibres-economics"
     ]
+  },
+  {
+    "ticker": "LPG",
+    "company": "Dorian LPG Ltd.",
+    "review_date": "2026-12-18",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 2,
+      "disruption": 4,
+      "industry": 2,
+      "demand": 2,
+      "management": 4,
+      "tail_risk": 2,
+      "catalyst": 4
+    },
+    "reasons": {
+      "moat": "It runs a modern 22-ship VLGC fleet, mostly ECO and dual-fuel, with low operating costs of about $10,264 per vessel per day, but VLGC chartering is a commodity service and Dorian takes the market rate.",
+      "disruption": "Seaborne LPG from the US and the Middle East has no practical substitute, and the dual-fuel newbuilds hedge fuel rules; the energy transition is a slow-moving, distant threat.",
+      "industry": "The VLGC/VLAC orderbook is about 178 ships, roughly 40% of the fleet, with deliveries peaking in 2027-2029; Drewry expects fleet growth to reach 16% in 2027, so overcapacity is a real possibility.",
+      "demand": "LPG trade is growing around 6% a year on new US and Gulf export capacity, but current rates are a cyclical and geopolitical peak: the fiscal Q2 2027 TCE of about $97,000 per day is more than double the roughly $40,000 Drewry forecast for 2026.",
+      "management": "The Hadjipateras-led team pays out windfalls as irregular dividends ($1.25 per share in November 2026), sold two older VLGCs for $63.6M of gains, and refinanced on a 7-year facility at SOFR plus 140 bps.",
+      "tail_risk": "Earnings depend almost entirely on spot freight rates that can fall by more than half when the Hormuz-related disruption eases or new ships arrive; the $345M newbuild commitment adds capital needs for 2030.",
+      "catalyst": "Over 99% of December-quarter days are booked at more than $116,000 per day, so fiscal Q3 2027 results in early February 2027 should be another record and may bring another irregular dividend."
+    },
+    "bull_case": "Middle East disruption and record US LPG exports keep VLGC rates high through 2027, and Dorian's efficient fleet turns that into large cash returns before the orderbook arrives.",
+    "bear_case": "As geopolitical tension eases and about 40% fleet growth delivers into 2027-2029, rates fall back toward or below $40,000 per day and earnings and dividends shrink sharply.",
+    "key_risk": "A collapse in VLGC spot rates as the large newbuild orderbook delivers just as the geopolitical rate premium unwinds.",
+    "catalyst_note": "Fiscal Q3 2027 results in early February 2027, with the quarter already over 99% booked above $116,000 per day; watch for another irregular dividend.",
+    "sources": [
+      "https://finviz.com/news/416661/dorian-lpg-reports-higher-fiscal-q2-earnings-as-freight-rates-rise-805",
+      "https://finviz.com/news/432574/dorian-lpg-ltd-announces-forward-chartering-estimates-for-quarter-ending-december-31-2026",
+      "https://www.hellenicshippingnews.com/dorian-lpg-ltd-announces-vlgc-newbuilding-contracts-forward-chartering-estimates-and-new-credit-facility/",
+      "https://www.rivieramm.com/news-content-hub/rapidly-expanding-vlgc-orderbook-raises-oversupply-concerns-for-coming-years-90551",
+      "https://www.drewry.co.uk/maritime-research-opinion-browser/maritime-research-opinions/trade-policies-and-stronger-fleet-growth-pose-challenges-for-lpg-shipping-in-2026"
+    ]
+  },
+  {
+    "ticker": "COKE",
+    "company": "Coca-Cola Consolidated Inc.",
+    "review_date": "2026-12-18",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 4,
+      "industry": 4,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 2
+    },
+    "reasons": {
+      "moat": "It holds exclusive rights to bottle and distribute Coca-Cola brands in its territories, with dense route-to-market scale no rival can replicate, though The Coca-Cola Company controls concentrate and brand decisions.",
+      "disruption": "Health trends are absorbed within the portfolio: zero-sugar sparkling, energy and protein drinks led 2026 growth, so shifting tastes change the mix rather than threaten the system.",
+      "industry": "US soft drinks are effectively a Coke-Pepsi duopoly with rational, annual pricing; the main friction is large retail buyers, with Walmart alone 21% of volume.",
+      "demand": "Q3 2026 case volume rose only 1.4% (9M adjusted +5.1%), with growth mostly from price; this is a mature, GDP-like category.",
+      "management": "The Harrison-led team bought out TCCC's stake for $2.4B in 2025, has since paid down about $450M of debt, and doubled the quarterly dividend to $0.50 in December 2026; disclosure is clear.",
+      "tail_risk": "Total debt is about $2.5B with a stockholders' deficit and a negative S&P outlook; customer concentration, aluminum tariffs and heavy dependence on TCCC agreements add risk, offset by steady cash generation.",
+      "catalyst": "No clear dated event; Q4 2026 results around February 2027 and continued deleveraging are incremental rather than likely to change the picture."
+    },
+    "bull_case": "Annual pricing plus steady mix gains in zero-sugar and energy keep earnings compounding, and fast debt paydown after the TCCC buyout frees cash for larger dividends and renewed buybacks.",
+    "bear_case": "Aluminum and fuel inflation keep outrunning price increases and squeeze gross margin, while flat volumes and powerful retailers limit pricing headroom.",
+    "key_risk": "Input-cost inflation, especially tariff-driven aluminum, compressing margins while volume growth stays near flat.",
+    "catalyst_note": "Q4 2026 results around February 2027 and progress on debt reduction; the doubled dividend is payable February 5, 2027.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000317540/000162828026070164/cokeq32026ex-991.htm",
+      "https://www.sec.gov/Archives/edgar/data/0000317540/000162828026070175/coke-20261002.htm",
+      "https://www.morningstar.com/news/globe-newswire/9887923/coca-cola-consolidated-doubles-dividend"
+    ]
+  },
+  {
+    "ticker": "CHE",
+    "company": "Chemed Corp",
+    "review_date": "2026-12-18",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 4,
+      "industry": 3,
+      "demand": 4,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "VITAS has scale in hospice, with an average daily census of about 24,400 and know-how in Medicare cap management; Roto-Rooter has a national brand plus a company-and-franchise network with gross margins around 50%.",
+      "disruption": "End-of-life care and emergency plumbing are physical services that technology cannot replace; the main shift is in online lead generation, which raises customer acquisition costs.",
+      "industry": "Hospice prices are set by Medicare and the market is fragmented, with rising oversight; residential plumbing is fragmented and local, so competition is moderate in both.",
+      "demand": "An aging population supports hospice growth: Q3 2026 VITAS census rose 9.4% and admissions 7.2%; Roto-Rooter revenue grew 7.5%, led by commercial work and water restoration.",
+      "management": "Heavy, well-timed buybacks have cut the diluted share count about 9% in a year, it is buying back California franchise territories, and Medicare cap exposure has been cut sharply; there are recurring small legal settlements.",
+      "tail_risk": "Debt is modest at $236M, but VITAS depends on Medicare rates and on cap rules; CMS's new SSVI oversight index and the mandatory election addendum add regulatory scrutiny.",
+      "catalyst": "Q4 2026 results and 2027 guidance in late February 2027 should reflect the 2.3% FY2027 Medicare rate increase and the margin recovery at VITAS; whether that moves the story is uncertain."
+    },
+    "bull_case": "VITAS keeps double-digit census growth with expanding margins and low cap liability, Roto-Rooter margins recover as recent investments mature, and buybacks compound per-share earnings.",
+    "bear_case": "Tighter CMS scrutiny of hospice and slow reimbursement growth cap VITAS margins, while rising marketing and labor costs keep eroding Roto-Rooter's profitability.",
+    "key_risk": "Adverse Medicare hospice reimbursement or oversight changes that hit VITAS, which provides about two-thirds of revenue.",
+    "catalyst_note": "Q4 2026 results and 2027 guidance around late February 2027; the FY2027 hospice cap is $36,174.75 and the rate update is +2.3%.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000019584/000001958426000022/che-20261027xex99.htm",
+      "https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2027-hospice-wage-index-payment-rate-update-hospice-quality-reporting-program",
+      "https://quartr.com/events/chemed-corporation-che-q3-2026_3sn5xfxQ"
+    ]
+  },
+  {
+    "ticker": "SKYW",
+    "company": "SkyWest Inc.",
+    "review_date": "2026-12-18",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 4,
+      "industry": 3,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "It is the largest US regional, with about 522 aircraft flying for United, Delta, American and Alaska, and strong reliability (99.9% adjusted completion); the advantage is real, but the four mainline partners set the terms.",
+      "disruption": "No new regional jet replaces the E175, so SkyWest extended its useful life to 30 years; the slow risk is mainline carriers upgauging or tightening scope limits.",
+      "industry": "Few regional operators compete for capacity-purchase contracts, but bargaining power sits with a handful of large airlines and pilot labor.",
+      "demand": "Management expects 2026 block hours up about 5% and 2027 up only 1-2%, with 2027 EPS similar to 2026: steady but GDP-like.",
+      "management": "Debt is about $1B lower than at end-2022, contracts with United and Delta were extended in January 2026, buybacks continue ($75M in Q3), and the team cut 2026 EPS guidance from about $11 to about $10.60 when fuel rose.",
+      "tail_risk": "Debt of $2.4B against $569M of cash, with about $825M of 2027 capex, revenue concentrated in four customers, and growing prorate fuel exposure where $1 per gallon is about $1.20 of EPS.",
+      "catalyst": "Ongoing E175 deliveries (18 in 2027) and the CRJ450 rollout for United support results, but there is no single dated event likely to change the picture."
+    },
+    "bull_case": "Long-dated E175 contracts and a slower rate of new jet deliveries give SkyWest steady cash flow, which, as capex falls after 2027, funds large buybacks.",
+    "bear_case": "Major airlines push down capacity-purchase economics or cut regional flying, while prorate fuel costs and pilot wages squeeze margins.",
+    "key_risk": "Dependence on four mainline partners whose contract and scope decisions determine SkyWest's fleet use and returns.",
+    "catalyst_note": "Q4 2026 results around late January 2027; watch deliveries of 18 E175s in 2027 and the first CRJ450s entering United service.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000793733/000110465926120182/skyw-ex99d1.htm",
+      "https://www.thecerbatgem.com/2026/10/31/skywest-q3-earnings-call-highlights.html",
+      "https://flymag.com/skywest-locks-in-e175-flying-with-united-and-delta-through-2028/",
+      "https://kalkine.ca/news/corporate-earnings/what-lifted-skywest-nasdaqskyw-eps-to-308-while-its-fuel-expense-nearly-doubled"
+    ]
   }
 ]
