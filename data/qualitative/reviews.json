@@ -3302,5 +3302,142 @@
       "https://flymag.com/skywest-locks-in-e175-flying-with-united-and-delta-through-2028/",
       "https://kalkine.ca/news/corporate-earnings/what-lifted-skywest-nasdaqskyw-eps-to-308-while-its-fuel-expense-nearly-doubled"
     ]
+  },
+  {
+    "ticker": "TTC",
+    "company": "Toro Company (The)",
+    "review_date": "2026-12-25",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 4,
+      "disruption": 4,
+      "industry": 3,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 4,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Leading brands across golf, grounds, landscape-contractor and underground-construction equipment (Toro, Exmark, Ditch Witch, BOSS) sold through a broad dealer network; FY26 ROIC was 19.3%.",
+      "disruption": "Equipment is durable and service-heavy; electrification and autonomy are gradual shifts that Toro is building into its own lines (e.g. electric greens rollers, a new CTO role).",
+      "industry": "Professional turf and outdoor equipment is concentrated among a few large makers, but residential lawn products face mass-retail price pressure and Toro itself cites increased competition.",
+      "demand": "FY26 organic growth was about 5% and FY27 guidance is 3-5%, with underground construction (8-11%) the fastest piece and landscape contractor demand slowing after a restocking year.",
+      "management": "The AMP productivity program ended at $132M annualized savings against a $125M goal, FY26 beat every guidance range, and $575M went back to holders; new CEO Edric Funk is still early.",
+      "tail_risk": "Leverage of about 1.2x (roughly $922M debt vs $249M cash) and free cash flow of $633M; weather (light snow) and steel/fuel inflation are the main swing factors.",
+      "catalyst": "An Investor Day in June 2027 and Q1 FY27 results in March (guided to high-single-digit growth with a Lowe's pipeline fill) are dated, but neither clearly changes the picture."
+    },
+    "bull_case": "A cost-reset Toro with strong pro brands compounds mid-single-digit growth, margin gains and steady buybacks, with underground infrastructure and the Tornado deal adding a faster-growing leg.",
+    "bear_case": "Growth slows as contractor restocking and the Lowe's pipeline fill fade, while fuel, steel and mix pressure Professional margins and a weak snow season hits BOSS.",
+    "key_risk": "Professional segment margins stuck around 19% as inflation and lower-margin underground mix offset productivity gains.",
+    "catalyst_note": "Q1 FY27 results in early March 2027 and the first Investor Day under CEO Funk in June 2027.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000737758/000073775826000064/ttc12162026exhibit991.htm",
+      "https://finviz.com/news/434359/toro-closes-fy26-above-every-guidance-range-but-its-fy27-outlook-signals-a-slower-year",
+      "https://journalarta.com/en/2026/12/19/toro-reports-9-fourth-quarter-sales-growth-as-residential-demand-rebounds/"
+    ]
+  },
+  {
+    "ticker": "JKHY",
+    "company": "Jack Henry & Associates Inc.",
+    "review_date": "2026-12-25",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 5,
+      "disruption": 3,
+      "industry": 4,
+      "demand": 3,
+      "management": 4,
+      "tail_risk": 4,
+      "catalyst": 3
+    },
+    "reasons": {
+      "moat": "Core banking systems for community banks and credit unions carry very high switching costs; about 73% of revenue is recurring cloud and processing, and ROIC is about 23%.",
+      "disruption": "Investors worry that AI and fintech platforms erode the role of legacy core providers; Jack Henry is adding AI features and real-time payments, but the threat is real if slow.",
+      "industry": "US core processing is dominated by a few large providers, and Jack Henry keeps winning competitive core deals (a record 58 in FY26, 9 in Q1 FY27 vs 4).",
+      "demand": "Adjusted revenue growth of about 7% with faster payments up over 40%, offset by steady bank and credit-union consolidation that removes clients (deconversion fees doubled in Q1).",
+      "management": "CEO Greg Adelson's team has expanded non-GAAP margins for several years running, raised FY27 guidance, and is candid about one-off items, though some buybacks were funded with borrowing.",
+      "tail_risk": "Debt is only $85M, the client base is thousands of small institutions, and there is no major legal overhang; cybersecurity incidents are the main operational risk.",
+      "catalyst": "The Move Money P2P launch planned for March 2027 and quarterly results are scheduled, but no single event is likely to re-rate the business."
+    },
+    "bull_case": "Sticky core contracts, rising cloud migration and fast-growing payments give Jack Henry dependable high-single-digit growth with expanding margins and steady buybacks.",
+    "bear_case": "Bank consolidation keeps shrinking the client base while AI-native and fintech competitors cap pricing power and growth slows to mid-single digits.",
+    "key_risk": "Client losses from bank M&A and a perceived AI threat to legacy core providers compress growth and the valuation multiple.",
+    "catalyst_note": "Q2 FY27 results in early February 2027 and the Move Money P2P launch planned for March 2027.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0000779152/000077915226000095/jkhy-20260930xex99pressrel.htm",
+      "https://finviz.com/news/415725/jack-henry-beats-and-raises-as-cloud-and-payments-accelerate-but-deconversion-fees-and-a-softer-core-business-make-the-beat-less-clean-than-it-looks",
+      "https://www.webull.com/news/16009159085351936",
+      "https://kalkine.com/news/financial/ai-worries-drive-174-year-to-date-decline-in-jack-henry-nasdaq-jkhy-stock"
+    ]
+  },
+  {
+    "ticker": "LULU",
+    "company": "lululemon athletica inc.",
+    "review_date": "2026-12-25",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 3,
+      "disruption": 3,
+      "industry": 2,
+      "demand": 2,
+      "management": 3,
+      "tail_risk": 4,
+      "catalyst": 4
+    },
+    "reasons": {
+      "moat": "A strong premium brand with high gross margins, but Q3 comps fell 13% (North America down 19%), showing the brand's pricing power in its home market is contestable.",
+      "disruption": "No technology shift threatens apparel, but fashion cycles, 'dupe' products and newer premium brands such as Alo can pull customers away quickly.",
+      "industry": "Athleisure is crowded with Nike, Alo, Under Armour and many newer labels, and management describes increasingly competitive, promotional markets.",
+      "demand": "Americas revenue fell 16% in Q3 and Q4 guidance implies North America down in the low 20s; China (+12%) and other international growth only partly offset it.",
+      "management": "New CEO Heidi O'Neill (ex-Nike, started September 2026) and a refreshed executive team admit the assortment got too broad; the footwear exit and SKU cuts are sensible but unproven.",
+      "tail_risk": "About $1.2B of cash plus an undrawn revolver, ongoing buybacks, and no debt cited in sources; tariffs and a long North American slump are the main pressures.",
+      "catalyst": "A detailed turnaround plan and three-year framework are due with Q4 results in March 2027, though management does not expect revenue benefits until 2028."
+    },
+    "bull_case": "A new Nike-trained leadership team narrows the range, speeds product development and restores North American growth by 2028, while international markets keep growing.",
+    "bear_case": "The core US customer has moved to competitors, comparable sales keep falling through the 2027 reset year, and margins erode further under promotions and tariffs.",
+    "key_risk": "Continued double-digit declines in North America, which is still most of revenue.",
+    "catalyst_note": "Q4 FY2026 results and the three-year plan in March 2027; footwear exit completes in 1H 2027.",
+    "sources": [
+      "https://stockanalysis.com/news/lulu-q3-fy2026-earnings-footwear-exit/",
+      "https://stockstory.org/us/stocks/nasdaq/lulu/news/earnings-call/lululemon-q3-2026-deep-dive-management-outlines-reset-priorities-amid-product-and-us-challenges",
+      "https://www.mitrade.com/insights/news/live-news/article-8-2306163-20261209",
+      "https://fortune.com/2026/04/22/who-is-lululemon-new-ceo-heidi-oneill/",
+      "https://finance.yahoo.com/markets/stocks/articles/lululemon-settles-proxy-battle-founder-102720781.html"
+    ]
+  },
+  {
+    "ticker": "AVGO",
+    "company": "Broadcom Inc.",
+    "review_date": "2026-12-25",
+    "reviewer": "Claude",
+    "scores": {
+      "moat": 5,
+      "disruption": 4,
+      "industry": 4,
+      "demand": 5,
+      "management": 4,
+      "tail_risk": 3,
+      "catalyst": 4
+    },
+    "reasons": {
+      "moat": "Leading custom-accelerator (XPU) and AI networking silicon plus entrenched VMware software, with non-GAAP gross margin around 75% and FY26 free cash flow of $45B.",
+      "disruption": "Custom XPUs are taking share from merchant GPUs, which helps Broadcom; the slower risk is large customers bringing chip design in-house or shifting to rival design partners.",
+      "industry": "Custom AI silicon and high-end networking are dominated by a few suppliers with very high design and IP barriers.",
+      "demand": "AI semiconductor revenue rose 245% to $22.3B in Q4 FY26, Q1 FY27 AI revenue is guided to $26B, and management says demand exceeds supply; non-AI semis are flat to down.",
+      "management": "Hock Tan's team has a long record of disciplined acquisitions and cash returns (11% dividend increase, $20B buyback), but aggressive VMware licensing has drawn EU complaints.",
+      "tail_risk": "Debt of $57B against $28.6B cash, revenue concentrated in a handful of hyperscalers and AI labs (with reported financing guarantees for some), and an EU antitrust probe on VMware.",
+      "catalyst": "Q1 FY27 results around March 2027 against a $38.7B revenue guide, and a fourth XPU customer ramping in FY27."
+    },
+    "bull_case": "Broadcom becomes the main alternative to Nvidia for frontier labs and hyperscalers, with AI revenue scaling to four or five XPU customers while VMware supplies steady cash.",
+    "bear_case": "A few giant customers cut orders (as reported for Google's 2027 TPU orders) or take design in-house just as AI capex cycles down, while VMware customers migrate away under regulatory pressure.",
+    "key_risk": "Heavy dependence on a small number of AI customers whose spending plans can change quickly.",
+    "catalyst_note": "Q1 FY27 results around early March 2027; watch AI revenue against the $26B guide and any EU action on VMware licensing.",
+    "sources": [
+      "https://stockanalysis.com/news/pr/364896-broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend/",
+      "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
+      "https://www.constellationr.com/insights/news/broadcom-q4-shines-chip-revenue-surges-254",
+      "https://www.webull.com/news/15925211396621312",
+      "https://www.cio.com/article/4222500/european-cloud-watchdog-slams-broadcom-over-vmware-licensing-practices-issues-warnings-about-sap.html"
+    ]
   }
 ]
