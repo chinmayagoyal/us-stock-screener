@@ -1,1 +1,7 @@
-
+horizon,group,snapshots,avg_names,avg_group_return,avg_candidates_return,avg_spy_return,avg_excess,snapshot_hit_rate,name_hit_rate
+1M,Both lists,3,18,0.0144799,0.0339939,0.0350319,-0.019514,0.333333,0.350476
+1M,Compounder,3,25,0.125427,0.0339939,0.0350319,0.0914329,1,0.773333
+1M,High-conviction long-term,1,1,0.0372078,0.0209379,0.0201367,0.0162699,1,1
+1M,Long-term value,3,66,0.00190971,0.0339939,0.0350319,-0.0320842,0,0.30303
+1M,Short-term setup,3,56.6667,0.0186915,0.0339939,0.0350319,-0.0153024,0,0.399854
+1M,Value-trap risk,3,55,-0.0128903,0.0339939,0.0350319,-0.0468843,0,0.223847
